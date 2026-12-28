@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { VIDEO_TYPE_LABEL } from '../lib/catalog'
 import type { SkateVideo } from '../types'
 
 interface VideoCardProps {
@@ -41,11 +40,8 @@ export function VideoCard({ video, cityLabel, onOpen }: VideoCardProps) {
       <div className="space-y-1 p-3">
         <p className="line-clamp-2 text-sm text-[#f4f4f5]">{video.title}</p>
         <p className="text-xs text-white/55">
-          {video.skater} · {video.brand} · {video.year}
-        </p>
-        <p className="text-[11px] text-[#ff4d00]">
-          {VIDEO_TYPE_LABEL[video.type]}
-          {cityLabel ? ` · ${cityLabel}` : ''} · {video.spot}
+          {video.skater} · {video.year}
+          {cityLabel ? ` · ${cityLabel}` : ''}
         </p>
       </div>
     </button>

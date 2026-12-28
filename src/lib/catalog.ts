@@ -22,16 +22,27 @@ export const VIDEO_TYPE_LABEL: Record<VideoType, string> = {
   'full-length': '经典全长',
   part: '个人 Part',
   crew: '街头团队',
+  scene: '街头团队',
   documentary: '纪录片',
+}
+
+export function isCrewVideo(type: VideoType): boolean {
+  return type === 'crew' || type === 'scene'
 }
 
 export const REGION_LABEL: Record<string, string> = {
   'north-america': '北美',
+  'North America': '北美',
   europe: '欧洲',
+  Europe: '欧洲',
   asia: '亚洲',
+  Asia: '亚洲',
   'south-america': '南美',
+  'South America': '南美',
   oceania: '大洋洲',
+  Oceania: '大洋洲',
   africa: '非洲',
+  Africa: '非洲',
 }
 
 export function regionLabel(region: string): string {

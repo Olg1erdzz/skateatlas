@@ -1,4 +1,4 @@
-export type VideoType = 'full-length' | 'part' | 'crew' | 'documentary'
+export type VideoType = 'full-length' | 'part' | 'crew' | 'scene' | 'documentary'
 export type TrickCategory = 'basics' | 'flatground' | 'grinds-slides' | 'transition' | 'switch-nollie'
 export type TrickDifficulty = 'beginner' | 'intermediate' | 'advanced'
 export type ProgressState = 'unlearned' | 'practicing' | 'mastered'

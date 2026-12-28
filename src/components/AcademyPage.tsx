@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Search, X } from 'lucide-react'
+import { ExternalLink, Search, X } from 'lucide-react'
 import { catalog, matchesQuery, tutorialSearchText } from '../lib/catalog'
 import { loadProgress, nextProgress, PROGRESS_LABEL, saveProgress } from '../lib/progress'
 import type { ProgressState, TrickCategory, TrickDifficulty, Tutorial } from '../types'
+import { YoutubePlayer } from './YoutubePlayer'
 
 const CATEGORIES: { id: 'all' | TrickCategory; label: string }[] = [
-  { id: 'all', label: '全部教学' },
+  { id: 'all', label: '全部' },
   { id: 'basics', label: '基础入门' },
   { id: 'flatground', label: '平地动作' },
   { id: 'grinds-slides', label: '杆子与台子' },
@@ -14,7 +15,7 @@ const CATEGORIES: { id: 'all' | TrickCategory; label: string }[] = [
 ]
 
 const DIFFICULTIES: { id: 'all' | TrickDifficulty; label: string }[] = [
-  { id: 'all', label: '全部难度' },
+  { id: 'all', label: '全部' },
   { id: 'beginner', label: '初级' },
   { id: 'intermediate', label: '中级' },
   { id: 'advanced', label: '高级' },
@@ -51,7 +52,6 @@ export function AcademyPage() {
   }, [category, difficulty, query])
 
   const mastered = catalog.tutorials.filter((tutorial) => progress[tutorial.id] === 'mastered').length
-  const practicing = catalog.tutorials.filter((tutorial) => progress[tutorial.id] === 'practicing').length
   const percent = catalog.tutorials.length === 0 ? 0 : Math.round((mastered / catalog.tutorials.length) * 100)
 
   function cycle(id: string) {
@@ -65,22 +65,14 @@ export function AcademyPage() {
   return (
     <div className="min-h-[100svh] bg-[#0b0c0e] px-4 pb-16 pt-24 md:px-8">
       <div className="mx-auto max-w-7xl">
-        <p className="text-[11px] tracking-[0.2em] text-[#c6ff00]">TRICK ACADEMY</p>
-        <h1 className="mt-2 font-display text-5xl tracking-wide md:text-6xl">滑板教学中心</h1>
-        <p className="mt-2 max-w-2xl text-sm text-white/60">
-          {catalog.tutorials.length} 堂课，从起步滑行到 Laser Flip。进度保存在本机浏览器。
-        </p>
-
-        <div className="mt-6 border border-white/10 bg-[#121418] p-4">
-          <div className="flex items-center justify-between text-sm">
-            <span>总体掌握进度</span>
-            <span className="text-[#c6ff00]">
-              {mastered}/{catalog.tutorials.length} 已掌握 · {practicing} 练习中 · {percent}%
-            </span>
-          </div>
-          <div className="mt-3 h-2 bg-white/10">
-            <div className="h-full bg-[#c6ff00]" style={{ width: `${percent}%` }} />
-          </div>
+        <div className="flex items-end justify-between gap-4">
+          <h1 className="font-display text-5xl tracking-wide md:text-6xl">教学</h1>
+          <p className="pb-1 text-sm text-[#c6ff00]">
+            {mastered}/{catalog.tutorials.length}
+          </p>
+        </div>
+        <div className="mt-4 h-1.5 bg-white/10">
+          <div className="h-full bg-[#c6ff00]" style={{ width: `${percent}%` }} />
         </div>
 
         <div className="mt-6 flex flex-wrap gap-2">
@@ -112,14 +104,13 @@ export function AcademyPage() {
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="搜索动作、课程或讲师"
+            placeholder="搜索"
             className="w-full bg-transparent outline-none placeholder:text-white/30"
           />
-          <span className="shrink-0 text-xs text-white/40">{filtered.length} 堂</span>
+          <span className="shrink-0 text-xs text-white/40">{filtered.length}</span>
         </label>
 
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.length === 0 && <p className="text-sm text-white/50">没有符合筛选条件的课程。</p>}
           {filtered.map((tutorial) => {
             const state = progress[tutorial.id] ?? 'unlearned'
             return (
@@ -141,23 +132,23 @@ export function AcademyPage() {
                     <p className="text-sm">
                       {tutorial.title} <span className="text-white/45">{tutorial.trickEn}</span>
                     </p>
-                    <p className="text-xs text-white/50">
-                      {tutorial.instructor} · {DIFFICULTY_LABEL[tutorial.difficulty]}
+                    <p className="flex items-center gap-2 text-xs text-white/50">
+                      <span>{tutorial.instructor}</span>
+                      <span className="border border-white/15 px-1.5 py-0.5 text-[10px] text-white/70">
+                        {DIFFICULTY_LABEL[tutorial.difficulty]}
+                      </span>
                     </p>
                   </div>
                 </button>
-                <div className="flex items-center justify-between border-t border-white/10 px-3 py-2">
-                  <span
-                    className={`text-xs ${
-                      state === 'mastered' ? 'text-[#c6ff00]' : state === 'practicing' ? 'text-[#ff4d00]' : 'text-white/45'
-                    }`}
-                  >
-                    {PROGRESS_LABEL[state]}
-                  </span>
-                  <button type="button" onClick={() => cycle(tutorial.id)} className="border border-white/15 px-2 py-1 text-xs">
-                    更新进度
-                  </button>
-                </div>
+                <button
+                  type="button"
+                  onClick={() => cycle(tutorial.id)}
+                  className={`w-full border-t border-white/10 px-3 py-2 text-left text-xs ${
+                    state === 'mastered' ? 'text-[#c6ff00]' : state === 'practicing' ? 'text-[#ff4d00]' : 'text-white/45'
+                  }`}
+                >
+                  {PROGRESS_LABEL[state]}
+                </button>
               </article>
             )
           })}
@@ -190,34 +181,26 @@ function LessonModal({
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/75 md:items-center md:p-6">
       <button type="button" className="absolute inset-0" aria-label="关闭课程" onClick={onClose} />
-      <div className="relative z-10 max-h-[94vh] w-full max-w-3xl overflow-y-auto border border-white/15 bg-[#121418]">
+      <div className="relative z-10 flex max-h-[94vh] w-full max-w-3xl flex-col overflow-hidden border border-white/15 bg-[#121418]">
         <div className="flex items-start justify-between gap-3 border-b border-white/10 px-4 py-3">
           <div>
-            <p className="text-[11px] tracking-[0.16em] text-[#c6ff00]">{DIFFICULTY_LABEL[tutorial.difficulty]}</p>
             <h2 className="text-xl">
               {tutorial.title} <span className="text-white/45">{tutorial.trickEn}</span>
             </h2>
+            <p className="mt-1 text-xs text-white/50">
+              {tutorial.instructor} · {DIFFICULTY_LABEL[tutorial.difficulty]} · {tutorial.duration}
+            </p>
           </div>
           <button type="button" onClick={onClose} className="border border-white/15 p-2" aria-label="关闭">
             <X size={16} />
           </button>
         </div>
-        <div className="aspect-video bg-black">
-          <iframe
-            title={tutorial.trickEn}
-            src={`https://www.youtube-nocookie.com/embed/${tutorial.youtubeId}`}
-            className="h-full w-full"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-            referrerPolicy="strict-origin-when-cross-origin"
-          />
+        <div className="h-[min(42vh,24rem)] shrink-0 bg-[#0b0c0e]">
+          <YoutubePlayer youtubeId={tutorial.youtubeId} title={tutorial.title} thumbnailUrl={tutorial.thumbnailUrl} />
         </div>
-        <div className="space-y-4 px-4 py-4 text-sm">
-          <p className="text-white/55">
-            讲师 {tutorial.instructor} · {tutorial.duration}
-          </p>
+        <div className="min-h-0 flex-1 space-y-4 overflow-y-auto px-4 py-4 text-sm">
           <div>
-            <h3 className="text-[#ff4d00]">动作分解</h3>
+            <h3 className="text-[#ff4d00]">步骤</h3>
             <ol className="mt-2 list-decimal space-y-2 pl-5 text-white/80">
               {tutorial.steps.map((step) => (
                 <li key={step}>{step}</li>
@@ -232,9 +215,20 @@ function LessonModal({
               ))}
             </ul>
           </div>
+        </div>
+        <div className="flex flex-wrap gap-2 border-t border-white/10 px-4 py-3">
           <button type="button" onClick={onCycle} className="border border-[#c6ff00] px-3 py-2 text-sm text-[#c6ff00]">
-            当前进度：{PROGRESS_LABEL[state]} · 点击切换
+            {PROGRESS_LABEL[state]}
           </button>
+          <a
+            href={tutorial.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 border border-[#ff4d00] px-3 py-2 text-sm text-[#ff4d00] hover:bg-[#ff4d00] hover:text-[#0b0c0e]"
+          >
+            在 YouTube 打开原片
+            <ExternalLink size={14} />
+          </a>
         </div>
       </div>
     </div>

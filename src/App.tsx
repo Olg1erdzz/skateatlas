@@ -17,7 +17,10 @@ export default function App() {
   const [activeVideo, setActiveVideo] = useState<SkateVideo | null>(null)
 
   useEffect(() => {
-    const onHash = () => setTab(tabFromHash())
+    const onHash = () => {
+      setTab(tabFromHash())
+      setActiveVideo(null)
+    }
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setActiveVideo(null)
     }

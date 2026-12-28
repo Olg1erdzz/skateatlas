@@ -151,8 +151,19 @@ select {
   cursor: grab;
 }
 
-.photo-stage:active {
+.photo-stage:active,
+.photo-stage.is-dragging {
   cursor: grabbing;
+}
+
+.photo-stage img {
+  transform-origin: center center;
+  transition: transform 220ms ease;
+  will-change: transform;
+}
+
+.photo-stage.is-dragging img {
+  transition: none;
 }
 
 ::-webkit-scrollbar {

@@ -3,7 +3,7 @@ import { Map, Marker, NavigationControl } from 'maplibre-gl'
 import type { Map as MapLibreMap } from 'maplibre-gl'
 import { ArrowLeft, ExternalLink, Search, X } from 'lucide-react'
 import '../lib/mapWorker'
-import { catalog, matchesQuery, videoCountByCity, videosForCity } from '../lib/catalog'
+import { catalog, isCrewVideo, matchesQuery, videoCountByCity, videosForCity } from '../lib/catalog'
 import type { City, MapBase, SkateVideo, StreetMode, VideoType } from '../types'
 import { VideoCard } from './VideoCard'
 
@@ -332,41 +332,35 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
       </div>
 
       <div className="absolute left-3 top-20 z-20 flex flex-wrap gap-2 md:left-5">
-        {(
-          [
-            ['dark', '暗色地图'],
-            ['voyager', '城市路网'],
-            ['satellite', '卫星图'],
-          ] as const
-        ).map(([id, label]) => (
-          <button
-            key={id}
-            type="button"
-            onClick={() => setBase(id)}
-            className={`border px-2.5 py-1.5 text-xs ${
-              base === id ? 'border-[#c6ff00] bg-[#c6ff00] text-[#0b0c0e]' : 'border-white/20 bg-[#121418]/90 text-white'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
+        {!selected &&
+          (
+            [
+              ['dark', '暗色'],
+              ['voyager', '路网'],
+              ['satellite', '卫星'],
+            ] as const
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setBase(id)}
+              className={`border px-2.5 py-1.5 text-xs ${
+                base === id ? 'border-[#c6ff00] bg-[#c6ff00] text-[#0b0c0e]' : 'border-white/20 bg-[#121418]/90 text-white'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
         {selected && !drawerOpen && (
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
             className="border border-[#ff4d00] bg-[#121418]/90 px-2.5 py-1.5 text-xs text-[#ff4d00]"
           >
-            打开影片列表
+            影片
           </button>
         )}
       </div>
-
-      {!selected && (
-        <div className="pointer-events-none absolute bottom-24 left-3 z-10 hidden max-w-xs border border-white/10 bg-[#0b0c0e]/80 p-3 text-xs text-white/70 md:block">
-          <p className="text-[#ff4d00]">世界地图影片检索</p>
-          <p className="mt-1">橙色标点上的数字是该城市收录的影片数量。点击城市后，地图会飞入标志性滑板据点。</p>
-        </div>
-      )}
 
       {streetOpen && selected && streetMode !== 'map3d' && (
         <StreetCard
@@ -382,8 +376,8 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
       {streetOpen && selected && streetMode === 'map3d' && (
         <div className="absolute bottom-4 left-3 z-20 flex max-w-[calc(100%-1.5rem)] flex-wrap gap-2 md:bottom-5 md:left-5">
           <StreetModeButtons mode={streetMode} onMode={changeStreetMode} />
-          <button type="button" onClick={flyHome} className="border border-white/20 bg-[#121418] px-3 py-2 text-xs">
-            返回世界地图
+          <button type="button" onClick={flyHome} aria-label="返回世界地图" className="border border-white/20 bg-[#121418] p-2 text-white/80">
+            <ArrowLeft size={14} />
           </button>
         </div>
       )}
@@ -405,9 +399,9 @@ function StreetModeButtons({ mode, onMode }: { mode: StreetMode; onMode: (mode: 
     <div className="flex border border-white/15 bg-[#121418]">
       {(
         [
-          ['street', '街景视图'],
-          ['map3d', '3D 街道图'],
-          ['satellite', '卫星图'],
+          ['street', '街景'],
+          ['map3d', '3D'],
+          ['satellite', '卫星'],
         ] as const
       ).map(([id, label]) => (
         <button
@@ -436,14 +430,17 @@ function StreetCard({
   onMode: (mode: StreetMode) => void
   onHome: () => void
 }) {
-  const [svFailed, setSvFailed] = useState(false)
   const [photoFailed, setPhotoFailed] = useState(false)
   const [scale, setScale] = useState(1)
   const [offset, setOffset] = useState({ x: 0, y: 0 })
+  const [dragging, setDragging] = useState(false)
   const drag = useRef<{ x: number; y: number; ox: number; oy: number } | null>(null)
   const sv = city.streetView
-  const embed = `https://maps.google.com/maps?q=${sv.lat},${sv.lng}&layer=c&cbll=${sv.lat},${sv.lng}&cbp=12,${sv.heading},,0,${sv.pitch}&output=svembed`
   const streetLink = `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${sv.lat},${sv.lng}&heading=${sv.heading}&pitch=${sv.pitch}`
+
+  function zoomBy(delta: number) {
+    setScale((value) => Math.min(3, Math.max(1, Number((value + delta).toFixed(2)))))
+  }
 
   return (
     <aside
@@ -452,31 +449,28 @@ function StreetCard({
       }`}
     >
       <div className="flex items-start justify-between gap-3 border-b border-white/10 px-3 py-2">
-        <div>
-          <p className="text-[11px] tracking-[0.16em] text-[#c6ff00]">城市街景视图</p>
-          <h2 className="text-lg text-white">
-            {city.name} <span className="text-sm text-white/50">{city.nameEn}</span>
-          </h2>
-          <p className="text-xs text-white/55">{sv.spotName}</p>
-        </div>
-        <button type="button" onClick={onHome} className="flex items-center gap-1 border border-white/15 px-2 py-1 text-xs">
-          <ArrowLeft size={12} />
-          返回世界地图
+        <h2 className="text-lg text-white">
+          {city.name} <span className="text-sm text-white/50">{city.nameEn}</span>
+        </h2>
+        <button type="button" onClick={onHome} aria-label="返回世界地图" className="border border-white/15 p-2 text-white/80">
+          <ArrowLeft size={14} />
         </button>
       </div>
       <div className="flex flex-wrap gap-2 px-3 py-2">
         <StreetModeButtons mode={mode} onMode={onMode} />
       </div>
-      {mode === 'street' && (
+      {(mode === 'street' || mode === 'satellite') && (
         <div className="space-y-2 px-3 pb-3">
           <div
-            className="photo-stage relative h-36 overflow-hidden border border-white/10 bg-[#0b0c0e] md:h-52"
+            className={`photo-stage relative h-36 overflow-hidden border border-white/10 bg-[#0b0c0e] md:h-64 ${dragging ? 'is-dragging' : ''}`}
             onWheel={(event) => {
               event.preventDefault()
-              setScale((value) => Math.min(3, Math.max(1, value + (event.deltaY > 0 ? -0.12 : 0.12))))
+              zoomBy(event.deltaY > 0 ? -0.12 : 0.12)
             }}
             onPointerDown={(event) => {
+              if ((event.target as HTMLElement).closest('button')) return
               drag.current = { x: event.clientX, y: event.clientY, ox: offset.x, oy: offset.y }
+              setDragging(true)
               event.currentTarget.setPointerCapture(event.pointerId)
             }}
             onPointerMove={(event) => {
@@ -488,6 +482,11 @@ function StreetCard({
             }}
             onPointerUp={() => {
               drag.current = null
+              setDragging(false)
+            }}
+            onPointerCancel={() => {
+              drag.current = null
+              setDragging(false)
             }}
           >
             {!photoFailed ? (
@@ -495,62 +494,52 @@ function StreetCard({
                 src={sv.streetPhotoUrl}
                 alt={sv.spotName}
                 draggable={false}
-                className="h-full w-full object-contain"
+                className="h-full w-full object-cover"
                 style={{ transform: `translate(${offset.x}px, ${offset.y}px) scale(${scale})` }}
                 onError={() => setPhotoFailed(true)}
               />
             ) : (
-              <p className="grid h-full place-items-center px-4 text-center text-xs text-white/55">
-                实景照片暂时无法加载，可改看下方 3D 街道图或卫星图。
-              </p>
+              <div className="h-full bg-[#0b0c0e]" />
             )}
-            <span className="absolute bottom-2 left-2 bg-black/70 px-1.5 py-0.5 text-[10px]">实景照片 · 拖动 / 滚轮缩放</span>
-          </div>
-          {!svFailed ? (
-            <iframe
-              title={`${city.name} 街景`}
-              src={embed}
-              className="h-28 w-full border border-white/10 bg-black md:h-40"
-              loading="lazy"
-              referrerPolicy="strict-origin-when-cross-origin"
-              onError={() => setSvFailed(true)}
-            />
-          ) : (
-            <p className="border border-[#ff4d00]/40 bg-[#ff4d00]/10 px-2 py-2 text-xs text-[#ffb089]">
-              当前网络无法嵌入 Google 街景，已切换为据点实景照片与倾斜街道图。
+            <p className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-3 pb-2.5 pt-8 text-sm text-white">
+              {sv.spotName}
             </p>
-          )}
-          <div className="flex flex-wrap items-center gap-3">
-            <button type="button" className="text-[11px] text-white/50 underline" onClick={() => setSvFailed(true)}>
-              街景无法显示？改看实景照片
-            </button>
-            <a
-              href={streetLink}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 text-[11px] text-[#c6ff00] underline"
-            >
-              在 Google 地图打开街景
-              <ExternalLink size={11} />
-            </a>
+            <div className="absolute right-2 top-2 flex flex-col gap-1">
+              <button
+                type="button"
+                className="grid h-7 w-7 place-items-center border border-white/20 bg-black/70 text-sm text-white"
+                aria-label="放大实景照片"
+                onClick={() => zoomBy(0.25)}
+              >
+                +
+              </button>
+              <button
+                type="button"
+                className="grid h-7 w-7 place-items-center border border-white/20 bg-black/70 text-sm text-white"
+                aria-label="缩小实景照片"
+                onClick={() => zoomBy(-0.25)}
+              >
+                −
+              </button>
+            </div>
           </div>
+          <a
+            href={streetLink}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-full items-center justify-center gap-2 border border-[#c6ff00] bg-[#c6ff00] px-3 py-2 text-sm font-medium text-[#0b0c0e] hover:bg-[#d8ff4d]"
+          >
+            在 Google 街景中查看
+            <ExternalLink size={14} />
+          </a>
         </div>
       )}
-      {mode === 'satellite' && (
-        <p className="px-3 pb-3 text-xs text-white/60">已切换到卫星影像，并停留在 {sv.spotName} 上空。</p>
-      )}
-      <div className="border-t border-white/10 px-3 py-3 text-xs text-white/70">
-        <p>{city.spotDescription}</p>
-        <div className="mt-2 flex flex-wrap gap-1.5">
-          {city.famousSpots.map((spot) => (
-            <span key={spot} className="border border-white/15 px-1.5 py-0.5 text-[11px] text-[#c6ff00]">
-              {spot}
-            </span>
-          ))}
-        </div>
-        <p className="mt-2 text-white/40">
-          {city.country} · {sv.lat.toFixed(4)}, {sv.lng.toFixed(4)}
-        </p>
+      <div className="flex flex-wrap gap-1.5 border-t border-white/10 px-3 py-3">
+        {city.famousSpots.map((spot) => (
+          <span key={spot} className="border border-white/15 px-1.5 py-0.5 text-[11px] text-[#c6ff00]">
+            {spot}
+          </span>
+        ))}
       </div>
     </aside>
   )
@@ -577,7 +566,7 @@ function CityDrawer({
     return videosForCity(city.id).filter((video) => {
       if (filter === 'full-length' && video.type !== 'full-length') return false
       if (filter === 'part' && video.type !== 'part') return false
-      if (filter === 'crew' && video.type !== 'crew') return false
+      if (filter === 'crew' && !isCrewVideo(video.type)) return false
       if (!query.trim()) return true
       return matchesQuery([video.title, video.skater, video.brand, video.spot, video.tags.join(' ')].join(' '), query)
     })
@@ -593,13 +582,10 @@ function CityDrawer({
     >
       <div className="flex items-start justify-between gap-3 border-b border-white/10 px-4 py-3">
         <div>
-          <p className="text-[11px] tracking-[0.16em] text-[#ff4d00]">该地区影片</p>
           <h2 className="text-xl">
             {city.name} <span className="text-sm text-white/45">{city.nameEn}</span>
           </h2>
-          <p className="text-xs text-white/50">
-            {city.country} · {videosForCity(city.id).length} 部
-          </p>
+          <p className="text-xs text-white/50">{videosForCity(city.id).length}</p>
         </div>
         <div className="flex gap-2">
           <button type="button" onClick={onHome} className="border border-white/15 px-2 py-1 text-xs md:hidden">
@@ -635,20 +621,16 @@ function CityDrawer({
           <input
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="在本城市检索片名、滑手、据点"
+            placeholder="搜索"
             className="w-full bg-transparent outline-none placeholder:text-white/30"
           />
         </label>
       </div>
       <div className="grid flex-1 grid-cols-1 gap-3 overflow-y-auto p-4">
-        {videos.length === 0 && <p className="text-sm text-white/50">没有符合条件的影片。</p>}
         {videos.map((video) => (
           <VideoCard key={video.id} video={video} onOpen={onOpenVideo} />
         ))}
       </div>
-      <p className="border-t border-white/10 px-4 py-2 text-[11px] text-white/35">
-        纪录片会出现在「全部」中，可用影片库按类型筛选。
-      </p>
     </aside>
   )
 }
