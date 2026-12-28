@@ -25,9 +25,14 @@ const SATELLITE_STYLE = {
 
 const WORLD = { center: [12, 18] as [number, number], zoom: 1.55, pitch: 0, bearing: 0 }
 
+function mobileWorldSpan() {
+  return Math.max(Math.min(window.innerWidth - 24, window.innerHeight - 168), 240)
+}
+
 function worldView() {
   if (typeof window !== 'undefined' && window.innerWidth < 768) {
-    return { center: [8, 18] as [number, number], zoom: 0.05, pitch: 0, bearing: 0 }
+    const zoom = Math.log2(mobileWorldSpan() / 512)
+    return { center: [12, 18] as [number, number], zoom, pitch: 0, bearing: 0 }
   }
   return WORLD
 }
@@ -49,35 +54,6 @@ function styleFor(base: MapBase) {
   return DARK_STYLE
 }
 
-function rasterTiles(base: MapBase) {
-  const path = base === 'voyager' ? 'rastertiles/voyager' : 'dark_all'
-  return ['a', 'b', 'c', 'd'].map((host) => `https://${host}.basemaps.cartocdn.com/${path}/{z}/{x}/{y}.png`)
-}
-
-function ensureRasterUnderlay(map: MapLibreMap, base: MapBase) {
-  if (base === 'satellite' || !map.isStyleLoaded()) return
-  if (map.getLayer('raster-underlay')) map.removeLayer('raster-underlay')
-  if (map.getSource('raster-underlay')) map.removeSource('raster-underlay')
-  map.addSource('raster-underlay', {
-    type: 'raster',
-    tiles: rasterTiles(base),
-    tileSize: 256,
-    attribution: '© OpenStreetMap © CARTO',
-  })
-  const layers = map.getStyle().layers ?? []
-  const backgroundIndex = layers.findIndex((layer) => layer.type === 'background')
-  const beforeId = layers[backgroundIndex + 1]?.id
-  map.addLayer(
-    {
-      id: 'raster-underlay',
-      type: 'raster',
-      source: 'raster-underlay',
-      paint: { 'raster-opacity': 1 },
-    },
-    beforeId,
-  )
-}
-
 function spreadMarkers(map: MapLibreMap, records: MarkerRecord[]) {
   if (map.getZoom() >= 4.6) {
     records.forEach(({ marker }) => marker.setOffset([0, 0]))
@@ -95,7 +71,7 @@ function spreadMarkers(map: MapLibreMap, records: MarkerRecord[]) {
         const dx = b.x + b.ox - (a.x + a.ox)
         const dy = b.y + b.oy - (a.y + a.oy)
         const dist = Math.hypot(dx, dy) || 0.01
-        const min = window.innerWidth < 768 ? 46 : 36
+        const min = window.innerWidth < 768 ? 34 : 36
         if (dist < min) {
           const push = (min - dist) / 2
           const ux = dx / dist
@@ -108,7 +84,14 @@ function spreadMarkers(map: MapLibreMap, records: MarkerRecord[]) {
       }
     }
   }
-  points.forEach(({ record, ox, oy }) => record.marker.setOffset([ox, oy]))
+  const width = map.getContainer().clientWidth
+  const height = map.getContainer().clientHeight
+  const pad = 20
+  points.forEach(({ record, x, y, ox, oy }) => {
+    const clampedX = Math.min(width - pad, Math.max(pad, x + ox))
+    const clampedY = Math.min(height - pad, Math.max(pad, y + oy))
+    record.marker.setOffset([clampedX - x, clampedY - y])
+  })
 }
 
 export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
@@ -141,6 +124,7 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
       pitch: 0,
       bearing: 0,
       maxPitch: 85,
+      minZoom: -1.2,
       attributionControl: { compact: true },
     })
     map.addControl(new NavigationControl({ visualizePitch: true }), 'bottom-left')
@@ -152,7 +136,6 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
     map.on('moveend', relayout)
     map.on('zoomend', relayout)
     map.on('load', () => {
-      ensureRasterUnderlay(map, baseRef.current)
       map.resize()
       if (window.innerWidth < 768) {
         const home = worldView()
@@ -213,13 +196,28 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
   useEffect(() => {
     const map = mapRef.current
     if (!map) return
+    const frame = window.requestAnimationFrame(() => {
+      map.resize()
+      if (!selected && window.innerWidth < 768) {
+        const home = worldView()
+        map.setPadding({ top: 0, bottom: 0, left: 0, right: 0 })
+        map.jumpTo({ center: home.center, zoom: home.zoom, pitch: 0, bearing: 0 })
+        setZoomed(false)
+        spreadMarkers(map, markersRef.current)
+      }
+    })
+    return () => window.cancelAnimationFrame(frame)
+  }, [selected])
+
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map) return
     if (!styleReady.current) {
       styleReady.current = true
       return
     }
     map.setStyle(styleFor(base))
     map.once('style.load', () => {
-      ensureRasterUnderlay(map, base)
       map.resize()
       markersRef.current.forEach(({ marker }) => marker.addTo(map))
       spreadMarkers(map, markersRef.current)
@@ -287,6 +285,7 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
     setSelected(null)
     setDrawerOpen(false)
     setBase('dark')
+    if (window.innerWidth < 768) return
     map.resize()
     const home = worldView()
     map.flyTo({
@@ -327,7 +326,13 @@ export function MapExplorer({ onOpenVideo }: MapExplorerProps) {
         drawerOpen ? 'drawer-open' : ''
       }`}
     >
-      <div className="absolute inset-0">
+      <div
+        className={
+          selected
+            ? 'absolute inset-0'
+            : 'absolute inset-x-0 top-24 mx-auto aspect-square w-[min(calc(100vw-1.5rem),calc(100svh-10.5rem))] md:inset-0 md:top-0 md:mx-0 md:aspect-auto md:h-auto md:w-auto'
+        }
+      >
         <div ref={containerRef} className="h-full w-full" />
       </div>
 

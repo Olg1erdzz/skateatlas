@@ -4,7 +4,7 @@
 
 ## 功能
 
-- 世界地图检索：MapLibre GL，Carto 暗色 / 路网与 Esri 卫星图，无需 API key
+- 世界地图检索：MapLibre GL，Carto 矢量暗色 / 路网与 Esri 卫星图，无需 API key
 - 城市街景：据点实景照片平移缩放、3D 街道图与卫星图切换，并可在 Google 街景中打开该坐标
 - 影片库：按城市、类型、年代与经典标记筛选
 - 教学中心：分类课程、难度筛选，学习进度保存在 `localStorage`
