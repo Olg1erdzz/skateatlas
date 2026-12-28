@@ -1,0 +1,2797 @@
+{
+  "cities": [
+    {
+      "id": "san-francisco",
+      "name": "旧金山",
+      "nameEn": "San Francisco",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 37.7955,
+      "lng": -122.3937,
+      "famousSpots": [
+        "EMB",
+        "Pier 7",
+        "Hubba Hideout",
+        "Wallenberg"
+      ],
+      "spotDescription": "Embarcadero 一带的砖砌广场曾是 90 年代街头滑板的圣地。EMB 的台阶、矮墙与海湾光线，塑造了 Video Days 之后一整代西海岸街头影像。",
+      "streetView": {
+        "lat": 37.7956,
+        "lng": -122.3934,
+        "heading": 210,
+        "pitch": 5,
+        "spotName": "EMB · Justin Herman Plaza",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Embarcadero%2C_San_Francisco.jpg/1280px-The_Embarcadero%2C_San_Francisco.jpg"
+      }
+    },
+    {
+      "id": "los-angeles",
+      "name": "洛杉矶",
+      "nameEn": "Los Angeles",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 34.1016,
+      "lng": -118.3267,
+      "famousSpots": [
+        "Hollywood High 16",
+        "West LA Courthouse",
+        "Lockwood",
+        "El Toro"
+      ],
+      "spotDescription": "洛杉矶是现代街头滑板工业的中心。Girl、Chocolate、Baker、Emerica 的大量经典全长都在这座城市的学校、法院与街区完成。",
+      "streetView": {
+        "lat": 34.1018,
+        "lng": -118.3392,
+        "heading": 90,
+        "pitch": 0,
+        "spotName": "Hollywood High 16",
+        "streetPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HollywoodHighSchool.jpg"
+      }
+    },
+    {
+      "id": "santa-barbara",
+      "name": "圣巴巴拉",
+      "nameEn": "Santa Barbara",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 34.4208,
+      "lng": -119.6982,
+      "famousSpots": [
+        "Santa Barbara waterfront",
+        "Powell era spots",
+        "Lighthouse"
+      ],
+      "spotDescription": "Powell Peralta 与 Bones Brigade 的故乡气质仍留在这座海滨城市。80 年代的 vert 与街头过渡影像，很多都从这里出发。",
+      "streetView": {
+        "lat": 34.4195,
+        "lng": -119.6989,
+        "heading": 180,
+        "pitch": 0,
+        "spotName": "Santa Barbara Downtown",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Barbara_Downtown_%28may_2012%29_%282%29_%28cropped%29.jpg/1280px-Santa_Barbara_Downtown_%28may_2012%29_%282%29_%28cropped%29.jpg"
+      }
+    },
+    {
+      "id": "huntington-beach",
+      "name": "亨廷顿海滩",
+      "nameEn": "Huntington Beach",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 33.6553,
+      "lng": -118.0004,
+      "famousSpots": [
+        "HB Pier",
+        "Huntington Beach skatepark",
+        "OC schoolyards"
+      ],
+      "spotDescription": "橙县海岸线养出了 Toy Machine、早期 Zero 一脉的粗粝街头风格。Welcome to Hell 的速度与冲撞，和这座冲浪城的气质绑在一起。",
+      "streetView": {
+        "lat": 33.655,
+        "lng": -118.0035,
+        "heading": 240,
+        "pitch": 0,
+        "spotName": "Huntington Beach Pier",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Huntington_Beach_CA_USA_%28cropped%29.jpg/1280px-Huntington_Beach_CA_USA_%28cropped%29.jpg"
+      }
+    },
+    {
+      "id": "new-york",
+      "name": "纽约",
+      "nameEn": "New York City",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 40.7132,
+      "lng": -73.9968,
+      "famousSpots": [
+        "Brooklyn Banks",
+        "LES",
+        "Brooklyn Bridge banks",
+        "Supreme NYC"
+      ],
+      "spotDescription": "曼哈顿桥下的 Brooklyn Banks 曾是东岸最著名的砖砌 bank。纽约滑板影像更冷、更硬，从 Eastern Exposure 一路走到 Supreme 的 cherry。",
+      "streetView": {
+        "lat": 40.713,
+        "lng": -73.9975,
+        "heading": 40,
+        "pitch": 8,
+        "spotName": "Brooklyn Banks",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brooklyn_Banks_%284094206902%29.jpg/1280px-Brooklyn_Banks_%284094206902%29.jpg"
+      }
+    },
+    {
+      "id": "philadelphia",
+      "name": "费城",
+      "nameEn": "Philadelphia",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 39.9543,
+      "lng": -75.1656,
+      "famousSpots": [
+        "Love Park",
+        "LOVE sculpture",
+        "City Hall",
+        "Municipal Plaza"
+      ],
+      "spotDescription": "Love Park 的喷泉缺口与大理石台面，是 90 到 2000 年代东岸滑板影像的图腾。市政禁滑与拆除并没有抹掉它在影片史里的位置。",
+      "streetView": {
+        "lat": 39.9542,
+        "lng": -75.1657,
+        "heading": 160,
+        "pitch": 0,
+        "spotName": "Love Park · JFK Plaza",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Philadelphia_city_hall.jpg/1280px-Philadelphia_city_hall.jpg"
+      }
+    },
+    {
+      "id": "boston",
+      "name": "波士顿",
+      "nameEn": "Boston",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 42.3603,
+      "lng": -71.058,
+      "famousSpots": [
+        "City Hall Plaza",
+        "Government Center",
+        "Harvard ledges"
+      ],
+      "spotDescription": "波士顿的砖墙、市政广场与漫长冬天，逼出了极干净的技术流。Coliseum 店牌影片与 PJ Ladd 的个人篇章，是这座城市最硬的名片。",
+      "streetView": {
+        "lat": 42.3601,
+        "lng": -71.0578,
+        "heading": 200,
+        "pitch": 5,
+        "spotName": "Boston City Hall Plaza",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Boston_City_Hall_Plaza_2019_P1020783.jpg/1280px-Boston_City_Hall_Plaza_2019_P1020783.jpg"
+      }
+    },
+    {
+      "id": "dayton",
+      "name": "代顿",
+      "nameEn": "Dayton",
+      "country": "美国",
+      "countryEn": "USA",
+      "region": "north-america",
+      "lat": 39.7589,
+      "lng": -84.1916,
+      "famousSpots": [
+        "Alien Workshop warehouse",
+        "Dayton streets",
+        "Ohio DIY spots"
+      ],
+      "spotDescription": "Alien Workshop 从俄亥俄工业城市长出来，把实验影像、手绘板面和街头技术拧成一种独特美学。Photosynthesis 与 Mind Field 是这条线索的两座高峰。",
+      "streetView": {
+        "lat": 39.7589,
+        "lng": -84.1916,
+        "heading": 120,
+        "pitch": 0,
+        "spotName": "Downtown Dayton",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dayton_Skyline_-_Sunset_September_2022_%28cropped%29.jpg/1280px-Dayton_Skyline_-_Sunset_September_2022_%28cropped%29.jpg"
+      }
+    },
+    {
+      "id": "barcelona",
+      "name": "巴塞罗那",
+      "nameEn": "Barcelona",
+      "country": "西班牙",
+      "countryEn": "Spain",
+      "region": "europe",
+      "lat": 41.3831,
+      "lng": 2.1667,
+      "famousSpots": [
+        "MACBA",
+        "MACBA ledge",
+        "Sants",
+        "Paral·lel"
+      ],
+      "spotDescription": "MACBA 广场的花岗岩地面与那条长 ledge，让巴塞罗那成为欧洲街头滑板的朝圣地。几乎每一代欧洲与国际队伍都在这里留下过片段。",
+      "streetView": {
+        "lat": 41.383,
+        "lng": 2.1665,
+        "heading": 300,
+        "pitch": 4,
+        "spotName": "MACBA · Plaça dels Àngels",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Skater_girl%2C_Pla%C3%A7a_dels_%C3%80ngels%2C_Barcelona%2C_2023.jpg/1280px-Skater_girl%2C_Pla%C3%A7a_dels_%C3%80ngels%2C_Barcelona%2C_2023.jpg"
+      }
+    },
+    {
+      "id": "london",
+      "name": "伦敦",
+      "nameEn": "London",
+      "country": "英国",
+      "countryEn": "UK",
+      "region": "europe",
+      "lat": 51.5065,
+      "lng": -0.1163,
+      "famousSpots": [
+        "Southbank",
+        "Undercroft",
+        "Southbank Centre",
+        "Palace spots"
+      ],
+      "spotDescription": "Southbank Undercroft 从 1970 年代起就是持续使用的滑板空间。伦敦影像冷静、潮湿，Palace 与本地队伍把这座城市写成了另一种街头语言。",
+      "streetView": {
+        "lat": 51.5064,
+        "lng": -0.1167,
+        "heading": 80,
+        "pitch": 0,
+        "spotName": "Southbank Undercroft",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/South_Bank_skate_park.jpg/1280px-South_Bank_skate_park.jpg"
+      }
+    },
+    {
+      "id": "paris",
+      "name": "巴黎",
+      "nameEn": "Paris",
+      "country": "法国",
+      "countryEn": "France",
+      "region": "europe",
+      "lat": 48.8675,
+      "lng": 2.3636,
+      "famousSpots": [
+        "République",
+        "Bercy",
+        "Bastille",
+        "Trocadéro"
+      ],
+      "spotDescription": "République 广场的开阔石面与人流，让巴黎街头滑板始终带着表演性。这里既是本地据点，也是欧洲巡游影片反复停留的一站。",
+      "streetView": {
+        "lat": 48.8674,
+        "lng": 2.3638,
+        "heading": 45,
+        "pitch": 0,
+        "spotName": "Place de la République",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Place_de_la_Republique%2C_Monument_for_Gloire_de_la_Republique_Francaise_%282%29.JPG/1280px-Place_de_la_Republique%2C_Monument_for_Gloire_de_la_Republique_Francaise_%282%29.JPG"
+      }
+    },
+    {
+      "id": "berlin",
+      "name": "柏林",
+      "nameEn": "Berlin",
+      "country": "德国",
+      "countryEn": "Germany",
+      "region": "europe",
+      "lat": 52.5219,
+      "lng": 13.4132,
+      "famousSpots": [
+        "Alexanderplatz",
+        "Berlin plazas",
+        "Mellowpark"
+      ],
+      "spotDescription": "柏林的广场、砖墙与宽阔人行道，适合大线路和团队巡游。Thrasher 的城市特辑多次把这里写成欧洲街头的中转站。",
+      "streetView": {
+        "lat": 52.5219,
+        "lng": 13.4132,
+        "heading": 10,
+        "pitch": 0,
+        "spotName": "Alexanderplatz",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Alexanderplatz_by_the_night_-_ProtoplasmaKid.webm/1280px-Alexanderplatz_by_the_night_-_ProtoplasmaKid.webm.jpg"
+      }
+    },
+    {
+      "id": "malmo",
+      "name": "马尔默",
+      "nameEn": "Malmö",
+      "country": "瑞典",
+      "countryEn": "Sweden",
+      "region": "europe",
+      "lat": 55.6134,
+      "lng": 12.9768,
+      "famousSpots": [
+        "Stapelbäddsparken",
+        "TBS",
+        "Bryggeriet"
+      ],
+      "spotDescription": "马尔默的 DIY 混凝土与 Polar 美学改变了 2010 年代的欧洲滑板想象。no comply、wallride 和松弛的街头节奏，很多都从这里传出去。",
+      "streetView": {
+        "lat": 55.6136,
+        "lng": 12.9764,
+        "heading": 150,
+        "pitch": 0,
+        "spotName": "Stapelbäddsparken",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Stapelb%C3%A4ddsparken_2019.jpg/1280px-Stapelb%C3%A4ddsparken_2019.jpg"
+      }
+    },
+    {
+      "id": "copenhagen",
+      "name": "哥本哈根",
+      "nameEn": "Copenhagen",
+      "country": "丹麦",
+      "countryEn": "Denmark",
+      "region": "europe",
+      "lat": 55.6846,
+      "lng": 12.5684,
+      "famousSpots": [
+        "Israels Plads",
+        "Copenhagen plazas",
+        "Fælledparken"
+      ],
+      "spotDescription": "哥本哈根把城市广场改造成可滑的公共空间。平整石面、低矮障碍和北欧光线，让它成为夏季欧洲巡游的必停城市。",
+      "streetView": {
+        "lat": 55.6845,
+        "lng": 12.5683,
+        "heading": 70,
+        "pitch": 0,
+        "spotName": "Israels Plads",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Israels_Plads_%28Copenhagen%29.jpg/1280px-Israels_Plads_%28Copenhagen%29.jpg"
+      }
+    },
+    {
+      "id": "tokyo",
+      "name": "东京",
+      "nameEn": "Tokyo",
+      "country": "日本",
+      "countryEn": "Japan",
+      "region": "asia",
+      "lat": 35.6618,
+      "lng": 139.7015,
+      "famousSpots": [
+        "Miyashita Park",
+        "Shibuya",
+        "Tokyo ledges",
+        "Station plazas"
+      ],
+      "spotDescription": "东京街头干净、紧凑，动作往往更精密。从本地队伍到 Nike SB、Lakai 的城市特辑，都在记录这座城市独特的节奏与礼仪。",
+      "streetView": {
+        "lat": 35.6617,
+        "lng": 139.7016,
+        "heading": 190,
+        "pitch": 0,
+        "spotName": "Miyashita Park · Shibuya",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Miyashita_Park_200802l.jpg/1280px-Miyashita_Park_200802l.jpg"
+      }
+    },
+    {
+      "id": "shanghai",
+      "name": "上海",
+      "nameEn": "Shanghai",
+      "country": "中国",
+      "countryEn": "China",
+      "region": "asia",
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "famousSpots": [
+        "People's Square",
+        "Shanghai plazas",
+        "Bund area",
+        "SMP"
+      ],
+      "spotDescription": "上海是中国当代街头滑板最活跃的城市之一。广场、滨江与新建公共空间，吸引了本地滑手和国际队伍反复拍摄。",
+      "streetView": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "heading": 100,
+        "pitch": 0,
+        "spotName": "人民广场",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/People_Square_seen_from_Urban_Planning_Exhibition_Center.JPG/1280px-People_Square_seen_from_Urban_Planning_Exhibition_Center.JPG"
+      }
+    },
+    {
+      "id": "hong-kong",
+      "name": "香港",
+      "nameEn": "Hong Kong",
+      "country": "中国",
+      "countryEn": "China",
+      "region": "asia",
+      "lat": 22.281,
+      "lng": 114.158,
+      "famousSpots": [
+        "Central",
+        "Tsim Sha Tsui",
+        "Hong Kong ledges",
+        "Harbour spots"
+      ],
+      "spotDescription": "香港的坡道、窄街与高密度建筑，逼出了快速、贴地的街头线路。国际队伍常把这里写成亚洲巡游里最陡、最挤的一站。",
+      "streetView": {
+        "lat": 22.294,
+        "lng": 114.172,
+        "heading": 320,
+        "pitch": 0,
+        "spotName": "Victoria Harbour · Tsim Sha Tsui",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vista_del_Puerto_de_Victoria_desde_Sky100%2C_Hong_Kong%2C_2013-08-09%2C_DD_10.JPG/1280px-Vista_del_Puerto_de_Victoria_desde_Sky100%2C_Hong_Kong%2C_2013-08-09%2C_DD_10.JPG"
+      }
+    },
+    {
+      "id": "sao-paulo",
+      "name": "圣保罗",
+      "nameEn": "São Paulo",
+      "country": "巴西",
+      "countryEn": "Brazil",
+      "region": "south-america",
+      "lat": -23.5486,
+      "lng": -46.6447,
+      "famousSpots": [
+        "Praça Roosevelt",
+        "Roosevelt square",
+        "Centro spots"
+      ],
+      "spotDescription": "Praça Roosevelt 是南美最著名的街头广场之一。圣保罗的滑板文化热烈、密集，广场夜滑几乎成了这座城市的日常仪式。",
+      "streetView": {
+        "lat": -23.5486,
+        "lng": -46.6447,
+        "heading": 30,
+        "pitch": 0,
+        "spotName": "Praça Roosevelt",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Pra%C3%A7a_Franklin_Roosevelt_-_panoramio.jpg/1280px-Pra%C3%A7a_Franklin_Roosevelt_-_panoramio.jpg"
+      }
+    },
+    {
+      "id": "melbourne",
+      "name": "墨尔本",
+      "nameEn": "Melbourne",
+      "country": "澳大利亚",
+      "countryEn": "Australia",
+      "region": "oceania",
+      "lat": -37.8027,
+      "lng": 144.9632,
+      "famousSpots": [
+        "Lincoln Square",
+        "Melbourne CBD",
+        "Flinders ledges"
+      ],
+      "spotDescription": "墨尔本的巷道、广场与潮湿天气，养出了非常扎实的街头队伍。Nike SB 与本地滑手的城市影片，把这里写成南半球的重要一站。",
+      "streetView": {
+        "lat": -37.8025,
+        "lng": 144.9631,
+        "heading": 15,
+        "pitch": 0,
+        "spotName": "Lincoln Square",
+        "streetPhotoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rotor_One_Helicopter_Flying_over_Melbourne_City_CBD.jpg/1280px-Rotor_One_Helicopter_Flying_over_Melbourne_City_CBD.jpg"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": "v-yeah-right",
+      "title": "Yeah Right!",
+      "skater": "Girl & Chocolate Team",
+      "brand": "Girl Skateboards",
+      "year": 2003,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles streets",
+      "youtubeId": "v9gyNajxuvQ",
+      "tags": [
+        "Girl",
+        "Spike Jonze",
+        "classic",
+        "LA"
+      ],
+      "isClassic": true,
+      "description": "Ty Evans 与 Spike Jonze 执导的 Girl 全长。超慢动作开场、Invisible Board 与 Eric Koston 的终章，把它钉进了滑板影像史。",
+      "url": "https://www.youtube.com/watch?v=v9gyNajxuvQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/v9gyNajxuvQ/hqdefault.jpg",
+      "duration": "1:10:52"
+    },
+    {
+      "id": "v-mouse",
+      "title": "Mouse",
+      "skater": "Girl Team",
+      "brand": "Girl Skateboards",
+      "year": 1996,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "Qp_vOLB-OUE",
+      "tags": [
+        "Girl",
+        "Spike Jonze",
+        "90s"
+      ],
+      "isClassic": true,
+      "description": "Girl 第二部长片，由 Spike Jonze 与 Rick Howard 执导。Eric Koston、Guy Mariano 等人的篇章，定义了 90 年代中期的技术审美。",
+      "url": "https://www.youtube.com/watch?v=Qp_vOLB-OUE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Qp_vOLB-OUE/hqdefault.jpg",
+      "duration": "37:53"
+    },
+    {
+      "id": "v-hot-chocolate",
+      "title": "Hot Chocolate",
+      "skater": "Chocolate Team",
+      "brand": "Chocolate Skateboards",
+      "year": 2004,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "wELSwQ1e8Dw",
+      "tags": [
+        "Chocolate",
+        "Girl",
+        "LA"
+      ],
+      "isClassic": true,
+      "description": "Chocolate 的经典全长，和 Girl 共享同一套洛杉矶街头语法，却更松、更怪、更有队伍气味。",
+      "url": "https://www.youtube.com/watch?v=wELSwQ1e8Dw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wELSwQ1e8Dw/hqdefault.jpg",
+      "duration": "53:27"
+    },
+    {
+      "id": "v-pretty-sweet",
+      "title": "Pretty Sweet",
+      "skater": "Girl & Chocolate Team",
+      "brand": "Girl / Chocolate",
+      "year": 2012,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "e5I9C6ntrxA",
+      "tags": [
+        "Girl",
+        "Chocolate",
+        "2010s"
+      ],
+      "isClassic": true,
+      "description": "Girl 与 Chocolate 的大型全长，把两队世代交替拍成一部漫长、华丽又疲惫的洛杉矶公路片。",
+      "url": "https://www.youtube.com/watch?v=e5I9C6ntrxA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/e5I9C6ntrxA/hqdefault.jpg",
+      "duration": "1:18:02"
+    },
+    {
+      "id": "v-fully-flared",
+      "title": "Fully Flared",
+      "skater": "Lakai Team",
+      "brand": "Lakai",
+      "year": 2007,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles / San Francisco",
+      "youtubeId": "YD-_HeCZRl0",
+      "tags": [
+        "Lakai",
+        "Spike Jonze",
+        "Guy Mariano"
+      ],
+      "isClassic": true,
+      "description": "Lakai 的里程碑全长。Guy Mariano 的回归篇章与 Mike Carroll 的稳定输出，让这部片子成为 2000 年代技术流的标尺。",
+      "url": "https://www.youtube.com/watch?v=YD-_HeCZRl0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/YD-_HeCZRl0/hqdefault.jpg",
+      "duration": "1:29:11"
+    },
+    {
+      "id": "v-mariano-flared",
+      "title": "Guy Mariano — Fully Flared",
+      "skater": "Guy Mariano",
+      "brand": "Lakai",
+      "year": 2007,
+      "type": "part",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "9zAkKw-taAk",
+      "tags": [
+        "Guy Mariano",
+        "part",
+        "Lakai"
+      ],
+      "isClassic": true,
+      "description": "Fully Flared 中最被反复回看的个人篇章之一。Mariano 把消失多年后的回归，滑成了一次干净利落的宣言。",
+      "url": "https://www.youtube.com/watch?v=9zAkKw-taAk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9zAkKw-taAk/hqdefault.jpg",
+      "duration": "7:06"
+    },
+    {
+      "id": "v-carroll-flared",
+      "title": "Mike Carroll — Fully Flared",
+      "skater": "Mike Carroll",
+      "brand": "Lakai",
+      "year": 2007,
+      "type": "part",
+      "cityId": "san-francisco",
+      "spot": "San Francisco",
+      "youtubeId": "kdEfJaafJgI",
+      "tags": [
+        "Mike Carroll",
+        "part",
+        "SF"
+      ],
+      "isClassic": true,
+      "description": "Carroll 在 Fully Flared 里的篇章，延续了他从 EMB 时代带过来的稳定、低重心街头风格。",
+      "url": "https://www.youtube.com/watch?v=kdEfJaafJgI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kdEfJaafJgI/hqdefault.jpg",
+      "duration": "5:09"
+    },
+    {
+      "id": "v-menikmati",
+      "title": "Menikmati",
+      "skater": "éS Team",
+      "brand": "éS",
+      "year": 2000,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Southern California",
+      "youtubeId": "-i4lUMBLLIA",
+      "tags": [
+        "éS",
+        "Tom Penny",
+        "Eric Koston"
+      ],
+      "isClassic": true,
+      "description": "Fred Mortagne 拍摄的 éS 全长。Tom Penny、Eric Koston、Arto Saari 的篇章，把世纪之交的街头技术推到极高的完成度。",
+      "url": "https://www.youtube.com/watch?v=-i4lUMBLLIA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-i4lUMBLLIA/hqdefault.jpg",
+      "duration": "1:34:17"
+    },
+    {
+      "id": "v-koston-menikmati",
+      "title": "Eric Koston — Menikmati",
+      "skater": "Eric Koston",
+      "brand": "éS",
+      "year": 2000,
+      "type": "part",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "HuvE1wLMmJc",
+      "tags": [
+        "Eric Koston",
+        "part",
+        "Thrasher"
+      ],
+      "isClassic": true,
+      "description": "Koston 在 Menikmati 中的经典个人篇章，动作选择克制，落地却几乎没有多余的晃动。",
+      "url": "https://www.youtube.com/watch?v=HuvE1wLMmJc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HuvE1wLMmJc/hqdefault.jpg",
+      "duration": "6:13"
+    },
+    {
+      "id": "v-stay-gold",
+      "title": "Stay Gold",
+      "skater": "Emerica Team",
+      "brand": "Emerica",
+      "year": 2010,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "e_fKdC9l15g",
+      "tags": [
+        "Emerica",
+        "Andrew Reynolds",
+        "Leo Romero"
+      ],
+      "isClassic": true,
+      "description": "Emerica 2010 年全长。Andrew Reynolds 的终章与整队的街头火力，让 Stay Gold 成为品牌影像的代表作。",
+      "url": "https://www.youtube.com/watch?v=e_fKdC9l15g",
+      "thumbnailUrl": "https://i.ytimg.com/vi/e_fKdC9l15g/hqdefault.jpg",
+      "duration": "1:00:13"
+    },
+    {
+      "id": "v-this-is-skateboarding",
+      "title": "This Is Skateboarding",
+      "skater": "Emerica Team",
+      "brand": "Emerica",
+      "year": 2003,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Global / Los Angeles",
+      "youtubeId": "wkvwxVt3jI0",
+      "tags": [
+        "Emerica",
+        "tour",
+        "Andrew Reynolds"
+      ],
+      "isClassic": true,
+      "description": "Emerica 用两年巡游回答“什么是滑板”。城市切换很快，队伍状态却始终绷紧。",
+      "url": "https://www.youtube.com/watch?v=wkvwxVt3jI0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/wkvwxVt3jI0/hqdefault.jpg",
+      "duration": "45:07"
+    },
+    {
+      "id": "v-reynolds-tis",
+      "title": "Andrew Reynolds — This Is Skateboarding",
+      "skater": "Andrew Reynolds",
+      "brand": "Emerica",
+      "year": 2003,
+      "type": "part",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "VQTXrft9vKA",
+      "tags": [
+        "Andrew Reynolds",
+        "part",
+        "Thrasher"
+      ],
+      "isClassic": true,
+      "description": "Reynolds 在 This Is Skateboarding 中的经典片段合集，力量、高度和稳定性都极具辨识度。",
+      "url": "https://www.youtube.com/watch?v=VQTXrft9vKA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VQTXrft9vKA/hqdefault.jpg",
+      "duration": "5:09"
+    },
+    {
+      "id": "v-dying-to-live",
+      "title": "Dying to Live",
+      "skater": "Zero Team",
+      "brand": "Zero Skateboards",
+      "year": 2002,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "iB2RT-hyD58",
+      "tags": [
+        "Zero",
+        "Jamie Thomas",
+        "Chris Cole"
+      ],
+      "isClassic": true,
+      "description": "Zero 最著名的全长之一。Jamie Thomas 把队伍拍成一部又狠又长的街头纪录片，Chris Cole 等人在其中完成成名篇章。",
+      "url": "https://www.youtube.com/watch?v=iB2RT-hyD58",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iB2RT-hyD58/hqdefault.jpg",
+      "duration": "1:42:49"
+    },
+    {
+      "id": "v-baker-3",
+      "title": "Baker 3",
+      "skater": "Baker Team",
+      "brand": "Baker",
+      "year": 2005,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "T-64_HO5bJo",
+      "tags": [
+        "Baker",
+        "LA",
+        "crew"
+      ],
+      "isClassic": true,
+      "description": "Baker 最广为人知的全长。粗口、速度和毫不修饰的洛杉矶街头，构成了品牌最鲜明的影像性格。",
+      "url": "https://www.youtube.com/watch?v=T-64_HO5bJo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/T-64_HO5bJo/hqdefault.jpg",
+      "duration": "55:38"
+    },
+    {
+      "id": "v-baker-deathwish",
+      "title": "Baker Has a Deathwish",
+      "skater": "Baker / Deathwish",
+      "brand": "Baker / Deathwish",
+      "year": 2008,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "0g-ZNugwRgo",
+      "tags": [
+        "Baker",
+        "Deathwish",
+        "LA"
+      ],
+      "isClassic": true,
+      "description": "Baker 与 Deathwish 的联合全长，把两队的街头火力叠在一起，是 2000 年代末洛杉矶队伍片的代表。",
+      "url": "https://www.youtube.com/watch?v=0g-ZNugwRgo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0g-ZNugwRgo/hqdefault.jpg",
+      "duration": "1:07:16"
+    },
+    {
+      "id": "v-the-end",
+      "title": "The End",
+      "skater": "Birdhouse Team",
+      "brand": "Birdhouse",
+      "year": 1998,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Southern California",
+      "youtubeId": "kPjzMDPJALE",
+      "tags": [
+        "Birdhouse",
+        "Tony Hawk",
+        "Heath Kirchart"
+      ],
+      "isClassic": true,
+      "description": "Birdhouse 90 年代末的全长。Heath Kirchart、Jeremy Klein 等人的篇章，记录了 vert 余晖与街头崛起交叠的年代。",
+      "url": "https://www.youtube.com/watch?v=kPjzMDPJALE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kPjzMDPJALE/hqdefault.jpg",
+      "duration": "41:15"
+    },
+    {
+      "id": "v-questionable",
+      "title": "Questionable",
+      "skater": "Plan B Team",
+      "brand": "Plan B",
+      "year": 1992,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
+      "youtubeId": "Vi8yQ2IDkdI",
+      "tags": [
+        "Plan B",
+        "90s",
+        "Danny Way"
+      ],
+      "isClassic": true,
+      "description": "Plan B 早期全长，街头技术刚刚从 vert 体系里长出来。它是理解 90 年代初洛杉矶滑板转向的关键文本。",
+      "url": "https://www.youtube.com/watch?v=Vi8yQ2IDkdI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Vi8yQ2IDkdI/hqdefault.jpg",
+      "duration": "57:01"
+    },
+    {
+      "id": "v-we-are-blood",
+      "title": "We Are Blood",
+      "skater": "Paul Rodriguez & friends",
+      "brand": "Brain Farm",
+      "year": 2015,
+      "type": "documentary",
+      "cityId": "los-angeles",
+      "spot": "Global tour from LA",
+      "youtubeId": "j5uc5PEs-DA",
+      "tags": [
+        "documentary",
+        "Paul Rodriguez",
+        "travel"
+      ],
+      "isClassic": true,
+      "description": "Ty Evans 执导的滑板纪录片，从洛杉矶出发，拍到巴塞罗那、纽约与世界各地的街头现场。",
+      "url": "https://www.youtube.com/watch?v=j5uc5PEs-DA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/j5uc5PEs-DA/hqdefault.jpg",
+      "duration": "1:30:20"
+    },
+    {
+      "id": "v-sight-unseen",
+      "title": "Sight Unseen",
+      "skater": "Transworld roster",
+      "brand": "Transworld",
+      "year": 2001,
+      "type": "full-length",
+      "cityId": "los-angeles",
+      "spot": "California",
+      "youtubeId": "BsEGLV28Jo0",
+      "tags": [
+        "Transworld",
+        "magazine",
+        "2000s"
+      ],
+      "isClassic": true,
+      "description": "Transworld 的经典杂志全长，汇集世纪之交最活跃的一批职业滑手。",
+      "url": "https://www.youtube.com/watch?v=BsEGLV28Jo0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BsEGLV28Jo0/hqdefault.jpg",
+      "duration": "36:08"
+    },
+    {
+      "id": "v-kotr-2006",
+      "title": "King of the Road 2006",
+      "skater": "Thrasher crews",
+      "brand": "Thrasher",
+      "year": 2006,
+      "type": "crew",
+      "cityId": "los-angeles",
+      "spot": "USA tour",
+      "youtubeId": "RJilInllOEY",
+      "tags": [
+        "Thrasher",
+        "King of the Road",
+        "tour"
+      ],
+      "isClassic": false,
+      "description": "Thrasher 的 King of the Road 巡游赛，把美国城市之间的公路、据点和队伍对抗拍成连续剧。",
+      "url": "https://www.youtube.com/watch?v=RJilInllOEY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RJilInllOEY/hqdefault.jpg",
+      "duration": "48:24"
+    },
+    {
+      "id": "v-video-days",
+      "title": "Video Days",
+      "skater": "Mark Gonzales, Jason Lee, Guy Mariano",
+      "brand": "Blind",
+      "year": 1991,
+      "type": "full-length",
+      "cityId": "san-francisco",
+      "spot": "San Francisco / EMB",
+      "youtubeId": "7MtaYISJQHg",
+      "tags": [
+        "Blind",
+        "Spike Jonze",
+        "Mark Gonzales"
+      ],
+      "isClassic": true,
+      "description": "Spike Jonze 的第一部滑板导演作品。Gonz、Jason Lee 与少年 Mariano 的篇章，几乎规定了后来个人 part 的写法。",
+      "url": "https://www.youtube.com/watch?v=7MtaYISJQHg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7MtaYISJQHg/hqdefault.jpg",
+      "duration": "23:50"
+    },
+    {
+      "id": "v-goldfish",
+      "title": "Goldfish",
+      "skater": "Girl Team",
+      "brand": "Girl Skateboards",
+      "year": 1994,
+      "type": "full-length",
+      "cityId": "san-francisco",
+      "spot": "San Francisco",
+      "youtubeId": "JHtjZwGoMVg",
+      "tags": [
+        "Girl",
+        "90s",
+        "Mike Carroll"
+      ],
+      "isClassic": true,
+      "description": "Girl 的第一部长片。旧金山街头的冷静气质，和后来洛杉矶时期的 Girl 影像形成清楚对照。",
+      "url": "https://www.youtube.com/watch?v=JHtjZwGoMVg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JHtjZwGoMVg/hqdefault.jpg",
+      "duration": "32:31"
+    },
+    {
+      "id": "v-emb-1992",
+      "title": "EMB 1992",
+      "skater": "San Francisco locals",
+      "brand": "Independent",
+      "year": 1992,
+      "type": "crew",
+      "cityId": "san-francisco",
+      "spot": "EMB",
+      "youtubeId": "rprgiQGi6bw",
+      "tags": [
+        "EMB",
+        "San Francisco",
+        "archive"
+      ],
+      "isClassic": true,
+      "description": "1992 年 EMB 现场影像，记录广场还完全属于滑手时的日常线路与围观气氛。",
+      "url": "https://www.youtube.com/watch?v=rprgiQGi6bw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rprgiQGi6bw/hqdefault.jpg",
+      "duration": "11:12"
+    },
+    {
+      "id": "v-gonz-emb",
+      "title": "Mark Gonzales — EMB Kickflip",
+      "skater": "Mark Gonzales",
+      "brand": "Thrasher",
+      "year": 1991,
+      "type": "part",
+      "cityId": "san-francisco",
+      "spot": "EMB",
+      "youtubeId": "3Fqqf1XyCU0",
+      "tags": [
+        "Gonz",
+        "EMB",
+        "kickflip"
+      ],
+      "isClassic": true,
+      "description": "Gonz 在 EMB 的经典 kickflip 片段，是旧金山街头神话里被引用最多的画面之一。",
+      "url": "https://www.youtube.com/watch?v=3Fqqf1XyCU0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3Fqqf1XyCU0/hqdefault.jpg",
+      "duration": "1:55"
+    },
+    {
+      "id": "v-bones",
+      "title": "The Bones Brigade Video Show",
+      "skater": "Tony Hawk, Rodney Mullen, Steve Caballero",
+      "brand": "Powell Peralta",
+      "year": 1984,
+      "type": "full-length",
+      "cityId": "santa-barbara",
+      "spot": "California",
+      "youtubeId": "CQyneVJN9yw",
+      "tags": [
+        "Powell",
+        "Bones Brigade",
+        "80s"
+      ],
+      "isClassic": true,
+      "description": "Powell Peralta 的第一部 Bones Brigade 录像，把 Tony Hawk、Rodney Mullen 等人送进千家万户的客厅。",
+      "url": "https://www.youtube.com/watch?v=CQyneVJN9yw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CQyneVJN9yw/hqdefault.jpg",
+      "duration": "35:55"
+    },
+    {
+      "id": "v-future-primitive",
+      "title": "Future Primitive",
+      "skater": "Bones Brigade",
+      "brand": "Powell Peralta",
+      "year": 1985,
+      "type": "full-length",
+      "cityId": "santa-barbara",
+      "spot": "California",
+      "youtubeId": "VG74o7aafpc",
+      "tags": [
+        "Powell",
+        "80s",
+        "vert"
+      ],
+      "isClassic": true,
+      "description": "Bones Brigade 第二部作品，vert 与街头实验并行，是 80 年代中期滑板影像的标准样本。",
+      "url": "https://www.youtube.com/watch?v=VG74o7aafpc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VG74o7aafpc/hqdefault.jpg",
+      "duration": "52:10"
+    },
+    {
+      "id": "v-animal-chin",
+      "title": "The Search for Animal Chin",
+      "skater": "Bones Brigade",
+      "brand": "Powell Peralta",
+      "year": 1987,
+      "type": "full-length",
+      "cityId": "santa-barbara",
+      "spot": "California road trip",
+      "youtubeId": "bV1b_-7zf-s",
+      "tags": [
+        "Powell",
+        "Animal Chin",
+        "story"
+      ],
+      "isClassic": true,
+      "description": "带剧情的滑板公路片。Bones Brigade 一边找传说中的 Animal Chin，一边把 80 年代的技术天花板再抬高一截。",
+      "url": "https://www.youtube.com/watch?v=bV1b_-7zf-s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bV1b_-7zf-s/hqdefault.jpg",
+      "duration": "1:05:40"
+    },
+    {
+      "id": "v-public-domain",
+      "title": "Public Domain",
+      "skater": "Bones Brigade",
+      "brand": "Powell Peralta",
+      "year": 1988,
+      "type": "full-length",
+      "cityId": "santa-barbara",
+      "spot": "California",
+      "youtubeId": "4w77MN75TEs",
+      "tags": [
+        "Powell",
+        "street",
+        "80s"
+      ],
+      "isClassic": true,
+      "description": "街头滑板在 Powell 体系里全面抬头的一部。公共空间、路沿和学校，开始取代封闭的碗池成为主角。",
+      "url": "https://www.youtube.com/watch?v=4w77MN75TEs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4w77MN75TEs/hqdefault.jpg",
+      "duration": "1:04:21"
+    },
+    {
+      "id": "v-ban-this",
+      "title": "Ban This",
+      "skater": "Bones Brigade",
+      "brand": "Powell Peralta",
+      "year": 1989,
+      "type": "full-length",
+      "cityId": "santa-barbara",
+      "spot": "California",
+      "youtubeId": "czsCvZnhei8",
+      "tags": [
+        "Powell",
+        "Ban This",
+        "80s"
+      ],
+      "isClassic": true,
+      "description": "片名直接回应各地禁滑。Bones Brigade 晚期作品，街头与 vert 的交接已经完成。",
+      "url": "https://www.youtube.com/watch?v=czsCvZnhei8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/czsCvZnhei8/hqdefault.jpg",
+      "duration": "1:19:05"
+    },
+    {
+      "id": "v-sb-local",
+      "title": "Santa Barbara Skateboarding",
+      "skater": "Santa Barbara locals",
+      "brand": "Independent",
+      "year": 2014,
+      "type": "crew",
+      "cityId": "santa-barbara",
+      "spot": "Santa Barbara",
+      "youtubeId": "_7bucQkulPU",
+      "tags": [
+        "Santa Barbara",
+        "local",
+        "crew"
+      ],
+      "isClassic": false,
+      "description": "圣巴巴拉本地街头片段，用来对照这座城市从 Bones Brigade 年代走到今天的日常滑板。",
+      "url": "https://www.youtube.com/watch?v=_7bucQkulPU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_7bucQkulPU/hqdefault.jpg",
+      "duration": "24:16"
+    },
+    {
+      "id": "v-welcome-hell",
+      "title": "Welcome to Hell",
+      "skater": "Jamie Thomas, Ed Templeton, Elissa Steamer",
+      "brand": "Toy Machine",
+      "year": 1996,
+      "type": "full-length",
+      "cityId": "huntington-beach",
+      "spot": "Huntington Beach / SoCal",
+      "youtubeId": "K59Ws7cwEmo",
+      "tags": [
+        "Toy Machine",
+        "Jamie Thomas",
+        "90s"
+      ],
+      "isClassic": true,
+      "description": "Toy Machine 的成名全长。Jamie Thomas 的终章以连续重摔和硬着陆闻名，也把橙县街头写进了 90 年代经典名单。",
+      "url": "https://www.youtube.com/watch?v=K59Ws7cwEmo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/K59Ws7cwEmo/hqdefault.jpg",
+      "duration": "33:03"
+    },
+    {
+      "id": "v-cherry",
+      "title": "cherry",
+      "skater": "Supreme Team",
+      "brand": "Supreme",
+      "year": 2014,
+      "type": "full-length",
+      "cityId": "new-york",
+      "spot": "New York City",
+      "youtubeId": "0zIVTDbve7k",
+      "tags": [
+        "Supreme",
+        "William Strobeck",
+        "NYC"
+      ],
+      "isClassic": true,
+      "description": "Supreme 第一部长片，William Strobeck 执导。Tyshawn Jones、Dylan Rieder 与纽约街头的冷色调，构成 2010 年代最具辨识度的队伍影像之一。",
+      "url": "https://www.youtube.com/watch?v=0zIVTDbve7k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0zIVTDbve7k/hqdefault.jpg",
+      "duration": "39:46"
+    },
+    {
+      "id": "v-eastern-exposure-3",
+      "title": "Eastern Exposure 3",
+      "skater": "East Coast roster",
+      "brand": "Underachievers",
+      "year": 1996,
+      "type": "full-length",
+      "cityId": "new-york",
+      "spot": "New York / East Coast",
+      "youtubeId": "GfSZXQ3YeRk",
+      "tags": [
+        "Eastern Exposure",
+        "NYC",
+        "East Coast"
+      ],
+      "isClassic": true,
+      "description": "东岸独立全长的代表作。纽约与东岸城市的粗糙地面，被拍成和西海岸完全不同的节奏。",
+      "url": "https://www.youtube.com/watch?v=GfSZXQ3YeRk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GfSZXQ3YeRk/hqdefault.jpg",
+      "duration": "38:54"
+    },
+    {
+      "id": "v-headbanger",
+      "title": "HEADBANGER",
+      "skater": "Supreme Team",
+      "brand": "Supreme",
+      "year": 2025,
+      "type": "crew",
+      "cityId": "new-york",
+      "spot": "New York City",
+      "youtubeId": "63Zup_Wtd1M",
+      "tags": [
+        "Supreme",
+        "NYC",
+        "2020s"
+      ],
+      "isClassic": false,
+      "description": "Supreme 近年的纽约队伍影片，延续 Strobeck 一脉的街头观察，但城市和滑手已经换到新一代。",
+      "url": "https://www.youtube.com/watch?v=63Zup_Wtd1M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/63Zup_Wtd1M/hqdefault.jpg",
+      "duration": "31:09"
+    },
+    {
+      "id": "v-hockey-iv",
+      "title": "HOCKEY IV",
+      "skater": "Hockey Team",
+      "brand": "Hockey",
+      "year": 2020,
+      "type": "crew",
+      "cityId": "new-york",
+      "spot": "New York City",
+      "youtubeId": "M_DkZ13t8XI",
+      "tags": [
+        "Hockey",
+        "FA",
+        "NYC"
+      ],
+      "isClassic": false,
+      "description": "Hockey 的纽约队伍录像，动作选择刁钻，剪辑保留了大量街头现场的噪音和停顿。",
+      "url": "https://www.youtube.com/watch?v=M_DkZ13t8XI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/M_DkZ13t8XI/hqdefault.jpg",
+      "duration": "32:24"
+    },
+    {
+      "id": "v-bronze-trust",
+      "title": "TRUST",
+      "skater": "Bronze 56K",
+      "brand": "Bronze 56K",
+      "year": 2015,
+      "type": "crew",
+      "cityId": "new-york",
+      "spot": "New York City",
+      "youtubeId": "9dKOl9xX0lA",
+      "tags": [
+        "Bronze",
+        "NYC",
+        "crew"
+      ],
+      "isClassic": false,
+      "description": "Bronze 56K 的纽约独立录像，镜头贴近街区，强调本地滑手而不是巡回明星。",
+      "url": "https://www.youtube.com/watch?v=9dKOl9xX0lA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9dKOl9xX0lA/hqdefault.jpg",
+      "duration": "28:28"
+    },
+    {
+      "id": "v-bronze-time",
+      "title": "IT'S TIME",
+      "skater": "Bronze 56K",
+      "brand": "Bronze 56K",
+      "year": 2018,
+      "type": "crew",
+      "cityId": "new-york",
+      "spot": "New York City",
+      "youtubeId": "gjhtVF5a-34",
+      "tags": [
+        "Bronze",
+        "NYC",
+        "2010s"
+      ],
+      "isClassic": false,
+      "description": "Bronze 后期队伍片，纽约街头的速度和幽默感都更外放。",
+      "url": "https://www.youtube.com/watch?v=gjhtVF5a-34",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gjhtVF5a-34/hqdefault.jpg",
+      "duration": "34:35"
+    },
+    {
+      "id": "v-love-park",
+      "title": "Skating Love Park",
+      "skater": "Kerry Getz, Bam Margera, Tim O'Connor",
+      "brand": "Independent",
+      "year": 2016,
+      "type": "documentary",
+      "cityId": "philadelphia",
+      "spot": "Love Park",
+      "youtubeId": "3AIjfaUstq4",
+      "tags": [
+        "Love Park",
+        "Philadelphia",
+        "history"
+      ],
+      "isClassic": true,
+      "description": "Love Park 拆除前后的现场回顾，Kerry Getz、Bam Margera 等人重新讲述这座广场如何变成东岸图腾。",
+      "url": "https://www.youtube.com/watch?v=3AIjfaUstq4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/3AIjfaUstq4/hqdefault.jpg",
+      "duration": "36:37"
+    },
+    {
+      "id": "v-philly-ledge",
+      "title": "This Old Ledge: Philadelphia",
+      "skater": "Philadelphia locals",
+      "brand": "Thrasher",
+      "year": 2018,
+      "type": "crew",
+      "cityId": "philadelphia",
+      "spot": "Philadelphia ledges",
+      "youtubeId": "pifV4m_70RE",
+      "tags": [
+        "Thrasher",
+        "Philadelphia",
+        "ledges"
+      ],
+      "isClassic": false,
+      "description": "Thrasher 回到费城旧 ledge，把 Love Park 之后的城市滑板现状重新拍了一遍。",
+      "url": "https://www.youtube.com/watch?v=pifV4m_70RE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pifV4m_70RE/hqdefault.jpg",
+      "duration": "25:42"
+    },
+    {
+      "id": "v-philly-weekend",
+      "title": "Thrasher Weekend: Philadelphia",
+      "skater": "Thrasher crew",
+      "brand": "Thrasher",
+      "year": 2015,
+      "type": "crew",
+      "cityId": "philadelphia",
+      "spot": "Philadelphia",
+      "youtubeId": "t7_98X1NjNw",
+      "tags": [
+        "Thrasher",
+        "Philadelphia",
+        "weekend"
+      ],
+      "isClassic": false,
+      "description": "Thrasher 周末特辑，跟着队伍在费城街区、广场和旧据点之间穿行。",
+      "url": "https://www.youtube.com/watch?v=t7_98X1NjNw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/t7_98X1NjNw/hqdefault.jpg",
+      "duration": "19:17"
+    },
+    {
+      "id": "v-stay-flared-philly",
+      "title": "Stay Flared: Philadelphia",
+      "skater": "Philadelphia crew",
+      "brand": "Thrasher",
+      "year": 2017,
+      "type": "crew",
+      "cityId": "philadelphia",
+      "spot": "Philadelphia",
+      "youtubeId": "0ZXDpAU5yxA",
+      "tags": [
+        "Thrasher",
+        "Philadelphia"
+      ],
+      "isClassic": false,
+      "description": "费城本地线路短片，展示 Love Park 之外仍然活着的街头据点。",
+      "url": "https://www.youtube.com/watch?v=0ZXDpAU5yxA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0ZXDpAU5yxA/hqdefault.jpg",
+      "duration": "7:54"
+    },
+    {
+      "id": "v-pj-ladd",
+      "title": "PJ Ladd's Wonderful Horrible Life",
+      "skater": "PJ Ladd",
+      "brand": "Coliseum",
+      "year": 2002,
+      "type": "full-length",
+      "cityId": "boston",
+      "spot": "Boston",
+      "youtubeId": "nPhG7Yl-m2c",
+      "tags": [
+        "PJ Ladd",
+        "Boston",
+        "Coliseum"
+      ],
+      "isClassic": true,
+      "description": "波士顿店牌 Coliseum 的独立全长。PJ Ladd 的个人篇章以近乎苛刻的干净度，成为技术流滑手的长期参照。",
+      "url": "https://www.youtube.com/watch?v=nPhG7Yl-m2c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/nPhG7Yl-m2c/hqdefault.jpg",
+      "duration": "35:41"
+    },
+    {
+      "id": "v-pj-part",
+      "title": "PJ Ladd — Wonderful Horrible Life",
+      "skater": "PJ Ladd",
+      "brand": "Coliseum",
+      "year": 2002,
+      "type": "part",
+      "cityId": "boston",
+      "spot": "Boston",
+      "youtubeId": "6XzLF39Q55I",
+      "tags": [
+        "PJ Ladd",
+        "part",
+        "Thrasher"
+      ],
+      "isClassic": true,
+      "description": "Thrasher 重温 PJ Ladd 在该片中的个人篇章，方便单独观看这段被反复临摹的技术样本。",
+      "url": "https://www.youtube.com/watch?v=6XzLF39Q55I",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6XzLF39Q55I/hqdefault.jpg",
+      "duration": "5:24"
+    },
+    {
+      "id": "v-boston-massacre",
+      "title": "Boston Massacre",
+      "skater": "Coliseum team",
+      "brand": "Coliseum",
+      "year": 2004,
+      "type": "crew",
+      "cityId": "boston",
+      "spot": "Boston",
+      "youtubeId": "XAhwZZRKksw",
+      "tags": [
+        "Coliseum",
+        "Boston",
+        "crew"
+      ],
+      "isClassic": false,
+      "description": "Coliseum 继 PJ Ladd 之后的波士顿队伍片，延续东岸店牌录像的硬朗剪辑。",
+      "url": "https://www.youtube.com/watch?v=XAhwZZRKksw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XAhwZZRKksw/hqdefault.jpg",
+      "duration": "45:45"
+    },
+    {
+      "id": "v-photosynthesis",
+      "title": "Photosynthesis",
+      "skater": "Alien Workshop Team",
+      "brand": "Alien Workshop",
+      "year": 2000,
+      "type": "full-length",
+      "cityId": "dayton",
+      "spot": "Dayton / global",
+      "youtubeId": "xdY9BjFEgAg",
+      "tags": [
+        "Alien Workshop",
+        "Photosynthesis",
+        "experimental"
+      ],
+      "isClassic": true,
+      "description": "Alien Workshop 把实验影像和街头技术并置的代表作。它不只是一部动作片，也是品牌视觉系统的宣言。",
+      "url": "https://www.youtube.com/watch?v=xdY9BjFEgAg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xdY9BjFEgAg/hqdefault.jpg",
+      "duration": "34:01"
+    },
+    {
+      "id": "v-mind-field",
+      "title": "Mind Field",
+      "skater": "Alien Workshop Team",
+      "brand": "Alien Workshop",
+      "year": 2009,
+      "type": "full-length",
+      "cityId": "dayton",
+      "spot": "Global",
+      "youtubeId": "05CUa22lBts",
+      "tags": [
+        "Alien Workshop",
+        "Mind Field",
+        "Dill"
+      ],
+      "isClassic": true,
+      "description": "拍摄跨越数年的 AWS 全长。Jason Dill、Anthony Van Engelen、Dylan Rieder 等人的篇章，各自带着完全不同的身体语言。",
+      "url": "https://www.youtube.com/watch?v=05CUa22lBts",
+      "thumbnailUrl": "https://i.ytimg.com/vi/05CUa22lBts/hqdefault.jpg",
+      "duration": "1:00:16"
+    },
+    {
+      "id": "v-aws-built",
+      "title": "They Built Alien Workshop",
+      "skater": "Alien Workshop founders",
+      "brand": "Alien Workshop",
+      "year": 2018,
+      "type": "documentary",
+      "cityId": "dayton",
+      "spot": "Dayton",
+      "youtubeId": "FkT65eAD4uY",
+      "tags": [
+        "Alien Workshop",
+        "documentary",
+        "Dayton"
+      ],
+      "isClassic": false,
+      "description": "回顾 Alien Workshop 如何从代顿的小作坊长成影响全球的滑板品牌。",
+      "url": "https://www.youtube.com/watch?v=FkT65eAD4uY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FkT65eAD4uY/hqdefault.jpg",
+      "duration": "14:53"
+    },
+    {
+      "id": "v-sorry",
+      "title": "Sorry",
+      "skater": "Geoff Rowley, Tom Penny, Arto Saari",
+      "brand": "Flip",
+      "year": 2002,
+      "type": "full-length",
+      "cityId": "barcelona",
+      "spot": "Barcelona / Europe",
+      "youtubeId": "8SnVOa8hr7k",
+      "tags": [
+        "Flip",
+        "Sorry",
+        "Geoff Rowley"
+      ],
+      "isClassic": true,
+      "description": "Flip 的成名全长。Geoff Rowley、Tom Penny、Arto Saari 把欧洲与美国街头连成一部又快又狠的队伍片。",
+      "url": "https://www.youtube.com/watch?v=8SnVOa8hr7k",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8SnVOa8hr7k/hqdefault.jpg",
+      "duration": "49:29"
+    },
+    {
+      "id": "v-macba-salabanzi",
+      "title": "MACBA: Bastien Salabanzi",
+      "skater": "Bastien Salabanzi",
+      "brand": "The Berrics",
+      "year": 2014,
+      "type": "part",
+      "cityId": "barcelona",
+      "spot": "MACBA",
+      "youtubeId": "8lsVYg7nTNA",
+      "tags": [
+        "MACBA",
+        "Salabanzi",
+        "Barcelona"
+      ],
+      "isClassic": false,
+      "description": "Salabanzi 回到 MACBA 的现场片段，广场的 ledge 与花岗岩地面几乎成了另一位主角。",
+      "url": "https://www.youtube.com/watch?v=8lsVYg7nTNA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8lsVYg7nTNA/hqdefault.jpg",
+      "duration": "18:20"
+    },
+    {
+      "id": "v-macba-love",
+      "title": "MACBA LOVE",
+      "skater": "Macba Life crew",
+      "brand": "Macba Life",
+      "year": 2016,
+      "type": "crew",
+      "cityId": "barcelona",
+      "spot": "MACBA",
+      "youtubeId": "yVW-WJrK3wE",
+      "tags": [
+        "MACBA",
+        "Barcelona",
+        "crew"
+      ],
+      "isClassic": false,
+      "description": "本地队伍在 MACBA 的日常与客场滑手交错出现，记录这座广场为何一直没有降温。",
+      "url": "https://www.youtube.com/watch?v=yVW-WJrK3wE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yVW-WJrK3wE/hqdefault.jpg",
+      "duration": "9:46"
+    },
+    {
+      "id": "v-away-days",
+      "title": "Away Days",
+      "skater": "Adidas Skateboarding",
+      "brand": "Adidas",
+      "year": 2016,
+      "type": "crew",
+      "cityId": "barcelona",
+      "spot": "Europe / Barcelona",
+      "youtubeId": "uyf9bhL56YA",
+      "tags": [
+        "Adidas",
+        "Away Days",
+        "tour"
+      ],
+      "isClassic": true,
+      "description": "Adidas 的欧洲与全球巡游全长，巴塞罗那与其他街头城市轮流成为舞台。",
+      "url": "https://www.youtube.com/watch?v=uyf9bhL56YA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uyf9bhL56YA/hqdefault.jpg",
+      "duration": "1:09:31"
+    },
+    {
+      "id": "v-palasonic",
+      "title": "PALASONIC",
+      "skater": "Palace Team",
+      "brand": "Palace",
+      "year": 2015,
+      "type": "full-length",
+      "cityId": "london",
+      "spot": "London",
+      "youtubeId": "F2Ew-i8a7cg",
+      "tags": [
+        "Palace",
+        "London",
+        "Lev Tanju"
+      ],
+      "isClassic": true,
+      "description": "Palace 的伦敦全长，幽默、快速，并且把 Southbank 一代之后的英国街头重新写了一遍。",
+      "url": "https://www.youtube.com/watch?v=F2Ew-i8a7cg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/F2Ew-i8a7cg/hqdefault.jpg",
+      "duration": "39:59"
+    },
+    {
+      "id": "v-southbank-1991",
+      "title": "The South Bank Video",
+      "skater": "London locals",
+      "brand": "Independent",
+      "year": 1991,
+      "type": "crew",
+      "cityId": "london",
+      "spot": "Southbank",
+      "youtubeId": "eQr13QaDbgU",
+      "tags": [
+        "Southbank",
+        "London",
+        "archive"
+      ],
+      "isClassic": true,
+      "description": "1991 年 Southbank 现场录像，Undercroft 还保持着更原始的混凝土面貌。",
+      "url": "https://www.youtube.com/watch?v=eQr13QaDbgU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/eQr13QaDbgU/hqdefault.jpg",
+      "duration": "7:27"
+    },
+    {
+      "id": "v-southbank-hop",
+      "title": "Hop King at Southbank",
+      "skater": "Hop King team",
+      "brand": "Hop King",
+      "year": 2019,
+      "type": "crew",
+      "cityId": "london",
+      "spot": "Southbank",
+      "youtubeId": "1uoLrlGgAZY",
+      "tags": [
+        "Southbank",
+        "London",
+        "crew"
+      ],
+      "isClassic": false,
+      "description": "当代伦敦队伍回到 Southbank，对照这座据点在修复之后仍然承担的公共滑板功能。",
+      "url": "https://www.youtube.com/watch?v=1uoLrlGgAZY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1uoLrlGgAZY/hqdefault.jpg",
+      "duration": "14:29"
+    },
+    {
+      "id": "v-republique",
+      "title": "BEST PLACE EVER: République",
+      "skater": "Paris locals",
+      "brand": "Dabble",
+      "year": 2017,
+      "type": "crew",
+      "cityId": "paris",
+      "spot": "République",
+      "youtubeId": "L_o4x6I7wDU",
+      "tags": [
+        "République",
+        "Paris",
+        "plaza"
+      ],
+      "isClassic": false,
+      "description": "短片聚焦巴黎 République 广场，看本地滑手如何在人流里切出自己的线路。",
+      "url": "https://www.youtube.com/watch?v=L_o4x6I7wDU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/L_o4x6I7wDU/hqdefault.jpg",
+      "duration": "3:52"
+    },
+    {
+      "id": "v-paris-scene",
+      "title": "Greetings From Paris",
+      "skater": "Paris crew",
+      "brand": "Red Bull",
+      "year": 2018,
+      "type": "documentary",
+      "cityId": "paris",
+      "spot": "Paris",
+      "youtubeId": "BXm6gwC7Uxc",
+      "tags": [
+        "Paris",
+        "Red Bull",
+        "scene"
+      ],
+      "isClassic": false,
+      "description": "巴黎当代滑板场景速写，从广场到街区，交代这座城市为何一直吸引客场队伍。",
+      "url": "https://www.youtube.com/watch?v=BXm6gwC7Uxc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BXm6gwC7Uxc/hqdefault.jpg",
+      "duration": "6:16"
+    },
+    {
+      "id": "v-paris-atlantic",
+      "title": "Atlantic Drift: Paris",
+      "skater": "Atlantic Drift crew",
+      "brand": "Thrasher",
+      "year": 2019,
+      "type": "crew",
+      "cityId": "paris",
+      "spot": "Paris",
+      "youtubeId": "1TDF43oc4GA",
+      "tags": [
+        "Thrasher",
+        "Paris",
+        "tour"
+      ],
+      "isClassic": false,
+      "description": "Thrasher 的 Atlantic Drift 巴黎站，队伍在城市地标与街头据点之间快速切换。",
+      "url": "https://www.youtube.com/watch?v=1TDF43oc4GA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1TDF43oc4GA/hqdefault.jpg",
+      "duration": "7:08"
+    },
+    {
+      "id": "v-quentin-hdv",
+      "title": "Quentin Boillon — HDV",
+      "skater": "Quentin Boillon",
+      "brand": "Thrasher",
+      "year": 2020,
+      "type": "part",
+      "cityId": "paris",
+      "spot": "Paris",
+      "youtubeId": "So0nHelA6BU",
+      "tags": [
+        "Quentin Boillon",
+        "Paris",
+        "part"
+      ],
+      "isClassic": false,
+      "description": "法国滑手 Quentin Boillon 的个人篇章，巴黎街头的台阶与广场是主要舞台。",
+      "url": "https://www.youtube.com/watch?v=So0nHelA6BU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/So0nHelA6BU/hqdefault.jpg",
+      "duration": "3:56"
+    },
+    {
+      "id": "v-berlin-plaza",
+      "title": "Plazacation: Berlin",
+      "skater": "Berlin crew",
+      "brand": "Thrasher",
+      "year": 2016,
+      "type": "crew",
+      "cityId": "berlin",
+      "spot": "Berlin plazas",
+      "youtubeId": "IS4xZms4ZV8",
+      "tags": [
+        "Berlin",
+        "Thrasher",
+        "plaza"
+      ],
+      "isClassic": false,
+      "description": "Thrasher 的柏林广场巡游，城市开阔的硬地成为连续线路的底板。",
+      "url": "https://www.youtube.com/watch?v=IS4xZms4ZV8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IS4xZms4ZV8/hqdefault.jpg",
+      "duration": "10:07"
+    },
+    {
+      "id": "v-berlin-winged",
+      "title": "WINGED LIFE: BERLIN",
+      "skater": "Berlin locals",
+      "brand": "Freeskatemag",
+      "year": 2017,
+      "type": "crew",
+      "cityId": "berlin",
+      "spot": "Berlin",
+      "youtubeId": "HwB_DI96X1w",
+      "tags": [
+        "Berlin",
+        "crew",
+        "street"
+      ],
+      "isClassic": false,
+      "description": "柏林本地与客场滑手的街头长片，保留了大量城市移动和现场气氛。",
+      "url": "https://www.youtube.com/watch?v=HwB_DI96X1w",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HwB_DI96X1w/hqdefault.jpg",
+      "duration": "19:45"
+    },
+    {
+      "id": "v-polar-mind",
+      "title": "I Like It Here Inside My Mind",
+      "skater": "Polar Team",
+      "brand": "Polar Skate Co.",
+      "year": 2016,
+      "type": "full-length",
+      "cityId": "malmo",
+      "spot": "Malmö",
+      "youtubeId": "abTTtyAPeN4",
+      "tags": [
+        "Polar",
+        "Malmö",
+        "Pontus Alv"
+      ],
+      "isClassic": true,
+      "description": "Polar 的代表全长。马尔默的光线、DIY 场地和松弛的身体语言，构成 Pontus Alv 一脉最完整的一次表达。",
+      "url": "https://www.youtube.com/watch?v=abTTtyAPeN4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/abTTtyAPeN4/hqdefault.jpg",
+      "duration": "45:17"
+    },
+    {
+      "id": "v-polar-promo",
+      "title": "Polar Promo",
+      "skater": "Polar Team",
+      "brand": "Polar Skate Co.",
+      "year": 2012,
+      "type": "crew",
+      "cityId": "malmo",
+      "spot": "Stapelbäddsparken",
+      "youtubeId": "LV8dn3Uv48U",
+      "tags": [
+        "Polar",
+        "TBS",
+        "Malmö"
+      ],
+      "isClassic": true,
+      "description": "Polar 早期宣传片，大量镜头留在马尔默的 Stapelbäddsparken 与街头。",
+      "url": "https://www.youtube.com/watch?v=LV8dn3Uv48U",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LV8dn3Uv48U/hqdefault.jpg",
+      "duration": "8:48"
+    },
+    {
+      "id": "v-polar-nocomply",
+      "title": "No Complies & Wallrides",
+      "skater": "Polar Team",
+      "brand": "Polar Skate Co.",
+      "year": 2012,
+      "type": "crew",
+      "cityId": "malmo",
+      "spot": "Malmö",
+      "youtubeId": "HB2tAbCftUc",
+      "tags": [
+        "Polar",
+        "no comply",
+        "wallride"
+      ],
+      "isClassic": true,
+      "description": "Polar 把 no comply 与 wallride 重新带回主流视野的短片，马尔默街头是主要现场。",
+      "url": "https://www.youtube.com/watch?v=HB2tAbCftUc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/HB2tAbCftUc/hqdefault.jpg",
+      "duration": "11:25"
+    },
+    {
+      "id": "v-polar-crushing",
+      "title": "Sounds Like You Guys Are Crushing It",
+      "skater": "Polar Team",
+      "brand": "Polar Skate Co.",
+      "year": 2019,
+      "type": "full-length",
+      "cityId": "malmo",
+      "spot": "Malmö / Europe",
+      "youtubeId": "chkI_SdwRgY",
+      "tags": [
+        "Polar",
+        "2010s",
+        "Malmö"
+      ],
+      "isClassic": false,
+      "description": "Polar 后期全长，队伍已经走向欧洲各地，但马尔默仍然是叙事的原点。",
+      "url": "https://www.youtube.com/watch?v=chkI_SdwRgY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/chkI_SdwRgY/hqdefault.jpg",
+      "duration": "45:10"
+    },
+    {
+      "id": "v-cph-summer",
+      "title": "Copenhagen: Must Visit",
+      "skater": "Copenhagen locals",
+      "brand": "Transworld",
+      "year": 2016,
+      "type": "crew",
+      "cityId": "copenhagen",
+      "spot": "Copenhagen plazas",
+      "youtubeId": "uzySDxLV3b0",
+      "tags": [
+        "Copenhagen",
+        "Transworld",
+        "plaza"
+      ],
+      "isClassic": false,
+      "description": "Transworld 把哥本哈根写成夏季必去的滑板城市，广场改造是核心景观。",
+      "url": "https://www.youtube.com/watch?v=uzySDxLV3b0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uzySDxLV3b0/hqdefault.jpg",
+      "duration": "10:34"
+    },
+    {
+      "id": "v-cph-burn",
+      "title": "Thrash and Burn: Copenhagen",
+      "skater": "Copenhagen crew",
+      "brand": "Thrasher",
+      "year": 2014,
+      "type": "crew",
+      "cityId": "copenhagen",
+      "spot": "Copenhagen",
+      "youtubeId": "RF3OeprZk3E",
+      "tags": [
+        "Thrasher",
+        "Copenhagen"
+      ],
+      "isClassic": false,
+      "description": "Thrasher 短片，记录哥本哈根街头一天里的线路与城市节奏。",
+      "url": "https://www.youtube.com/watch?v=RF3OeprZk3E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RF3OeprZk3E/hqdefault.jpg",
+      "duration": "3:51"
+    },
+    {
+      "id": "v-cph-final",
+      "title": "Copenhagen the Final Chapter",
+      "skater": "Copenhagen crew",
+      "brand": "Thrasher",
+      "year": 2018,
+      "type": "crew",
+      "cityId": "copenhagen",
+      "spot": "Copenhagen",
+      "youtubeId": "hrJGn0CGWkg",
+      "tags": [
+        "Thrasher",
+        "Copenhagen",
+        "tour"
+      ],
+      "isClassic": false,
+      "description": "哥本哈根巡游的收束篇，广场与港口空间交替出现。",
+      "url": "https://www.youtube.com/watch?v=hrJGn0CGWkg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hrJGn0CGWkg/hqdefault.jpg",
+      "duration": "6:18"
+    },
+    {
+      "id": "v-yuto-tokyo",
+      "title": "Yuto Horigome in Tokyo",
+      "skater": "Yuto Horigome",
+      "brand": "Nike SB",
+      "year": 2019,
+      "type": "part",
+      "cityId": "tokyo",
+      "spot": "Tokyo",
+      "youtubeId": "cW9OABECQkU",
+      "tags": [
+        "Yuto Horigome",
+        "Tokyo",
+        "Nike SB"
+      ],
+      "isClassic": true,
+      "description": "堀米雄斗在东京街头的 Nike SB 片段，动作干净，城市背景也极具辨识度。",
+      "url": "https://www.youtube.com/watch?v=cW9OABECQkU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cW9OABECQkU/hqdefault.jpg",
+      "duration": "7:21"
+    },
+    {
+      "id": "v-lakai-tokyo",
+      "title": "LAKAI IN TOKYO",
+      "skater": "Lakai team",
+      "brand": "Lakai",
+      "year": 2017,
+      "type": "crew",
+      "cityId": "tokyo",
+      "spot": "Tokyo",
+      "youtubeId": "QeTIVorW-cI",
+      "tags": [
+        "Lakai",
+        "Tokyo",
+        "tour"
+      ],
+      "isClassic": false,
+      "description": "Lakai 队伍的东京行，本地据点与客场线路交叉剪辑。",
+      "url": "https://www.youtube.com/watch?v=QeTIVorW-cI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QeTIVorW-cI/hqdefault.jpg",
+      "duration": "7:35"
+    },
+    {
+      "id": "v-gx-japan",
+      "title": "GX1000: Japan 2024",
+      "skater": "GX1000",
+      "brand": "GX1000",
+      "year": 2024,
+      "type": "crew",
+      "cityId": "tokyo",
+      "spot": "Tokyo / Japan",
+      "youtubeId": "I-meKNCK00E",
+      "tags": [
+        "GX1000",
+        "Tokyo",
+        "Japan"
+      ],
+      "isClassic": false,
+      "description": "GX1000 的日本行，东京街头的紧凑空间被拍得很具体。",
+      "url": "https://www.youtube.com/watch?v=I-meKNCK00E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/I-meKNCK00E/hqdefault.jpg",
+      "duration": "8:06"
+    },
+    {
+      "id": "v-shanghai-pocket",
+      "title": "Pocket: Shanghai",
+      "skater": "International crew",
+      "brand": "Pocket Skate Mag",
+      "year": 2018,
+      "type": "crew",
+      "cityId": "shanghai",
+      "spot": "Shanghai",
+      "youtubeId": "xlRSiL8GUdk",
+      "tags": [
+        "Shanghai",
+        "China",
+        "tour"
+      ],
+      "isClassic": false,
+      "description": "国际队伍在上海的城市短片，广场与街区交替成为临时据点。",
+      "url": "https://www.youtube.com/watch?v=xlRSiL8GUdk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xlRSiL8GUdk/hqdefault.jpg",
+      "duration": "7:27"
+    },
+    {
+      "id": "v-shanghai-dolle",
+      "title": "SKATE Shanghai with Brian Dolle",
+      "skater": "Brian Dolle",
+      "brand": "RIDE",
+      "year": 2016,
+      "type": "crew",
+      "cityId": "shanghai",
+      "spot": "Shanghai",
+      "youtubeId": "Rrjc16FGmCo",
+      "tags": [
+        "Shanghai",
+        "Brian Dolle",
+        "RIDE"
+      ],
+      "isClassic": false,
+      "description": "Brian Dolle 在上海街头的跟拍，展示这座城市对客场滑手并不轻松的地面与节奏。",
+      "url": "https://www.youtube.com/watch?v=Rrjc16FGmCo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Rrjc16FGmCo/hqdefault.jpg",
+      "duration": "5:30"
+    },
+    {
+      "id": "v-shanghai-life",
+      "title": "SHANGHAI CHINA SKATE LIFE",
+      "skater": "Shanghai locals",
+      "brand": "Independent",
+      "year": 2019,
+      "type": "documentary",
+      "cityId": "shanghai",
+      "spot": "Shanghai",
+      "youtubeId": "n4DMFyCRvEk",
+      "tags": [
+        "Shanghai",
+        "local",
+        "documentary"
+      ],
+      "isClassic": false,
+      "description": "较长的上海滑板生活记录，本地滑手、夜滑和城市空间是主线。",
+      "url": "https://www.youtube.com/watch?v=n4DMFyCRvEk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/n4DMFyCRvEk/hqdefault.jpg",
+      "duration": "39:20"
+    },
+    {
+      "id": "v-hk-vertical",
+      "title": "Postcard: Vertical City",
+      "skater": "Hong Kong crew",
+      "brand": "Thrasher",
+      "year": 2018,
+      "type": "crew",
+      "cityId": "hong-kong",
+      "spot": "Hong Kong",
+      "youtubeId": "8iXiYM878Ms",
+      "tags": [
+        "Hong Kong",
+        "Thrasher",
+        "Postcard"
+      ],
+      "isClassic": false,
+      "description": "Thrasher Postcard 系列的香港篇，垂直城市的坡道与窄街被拍成一条连续线路。",
+      "url": "https://www.youtube.com/watch?v=8iXiYM878Ms",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8iXiYM878Ms/hqdefault.jpg",
+      "duration": "9:29"
+    },
+    {
+      "id": "v-hk-colony",
+      "title": "The Hidden Colony: Hong Kong",
+      "skater": "Marius Syvanen & friends",
+      "brand": "Red Bull",
+      "year": 2017,
+      "type": "crew",
+      "cityId": "hong-kong",
+      "spot": "Hong Kong streets",
+      "youtubeId": "cxEh23K6oQc",
+      "tags": [
+        "Hong Kong",
+        "Red Bull",
+        "street"
+      ],
+      "isClassic": false,
+      "description": "国际滑手在香港街头寻找隐藏据点，高密度城市成为天然障碍场。",
+      "url": "https://www.youtube.com/watch?v=cxEh23K6oQc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cxEh23K6oQc/hqdefault.jpg",
+      "duration": "6:43"
+    },
+    {
+      "id": "v-hk-crust",
+      "title": "Hong Kong's Crustiest Spots",
+      "skater": "Hong Kong locals",
+      "brand": "Jenkem",
+      "year": 2019,
+      "type": "crew",
+      "cityId": "hong-kong",
+      "spot": "Hong Kong",
+      "youtubeId": "gCgR0Mpby7E",
+      "tags": [
+        "Hong Kong",
+        "Jenkem",
+        "spots"
+      ],
+      "isClassic": false,
+      "description": "Jenkem 带路寻找香港更粗粝的街头据点，补上旅游镜头之外的城市一面。",
+      "url": "https://www.youtube.com/watch?v=gCgR0Mpby7E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gCgR0Mpby7E/hqdefault.jpg",
+      "duration": "8:46"
+    },
+    {
+      "id": "v-roosevelt",
+      "title": "CBGang at Praça Roosevelt",
+      "skater": "CBGang",
+      "brand": "DIKZA",
+      "year": 2019,
+      "type": "crew",
+      "cityId": "sao-paulo",
+      "spot": "Praça Roosevelt",
+      "youtubeId": "sQs77kZb4Ck",
+      "tags": [
+        "São Paulo",
+        "Roosevelt",
+        "Brazil"
+      ],
+      "isClassic": false,
+      "description": "圣保罗 Praça Roosevelt 的夜滑与广场日常，南美街头文化的密度几乎从画面里溢出来。",
+      "url": "https://www.youtube.com/watch?v=sQs77kZb4Ck",
+      "thumbnailUrl": "https://i.ytimg.com/vi/sQs77kZb4Ck/hqdefault.jpg",
+      "duration": "11:01"
+    },
+    {
+      "id": "v-zion-roosevelt",
+      "title": "Zion Furegato at Praça Roosevelt",
+      "skater": "Zion Furegato",
+      "brand": "100% SKATE",
+      "year": 2018,
+      "type": "part",
+      "cityId": "sao-paulo",
+      "spot": "Praça Roosevelt",
+      "youtubeId": "7Pp3yPzOjoI",
+      "tags": [
+        "Zion Furegato",
+        "Roosevelt",
+        "part"
+      ],
+      "isClassic": false,
+      "description": "巴西滑手 Zion Furegato 在 Roosevelt 广场的个人片段。",
+      "url": "https://www.youtube.com/watch?v=7Pp3yPzOjoI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7Pp3yPzOjoI/hqdefault.jpg",
+      "duration": "4:30"
+    },
+    {
+      "id": "v-melbourne-nike",
+      "title": "Welcome to Melbourne",
+      "skater": "Nike SB Australia",
+      "brand": "Nike SB",
+      "year": 2018,
+      "type": "crew",
+      "cityId": "melbourne",
+      "spot": "Melbourne",
+      "youtubeId": "NS6ejKU1yhM",
+      "tags": [
+        "Melbourne",
+        "Nike SB",
+        "Australia"
+      ],
+      "isClassic": false,
+      "description": "Nike SB 的墨尔本城市片，巷道、广场和本地队伍一起出场。",
+      "url": "https://www.youtube.com/watch?v=NS6ejKU1yhM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NS6ejKU1yhM/hqdefault.jpg",
+      "duration": "15:24"
+    },
+    {
+      "id": "v-melbourne-boserio",
+      "title": "SKATE Melbourne with Nick Boserio",
+      "skater": "Nick Boserio",
+      "brand": "RIDE",
+      "year": 2015,
+      "type": "crew",
+      "cityId": "melbourne",
+      "spot": "Melbourne",
+      "youtubeId": "yp0GpR4gDRY",
+      "tags": [
+        "Nick Boserio",
+        "Melbourne",
+        "RIDE"
+      ],
+      "isClassic": false,
+      "description": "Nick Boserio 带路滑墨尔本，城市据点和个人风格都很清楚。",
+      "url": "https://www.youtube.com/watch?v=yp0GpR4gDRY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yp0GpR4gDRY/hqdefault.jpg",
+      "duration": "6:59"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "t-push",
+      "title": "起步滑行",
+      "trickEn": "Push & Ride",
+      "category": "basics",
+      "difficulty": "beginner",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "p3NXd3DhH08",
+      "steps": [
+        "确认惯用脚，前脚放在板面中前部，后脚蹬地。",
+        "蹬地后把后脚收回板上，膝盖微屈，目视前方。",
+        "重心放在两脚之间，先在平地直线滑行。",
+        "用后脚轻点地面减速，不要突然跳下板。"
+      ],
+      "commonMistakes": [
+        "后脚收回太慢，身体落在板后。",
+        "低头看脚，导致路线发飘。",
+        "膝盖锁死，遇到裂缝容易被弹开。"
+      ],
+      "url": "https://www.youtube.com/watch?v=p3NXd3DhH08",
+      "thumbnailUrl": "https://i.ytimg.com/vi/p3NXd3DhH08/hqdefault.jpg",
+      "duration": "5:42"
+    },
+    {
+      "id": "t-tictac",
+      "title": "左右点地转向",
+      "trickEn": "Tic-Tac",
+      "category": "basics",
+      "difficulty": "beginner",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "DIQShOXtyVY",
+      "steps": [
+        "低速滑行，前脚靠近前桥，后脚在板尾。",
+        "抬起板头，用后脚轻点地把板头拨向一侧。",
+        "左右交替点地，形成连续的小转向。",
+        "熟练后减少点地幅度，保持速度。"
+      ],
+      "commonMistakes": [
+        "抬板头过高，落地不稳。",
+        "只转上半身，板没有跟着转向。",
+        "速度太快，点地时失去平衡。"
+      ],
+      "url": "https://www.youtube.com/watch?v=DIQShOXtyVY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DIQShOXtyVY/hqdefault.jpg",
+      "duration": "10:02"
+    },
+    {
+      "id": "t-kickturn",
+      "title": "踢转",
+      "trickEn": "Kickturn",
+      "category": "basics",
+      "difficulty": "beginner",
+      "instructor": "Steve Caballero / Skatepark Lessons",
+      "youtubeId": "uLK--35erFw",
+      "steps": [
+        "后脚压住板尾，前脚靠近前桥。",
+        "把重量移到后脚，让前轮离地。",
+        "用肩膀和前脚带动板头转向。",
+        "前轮落地后继续滑行，正反方向都要练。"
+      ],
+      "commonMistakes": [
+        "前轮抬得不够，板头刮地。",
+        "转肩不足，只扭脚踝。",
+        "重心留在前脚，板尾压不下去。"
+      ],
+      "url": "https://www.youtube.com/watch?v=uLK--35erFw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uLK--35erFw/hqdefault.jpg",
+      "duration": "6:51"
+    },
+    {
+      "id": "t-ollie",
+      "title": "豚跳",
+      "trickEn": "Ollie",
+      "category": "basics",
+      "difficulty": "beginner",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "2m95ftcaJRw",
+      "steps": [
+        "后脚掌放在板尾边缘，前脚放在板面中前。",
+        "下蹲后迅速下压板尾，同时向上跳。",
+        "前脚沿砂纸向上摩擦，把板头带平。",
+        "板到最高点时双脚回到螺丝上方，屈膝落地。"
+      ],
+      "commonMistakes": [
+        "只跳不擦板，板没有被带起来。",
+        "前脚向外踢，而不是向前上方摩擦。",
+        "落地时身体后仰，后脚先砸地。"
+      ],
+      "url": "https://www.youtube.com/watch?v=2m95ftcaJRw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2m95ftcaJRw/hqdefault.jpg",
+      "duration": "16:14"
+    },
+    {
+      "id": "t-fs180",
+      "title": "正面 180",
+      "trickEn": "Frontside 180",
+      "category": "flatground",
+      "difficulty": "beginner",
+      "instructor": "Skate IQ",
+      "youtubeId": "FaoSG1P-AOA",
+      "steps": [
+        "以 ollie 站姿滑行，肩膀先向正面方向预转。",
+        "起跳时用肩和髋带动身体与板一起转 180 度。",
+        "眼睛先找到落地方向，再让板跟上。",
+        "落地后保持正面滑行，膝盖缓冲。"
+      ],
+      "commonMistakes": [
+        "只转板不转肩，落地变成横板。",
+        "起跳方向和旋转方向相反。",
+        "落地后没有继续转头，容易回弹摔倒。"
+      ],
+      "url": "https://www.youtube.com/watch?v=FaoSG1P-AOA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FaoSG1P-AOA/hqdefault.jpg",
+      "duration": "7:05"
+    },
+    {
+      "id": "t-shove",
+      "title": "豚跳横转",
+      "trickEn": "Pop Shove-it",
+      "category": "flatground",
+      "difficulty": "beginner",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "Oq9Y3i7HD40",
+      "steps": [
+        "后脚放在板尾，脚尖略探出板边。",
+        "下压板尾的同时，后脚向后勺方向拨板。",
+        "前脚轻轻抬起，让板在脚下完成 180 度水平旋转。",
+        "板转正后双脚接住，向前滑出。"
+      ],
+      "commonMistakes": [
+        "拨板方向向下踩，而不是向后勺。",
+        "前脚压住板面，板转不动。",
+        "身体跟着板一起转，落地失去方向。"
+      ],
+      "url": "https://www.youtube.com/watch?v=Oq9Y3i7HD40",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Oq9Y3i7HD40/hqdefault.jpg",
+      "duration": "3:43"
+    },
+    {
+      "id": "t-kickflip",
+      "title": "踢翻",
+      "trickEn": "Kickflip",
+      "category": "flatground",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "kpVhjV-I6nM",
+      "steps": [
+        "前脚斜放在前桥后方，后脚在板尾。",
+        "先做 ollie 起跳，再让前脚向前脚尖一侧滑出。",
+        "用脚踝把板边向上拨，让板纵向翻转。",
+        "看到砂纸面回正后，双脚踩回板上。"
+      ],
+      "commonMistakes": [
+        "前脚向下踩板，而不是向上拨。",
+        "肩膀打开，身体提前旋转。",
+        "翻转未完成就急着踩板。"
+      ],
+      "url": "https://www.youtube.com/watch?v=kpVhjV-I6nM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kpVhjV-I6nM/hqdefault.jpg",
+      "duration": "12:08"
+    },
+    {
+      "id": "t-heelflip",
+      "title": "跟翻",
+      "trickEn": "Heelflip",
+      "category": "flatground",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "phsJk5_jHkU",
+      "steps": [
+        "前脚靠近板头，脚跟一侧略探出板边。",
+        "完成 ollie 起跳后，前脚用脚跟向外上方拨出。",
+        "板向与 kickflip 相反的方向翻转。",
+        "后脚先感受板面，再双脚落地。"
+      ],
+      "commonMistakes": [
+        "脚跟向下踩，板翻不过来。",
+        "前脚位置太靠后，拨不到板头。",
+        "起跳后身体后仰。"
+      ],
+      "url": "https://www.youtube.com/watch?v=phsJk5_jHkU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/phsJk5_jHkU/hqdefault.jpg",
+      "duration": "8:11"
+    },
+    {
+      "id": "t-manual",
+      "title": "后轮滑行",
+      "trickEn": "Manual",
+      "category": "flatground",
+      "difficulty": "beginner",
+      "instructor": "Skate IQ",
+      "youtubeId": "WzXvSKysEOw",
+      "steps": [
+        "滑行中把重量移到后脚，前轮轻轻抬起。",
+        "用脚踝微调平衡，不要大幅前后晃。",
+        "眼睛看前方，肩膀保持水平。",
+        "前轮轻轻落地，继续滑行。"
+      ],
+      "commonMistakes": [
+        "抬得太高，板尾砸地。",
+        "低头看轮子，平衡立刻丢失。",
+        "膝盖锁死，无法微调。"
+      ],
+      "url": "https://www.youtube.com/watch?v=WzXvSKysEOw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/WzXvSKysEOw/hqdefault.jpg",
+      "duration": "33:47"
+    },
+    {
+      "id": "t-varial",
+      "title": "内转踢翻",
+      "trickEn": "Varial Kickflip",
+      "category": "flatground",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "VC4jzFMbGGY",
+      "steps": [
+        "结合 pop shove-it 与 kickflip 的站姿。",
+        "后脚拨板完成水平旋转，前脚同时做 kickflip 拨板。",
+        "让两个旋转在空中同时发生。",
+        "板面回正后接住，保持原滑行方向。"
+      ],
+      "commonMistakes": [
+        "两个动作不同步，变成先后两段。",
+        "前脚拨板过猛，板飞离身体。",
+        "肩膀跟着旋转，落地偏离方向。"
+      ],
+      "url": "https://www.youtube.com/watch?v=VC4jzFMbGGY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VC4jzFMbGGY/hqdefault.jpg",
+      "duration": "10:46"
+    },
+    {
+      "id": "t-treflip",
+      "title": "360 翻",
+      "trickEn": "360 Flip",
+      "category": "flatground",
+      "difficulty": "advanced",
+      "instructor": "Skate IQ",
+      "youtubeId": "QpZfDnZPNTM",
+      "steps": [
+        "后脚站在板尾边缘，准备更大的勺板幅度。",
+        "起跳时后脚完成 360 度水平旋转，前脚做 kickflip 拨板。",
+        "身体略向后让出空间，眼睛盯住板。",
+        "板完成复合旋转后，双脚踩回螺丝附近。"
+      ],
+      "commonMistakes": [
+        "后脚拨板不足，只转了 180。",
+        "身体前压，板撞到小腿。",
+        "过早伸脚踩板，打断旋转。"
+      ],
+      "url": "https://www.youtube.com/watch?v=QpZfDnZPNTM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QpZfDnZPNTM/hqdefault.jpg",
+      "duration": "37:18"
+    },
+    {
+      "id": "t-hardflip",
+      "title": "硬翻",
+      "trickEn": "Hardflip",
+      "category": "flatground",
+      "difficulty": "advanced",
+      "instructor": "Chris Joslin",
+      "youtubeId": "OxAZPY9fPPc",
+      "steps": [
+        "前脚位置接近 kickflip，但拨板方向更向前。",
+        "后脚做出类似 frontside shove-it 的旋转。",
+        "板同时向前翻转并旋转，轨迹更陡。",
+        "抓住板面回正的瞬间落地。"
+      ],
+      "commonMistakes": [
+        "做成普通 kickflip 或普通 shove-it。",
+        "前脚拨板方向错误。",
+        "起跳高度不够，板没有空间完成复合旋转。"
+      ],
+      "url": "https://www.youtube.com/watch?v=OxAZPY9fPPc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OxAZPY9fPPc/hqdefault.jpg",
+      "duration": "24:21"
+    },
+    {
+      "id": "t-360shove",
+      "title": "360 横转",
+      "trickEn": "360 Pop Shove-it",
+      "category": "flatground",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "tapZBLs4xI0",
+      "steps": [
+        "站姿接近 pop shove-it，后脚勺板幅度更大。",
+        "下压板尾后让板在脚下转满一圈。",
+        "前脚抬起并保持在板上方。",
+        "板转正后接住，不要让身体跟着转。"
+      ],
+      "commonMistakes": [
+        "勺板力量不够，只转了 180。",
+        "身体跟着板转，落地反向。",
+        "前脚踩得太早。"
+      ],
+      "url": "https://www.youtube.com/watch?v=tapZBLs4xI0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tapZBLs4xI0/hqdefault.jpg",
+      "duration": "6:39"
+    },
+    {
+      "id": "t-5050",
+      "title": "双桥研磨",
+      "trickEn": "50-50 Grind",
+      "category": "grinds-slides",
+      "difficulty": "beginner",
+      "instructor": "Skate IQ",
+      "youtubeId": "mphghjzquzA",
+      "steps": [
+        "以略微斜向的角度接近路沿或矮台。",
+        "Ollie 上台，让前后桥同时落到研磨面上。",
+        "肩膀与板保持平行，重心压在板中央。",
+        "到末端时轻轻转向，滑离障碍。"
+      ],
+      "commonMistakes": [
+        "只有一个桥上台，变成 5-0 或 nosegrind。",
+        "重心偏向外侧，板滑出边缘。",
+        "上台高度不够，轮子撞到侧面。"
+      ],
+      "url": "https://www.youtube.com/watch?v=mphghjzquzA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mphghjzquzA/hqdefault.jpg",
+      "duration": "7:19"
+    },
+    {
+      "id": "t-boardslide",
+      "title": "板身滑",
+      "trickEn": "Boardslide",
+      "category": "grinds-slides",
+      "difficulty": "beginner",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "msrem_0uyOA",
+      "steps": [
+        "选择低而宽的障碍，先练习静止 stall。",
+        "接近时几乎平行，略微带一点角度。",
+        "Ollie 后让板身中部落在障碍上，前后桥悬空。",
+        "滑到末端转肩，把板带回滑行方向。"
+      ],
+      "commonMistakes": [
+        "角度太大，直接撞上障碍。",
+        "重心后仰，板向前飞出。",
+        "没有打蜡，板卡死在障碍上。"
+      ],
+      "url": "https://www.youtube.com/watch?v=msrem_0uyOA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/msrem_0uyOA/hqdefault.jpg",
+      "duration": "15:00"
+    },
+    {
+      "id": "t-five0",
+      "title": "后桥研磨",
+      "trickEn": "5-0 Grind",
+      "category": "grinds-slides",
+      "difficulty": "intermediate",
+      "instructor": "Skatedeluxe",
+      "youtubeId": "A4Pvu3QarUU",
+      "steps": [
+        "Ollie 上台后，把重量压到后桥。",
+        "前轮抬离障碍，后桥沿边缘研磨。",
+        "保持肩膀稳定，用后脚控制方向。",
+        "末端把前轮放回地面滑出。"
+      ],
+      "commonMistakes": [
+        "后桥没有锁住，变成板身滑动。",
+        "前轮抬得过高，失去平衡。",
+        "上台时身体打开，研磨路线歪斜。"
+      ],
+      "url": "https://www.youtube.com/watch?v=A4Pvu3QarUU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/A4Pvu3QarUU/hqdefault.jpg",
+      "duration": "1:27"
+    },
+    {
+      "id": "t-nosegrind",
+      "title": "前桥研磨",
+      "trickEn": "Nosegrind",
+      "category": "grinds-slides",
+      "difficulty": "intermediate",
+      "instructor": "Spencer Nuzzi",
+      "youtubeId": "pQvKKW9Hntg",
+      "steps": [
+        "Ollie 上台后把重量移到前桥。",
+        "后轮抬起，前桥沿障碍研磨。",
+        "目视前方，用前脚稳住板头。",
+        "末端回正双桥，滑离障碍。"
+      ],
+      "commonMistakes": [
+        "重量不够靠前，前桥锁不住。",
+        "后轮拖地，变成不稳定的 50-50。",
+        "上台瞬间低头，失去方向。"
+      ],
+      "url": "https://www.youtube.com/watch?v=pQvKKW9Hntg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pQvKKW9Hntg/hqdefault.jpg",
+      "duration": "4:06"
+    },
+    {
+      "id": "t-crooked",
+      "title": "弯钩研磨",
+      "trickEn": "Crooked Grind",
+      "category": "grinds-slides",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "gqDAUNBprm0",
+      "steps": [
+        "以正面角度接近障碍。",
+        "Ollie 后让前桥内侧锁住边缘，板身斜跨障碍。",
+        "后轮悬空，身体压在前桥上方。",
+        "滑行中保持这个斜角，末端再转出。"
+      ],
+      "commonMistakes": [
+        "做成普通 nosegrind，板没有斜过来。",
+        "前桥没有咬住边缘。",
+        "重心太后，板尾砸到障碍。"
+      ],
+      "url": "https://www.youtube.com/watch?v=gqDAUNBprm0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gqDAUNBprm0/hqdefault.jpg",
+      "duration": "4:41"
+    },
+    {
+      "id": "t-noseslide",
+      "title": "板头滑",
+      "trickEn": "Noseslide",
+      "category": "grinds-slides",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "-nP2Mq-mSQc",
+      "steps": [
+        "接近障碍后 ollie，让板头下方的板面落到障碍上。",
+        "前桥越过障碍，后桥留在外侧。",
+        "用板头区域滑动，而不是用桥研磨。",
+        "转肩把板带回前进方向。"
+      ],
+      "commonMistakes": [
+        "前桥卡在障碍上，变成研磨。",
+        "板头没有真正落到障碍上。",
+        "滑动中身体打开过度。"
+      ],
+      "url": "https://www.youtube.com/watch?v=-nP2Mq-mSQc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-nP2Mq-mSQc/hqdefault.jpg",
+      "duration": "6:07"
+    },
+    {
+      "id": "t-feeble",
+      "title": " feeble 研磨",
+      "trickEn": "Feeble Grind",
+      "category": "grinds-slides",
+      "difficulty": "advanced",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "65UHyd3op38",
+      "steps": [
+        "以后侧角度接近障碍。",
+        "Ollie 后让后桥锁住障碍，前桥留在外侧。",
+        "板身斜跨，后桥持续研磨。",
+        "末端抬板或转出，回到地面。"
+      ],
+      "commonMistakes": [
+        "后桥没有锁住，滑成 smith 或 boardslide。",
+        "前轮撞到障碍侧面。",
+        "重心偏向外侧，直接滑落。"
+      ],
+      "url": "https://www.youtube.com/watch?v=65UHyd3op38",
+      "thumbnailUrl": "https://i.ytimg.com/vi/65UHyd3op38/hqdefault.jpg",
+      "duration": "5:57"
+    },
+    {
+      "id": "t-dropin",
+      "title": "坠入坡道",
+      "trickEn": "Drop In",
+      "category": "transition",
+      "difficulty": "beginner",
+      "instructor": "Tom's Tutorials",
+      "youtubeId": "gPdbd8O6438",
+      "steps": [
+        "板尾挂在坡顶边缘，后脚踩住板尾。",
+        "前脚放到板上，重心完全留在后脚。",
+        "果断把前肩和前脚压下去，让前轮砸进坡面。",
+        "屈膝吸收冲击，沿坡面滑下。"
+      ],
+      "commonMistakes": [
+        "重心转移太慢，后仰摔回平台。",
+        "前脚没有跟上，板从头上翻走。",
+        "在还不会平地滑行时就上陡坡。"
+      ],
+      "url": "https://www.youtube.com/watch?v=gPdbd8O6438",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gPdbd8O6438/hqdefault.jpg",
+      "duration": "8:05"
+    },
+    {
+      "id": "t-rockfakie",
+      "title": "坡顶回转",
+      "trickEn": "Rock to Fakie",
+      "category": "transition",
+      "difficulty": "beginner",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "SlIuweqP4H4",
+      "steps": [
+        "从坡底滑上，前轮越过 coping。",
+        "后脚轻压，让板在坡顶停住。",
+        "保持 fakie 方向，把板放回坡面。",
+        "后轮先回坡，再顺着原路滑下。"
+      ],
+      "commonMistakes": [
+        "前轮没有完全越过边缘。",
+        "停顿时身体前倾，翻出坡外。",
+        "回坡时后轮挂住 coping。"
+      ],
+      "url": "https://www.youtube.com/watch?v=SlIuweqP4H4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SlIuweqP4H4/hqdefault.jpg",
+      "duration": "4:03"
+    },
+    {
+      "id": "t-axle",
+      "title": "桥轴停顿",
+      "trickEn": "Axle Stall",
+      "category": "transition",
+      "difficulty": "beginner",
+      "instructor": "Tom's Tutorials",
+      "youtubeId": "Vdg2zm4LFfE",
+      "steps": [
+        "滑上 quarter pipe，后桥越过 coping。",
+        "用后桥卡在边缘，前轮悬空。",
+        "停稳后把重量送回坡内。",
+        "后桥离开 coping，滑回坡底。"
+      ],
+      "commonMistakes": [
+        "后桥没有卡稳，直接滑回或翻出。",
+        "停顿时膝盖锁死。",
+        "回坡方向错误，板横过来。"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vdg2zm4LFfE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Vdg2zm4LFfE/hqdefault.jpg",
+      "duration": "6:49"
+    },
+    {
+      "id": "t-disaster",
+      "title": " disaster 横停",
+      "trickEn": "Disaster",
+      "category": "transition",
+      "difficulty": "intermediate",
+      "instructor": "Skate IQ",
+      "youtubeId": "5FAjJtSc-pU",
+      "steps": [
+        "滑上坡顶，让板横向越过 coping。",
+        "板身中部落在边缘上，类似横向 stall。",
+        "停稳后转肩，把板送回坡内或外侧。",
+        "先在低坡练习，再提高速度。"
+      ],
+      "commonMistakes": [
+        "旋转不足，板没有横过来。",
+        "板没有落在 coping 上。",
+        "回坡时前后轮顺序混乱。"
+      ],
+      "url": "https://www.youtube.com/watch?v=5FAjJtSc-pU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/5FAjJtSc-pU/hqdefault.jpg",
+      "duration": "11:57"
+    },
+    {
+      "id": "t-fakie-ollie",
+      "title": "倒滑豚跳",
+      "trickEn": "Fakie Ollie",
+      "category": "switch-nollie",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "lB-bUztQXjE",
+      "steps": [
+        "先能稳定 fakie 滑行。",
+        "用原来的前脚去压现在的板尾。",
+        "动作仍是 pop、摩擦、落地，只是方向相反。",
+        "落地后继续 fakie，不要急着转回正向。"
+      ],
+      "commonMistakes": [
+        "还没适应 fakie 滑行就急着跳。",
+        "压板的脚找错板尾。",
+        "落地后立刻转身，失去平衡。"
+      ],
+      "url": "https://www.youtube.com/watch?v=lB-bUztQXjE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lB-bUztQXjE/hqdefault.jpg",
+      "duration": "4:04"
+    },
+    {
+      "id": "t-nollie",
+      "title": "板头豚跳",
+      "trickEn": "Nollie",
+      "category": "switch-nollie",
+      "difficulty": "intermediate",
+      "instructor": "Tom's Tutorials",
+      "youtubeId": "P56DfWEtYkE",
+      "steps": [
+        "前脚放到板头，后脚留在板面中后部。",
+        "用前脚下压板头，后脚向上摩擦。",
+        "板离地后把板身带平。",
+        "双脚回到板上，屈膝落地。"
+      ],
+      "commonMistakes": [
+        "前脚没有真正压到板头。",
+        "后脚摩擦方向错误。",
+        "起跳高度不够，板头刮地。"
+      ],
+      "url": "https://www.youtube.com/watch?v=P56DfWEtYkE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/P56DfWEtYkE/hqdefault.jpg",
+      "duration": "6:51"
+    },
+    {
+      "id": "t-switch-ollie",
+      "title": "反脚豚跳",
+      "trickEn": "Switch Ollie",
+      "category": "switch-nollie",
+      "difficulty": "intermediate",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "XY_fvQhpBEU",
+      "steps": [
+        "先花时间只做 switch 滑行，直到放松。",
+        "把非惯用脚放到板尾，惯用脚负责摩擦。",
+        "用和正向 ollie 相同的节奏起跳。",
+        "落地后继续 switch 滑出。"
+      ],
+      "commonMistakes": [
+        "非惯用脚踝力量不足，pop 很弱。",
+        "摩擦脚不协调，板飞不起来。",
+        "刚落地就切回正向站姿。"
+      ],
+      "url": "https://www.youtube.com/watch?v=XY_fvQhpBEU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XY_fvQhpBEU/hqdefault.jpg",
+      "duration": "8:39"
+    },
+    {
+      "id": "t-laser",
+      "title": "激光翻",
+      "trickEn": "Laser Flip",
+      "category": "switch-nollie",
+      "difficulty": "advanced",
+      "instructor": "Braille Skateboarding",
+      "youtubeId": "B991k5v-cvE",
+      "steps": [
+        "这是 heelflip 与 360 shove-it 的复合动作。",
+        "后脚完成 360 度水平旋转，前脚做 heelflip 拨板。",
+        "眼睛盯住板的复合轨迹。",
+        "板面回正后接住，保持滑行方向。"
+      ],
+      "commonMistakes": [
+        "只做出 heelflip 或只做出 360 shove-it。",
+        "两个旋转不同步。",
+        "起跳高度不够。"
+      ],
+      "url": "https://www.youtube.com/watch?v=B991k5v-cvE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/B991k5v-cvE/hqdefault.jpg",
+      "duration": "4:20"
+    }
+  ]
+}
