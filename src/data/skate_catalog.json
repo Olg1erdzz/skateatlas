@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:38:45Z",
+  "generatedAt": "2026-12-29T04:00:00Z",
   "cities": [
     {
       "id": "san-francisco",
@@ -1352,25 +1352,24 @@
     },
     {
       "id": "vid-039",
-      "title": "Nike SB Chronicles Vol. 1",
-      "skater": "Stefan Janoski, Grant Taylor, Clark Hassler, Wieger Van Wageningen",
+      "title": "Grant Taylor - Nike SB Chronicles Vol. 1",
+      "skater": "Grant Taylor",
       "brand": "Nike SB",
-      "year": 2011,
-      "type": "full-length",
+      "year": 2013,
+      "type": "part",
       "cityId": "los-angeles",
-      "spot": "Worldwide",
-      "duration": "5:04",
-      "youtubeId": "2_km0zdKR9Q",
-      "url": "https://www.youtube.com/watch?v=2_km0zdKR9Q",
-      "thumbnailUrl": "https://i.ytimg.com/vi/2_km0zdKR9Q/hqdefault.jpg",
+      "spot": "Chronicles Vol. 1",
+      "duration": "4:48",
+      "youtubeId": "GsdAArPhckg",
+      "url": "https://www.youtube.com/watch?v=GsdAArPhckg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/GsdAArPhckg/hqdefault.jpg",
       "tags": [
-        "classic",
         "2010s",
-        "street",
-        "nike-sb"
+        "nike-sb",
+        "chronicles"
       ],
       "isClassic": true,
-      "description": "Nike SB三部曲开篇之作，Grant Taylor的狂野碗池与街式结合技惊四座。"
+      "description": "Nike SB官方发布的Chronicles Vol. 1片段：Justin Brock介绍Grant Taylor在该片中的完整个人part，而非花絮或幕后剪辑。"
     },
     {
       "id": "vid-040",
@@ -1445,8 +1444,8 @@
       "brand": "Nike SB",
       "year": 2019,
       "type": "full-length",
-      "cityId": "paris",
-      "spot": "Paris / Worldwide",
+      "cityId": "los-angeles",
+      "spot": "Worldwide / Nike SB",
       "duration": "18:18",
       "youtubeId": "9xydeo88D24",
       "url": "https://www.youtube.com/watch?v=9xydeo88D24",
@@ -1458,7 +1457,7 @@
         "nike-sb"
       ],
       "isClassic": true,
-      "description": "Nike SB首部全女子滑板长片，展现世界顶级女滑手在巴黎与全球街头的统治力。"
+      "description": "Nike SB首部全女子滑板影片GIZMO，向Elissa Steamer致敬。影片为全球巡游制作，并非巴黎城市片，故改归洛杉矶品牌档案。"
     },
     {
       "id": "vid-044",
@@ -1467,8 +1466,8 @@
       "brand": "Nike SB",
       "year": 2021,
       "type": "full-length",
-      "cityId": "new-york",
-      "spot": "New York City",
+      "cityId": "los-angeles",
+      "spot": "Worldwide / Nike SB",
       "duration": "30:39",
       "youtubeId": "AB2kpLrXYWA",
       "url": "https://www.youtube.com/watch?v=AB2kpLrXYWA",
@@ -1480,7 +1479,7 @@
         "nike-sb"
       ],
       "isClassic": true,
-      "description": "纯粹的纽约街头滑板美学，Johnny Wilson镜头下最生猛自然的东海岸日常。"
+      "description": "Nike SB影片Constant，汇集GT、Oski等全球队员。原条目误标纽约，现按品牌长片归入洛杉矶。"
     },
     {
       "id": "vid-045",
@@ -1550,7 +1549,7 @@
     },
     {
       "id": "vid-048",
-      "title": "GX1000: Adrenaline",
+      "title": "GX1000: Adrenaline Junkie",
       "skater": "GX1000 Crew",
       "brand": "GX1000",
       "year": 2017,
@@ -1567,7 +1566,7 @@
         "hill-bomb"
       ],
       "isClassic": true,
-      "description": "肾上腺素飙升的旧金山街头高速穿梭，每帧都充满惊险与原始张力。"
+      "description": "GX1000旧金山丘陵短片Adrenaline Junkie，落地之后的下坡才是正戏。"
     },
     {
       "id": "vid-049",
@@ -1659,10 +1658,10 @@
     },
     {
       "id": "vid-053",
-      "title": "SF Hill Street Blues",
+      "title": "Magenta: SF Hill Street Blues 3",
       "skater": "Soy Panday, Vivien Feil, Leo Valls, Ben Gore",
       "brand": "Magenta",
-      "year": 2013,
+      "year": 2024,
       "type": "full-length",
       "cityId": "san-francisco",
       "spot": "San Francisco",
@@ -1677,7 +1676,7 @@
         "style"
       ],
       "isClassic": true,
-      "description": "法国品牌Magenta致敬旧金山的经典短片，极致的脚感与行云流水的地形串联令人陶醉。"
+      "description": "Magenta重返旧金山丘陵的第三部Hill Street Blues，Leo Valls等再次滑过湾区坡道。"
     },
     {
       "id": "vid-054",
@@ -1842,10 +1841,10 @@
       "type": "part",
       "cityId": "barcelona",
       "spot": "Barcelona / California",
-      "duration": "2:34",
-      "youtubeId": "mlaGu5F3u2A",
-      "url": "https://www.youtube.com/watch?v=mlaGu5F3u2A",
-      "thumbnailUrl": "https://i.ytimg.com/vi/mlaGu5F3u2A/hqdefault.jpg",
+      "duration": "10:04",
+      "youtubeId": "lwwpPCDZNLE",
+      "url": "https://www.youtube.com/watch?v=lwwpPCDZNLE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lwwpPCDZNLE/hqdefault.jpg",
       "tags": [
         "classic",
         "2000s",
@@ -1853,7 +1852,7 @@
         "legend"
       ],
       "isClassic": true,
-      "description": "芬兰传奇Arto Saari的巅峰代表作，高速大落差与极具张力的欧式街头滑板完美结合。"
+      "description": "Arto Saari在Flip经典长片Sorry中的个人part，动作干净利落，是千禧年初街头滑板的代表作之一。"
     },
     {
       "id": "vid-062",
@@ -1971,8 +1970,8 @@
       "brand": "Spitfire",
       "year": 2021,
       "type": "part",
-      "cityId": "tokyo",
-      "spot": "Tokyo / USA",
+      "cityId": "los-angeles",
+      "spot": "Los Angeles",
       "duration": "2:58",
       "youtubeId": "kJCAP7I-EAE",
       "url": "https://www.youtube.com/watch?v=kJCAP7I-EAE",
@@ -1983,7 +1982,7 @@
         "technical"
       ],
       "isClassic": true,
-      "description": "堀米雄斗展现世界顶级街式技术掌控力的个人大片，动作难度与流畅度俱佳。"
+      "description": "Yuto Horigome的Spitfire个人part。Thrasher简介写明他在洛杉矶地标完成动作，故从东京改归洛杉矶。"
     },
     {
       "id": "vid-068",
@@ -1994,10 +1993,10 @@
       "type": "part",
       "cityId": "melbourne",
       "spot": "Melbourne / Los Angeles",
-      "duration": "4:28",
-      "youtubeId": "F1sjuey25ug",
-      "url": "https://www.youtube.com/watch?v=F1sjuey25ug",
-      "thumbnailUrl": "https://i.ytimg.com/vi/F1sjuey25ug/hqdefault.jpg",
+      "duration": "3:21",
+      "youtubeId": "kB7C_ae_MkU",
+      "url": "https://www.youtube.com/watch?v=kB7C_ae_MkU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kB7C_ae_MkU/hqdefault.jpg",
       "tags": [
         "classic",
         "2010s",
@@ -2005,13 +2004,13 @@
         "australia"
       ],
       "isClassic": true,
-      "description": "澳洲技术天花板Shane O'Neill的炫技之作，Switch Double Flip与Nollie Laser Flip如同游戏作弊码。"
+      "description": "Shane O'Neill 2017年Nike SB个人part Levels，以极高完成度与难度成为当年最具冲击力的片段之一。墨尔本出身的他在此片中展现标志性技术。"
     },
     {
       "id": "vid-069",
-      "title": "Tyshawn Jones - King of the Road / Hardies Part",
+      "title": "Tyshawn Jones - The General Hardies Part",
       "skater": "Tyshawn Jones",
-      "brand": "Fucking Awesome / Adidas",
+      "brand": "Hardies",
       "year": 2022,
       "type": "part",
       "cityId": "new-york",
@@ -2027,7 +2026,7 @@
         "pop"
       ],
       "isClassic": true,
-      "description": "两届SOTY得主Tyshawn Jones惊世骇俗的弹跳力展示，飞跃纽约地铁轨道成为当代名场面。"
+      "description": "Tyshawn Jones的Hardies个人part The General，从纽约主场滑到旧金山街头。"
     },
     {
       "id": "vid-070",
@@ -2052,10 +2051,10 @@
     },
     {
       "id": "vid-071",
-      "title": "Louie Lopez - Vans / Spitfire Part",
+      "title": "Louie Lopez - Honor Roll Spitfire Part",
       "skater": "Louie Lopez",
-      "brand": "Fucking Awesome / Converse",
-      "year": 2021,
+      "brand": "Spitfire",
+      "year": 2022,
       "type": "part",
       "cityId": "los-angeles",
       "spot": "Los Angeles",
@@ -2069,7 +2068,7 @@
         "style"
       ],
       "isClassic": false,
-      "description": "南加州风格大师Louie Lopez行云流水的街式片段，兼具极高速度与动作完成度。"
+      "description": "Louie Lopez的Spitfire个人part Honor Roll，在USC校园完成高难度动作。"
     },
     {
       "id": "vid-072",
@@ -2095,10 +2094,10 @@
     },
     {
       "id": "vid-073",
-      "title": "Ishod Wair - Sabotage / Nike SB Part",
+      "title": "Ishod Wair - REAL presents Ishod",
       "skater": "Ishod Wair",
-      "brand": "Real / Nike SB",
-      "year": 2020,
+      "brand": "Real Skateboards",
+      "year": 2022,
       "type": "part",
       "cityId": "philadelphia",
       "spot": "Philadelphia / New Jersey",
@@ -2113,21 +2112,21 @@
         "style"
       ],
       "isClassic": true,
-      "description": "2013年度最佳滑手Ishod Wair在费城周边展现全能且丝滑的街式统治力。"
+      "description": "费城滑手Ishod Wair为Real Skateboards拍摄的十分钟个人part。"
     },
     {
       "id": "vid-074",
-      "title": "Tiago Lemos - Press Play / New Balance Part",
+      "title": "Tiago Lemos - Press Play Part",
       "skater": "Tiago Lemos",
       "brand": "Primitive / New Balance Numeric",
       "year": 2020,
       "type": "part",
       "cityId": "sao-paulo",
       "spot": "São Paulo / Los Angeles",
-      "duration": "14:58",
-      "youtubeId": "xZx-0Laa9dE",
-      "url": "https://www.youtube.com/watch?v=xZx-0Laa9dE",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xZx-0Laa9dE/hqdefault.jpg",
+      "duration": "4:38",
+      "youtubeId": "p4GpWtzkTyA",
+      "url": "https://www.youtube.com/watch?v=p4GpWtzkTyA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/p4GpWtzkTyA/hqdefault.jpg",
       "tags": [
         "2020s",
         "brazil",
@@ -2135,14 +2134,14 @@
         "technical"
       ],
       "isClassic": true,
-      "description": "巴西神兽Tiago Lemos以不可思议的超高Switch Pop与暴力动作横扫全球街头。"
+      "description": "巴西滑手Tiago Lemos的Press Play个人part，力量与创意兼具，是圣保罗街头力量的代表影像。"
     },
     {
       "id": "vid-075",
-      "title": "Jamie Foy - Deathwish / New Balance Part",
+      "title": "Jamie Foy - Spitfire Part",
       "skater": "Jamie Foy",
-      "brand": "Deathwish / New Balance Numeric",
-      "year": 2022,
+      "brand": "Spitfire",
+      "year": 2018,
       "type": "part",
       "cityId": "miami",
       "spot": "Miami / Los Angeles",
@@ -2157,29 +2156,28 @@
         "handrails"
       ],
       "isClassic": true,
-      "description": "佛罗里达铁人Jamie Foy的超长栏杆Grind统治力，每一次落板都沉稳如山。"
+      "description": "佛罗里达滑手Jamie Foy的Spitfire个人part，延续其高强度街头输出。"
     },
     {
       "id": "vid-076",
-      "title": "Rayssa Leal - Nike SB / Thrasher",
+      "title": "Out There: Rayssa Leal",
       "skater": "Rayssa Leal",
-      "brand": "Nike SB / April",
-      "year": 2023,
-      "type": "part",
+      "brand": "Thrasher",
+      "year": 2024,
+      "type": "documentary",
       "cityId": "sao-paulo",
-      "spot": "São Paulo / Brazil",
-      "duration": "3:42",
-      "youtubeId": "LXXcHsICFgU",
-      "url": "https://www.youtube.com/watch?v=LXXcHsICFgU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/LXXcHsICFgU/hqdefault.jpg",
+      "spot": "Brazil / USA",
+      "duration": "16:04",
+      "youtubeId": "BMKLYIbJ8ao",
+      "url": "https://www.youtube.com/watch?v=BMKLYIbJ8ao",
+      "thumbnailUrl": "https://i.ytimg.com/vi/BMKLYIbJ8ao/hqdefault.jpg",
       "tags": [
         "2020s",
         "brazil",
-        "womens",
-        "street"
+        "rayssa"
       ],
       "isClassic": true,
-      "description": "巴西天才少女Rayssa Leal展现超越年龄的街头技巧与热情感染力。"
+      "description": "Thrasher纪录片Out There跟随巴西滑手Rayssa Leal，从家乡街头一路讲到她登上世界舞台的过程。"
     },
     {
       "id": "vid-077",
@@ -2205,25 +2203,24 @@
     },
     {
       "id": "vid-078",
-      "title": "Mark Suciu - Philadelphia / Blueprints",
+      "title": "adidas - Philadelphia with Mark Suciu",
       "skater": "Mark Suciu",
       "brand": "Adidas Skateboarding",
       "year": 2021,
       "type": "part",
       "cityId": "philadelphia",
-      "spot": "Philadelphia / Muni",
-      "duration": "6:03",
-      "youtubeId": "dbcXmd3HqVM",
-      "url": "https://www.youtube.com/watch?v=dbcXmd3HqVM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/dbcXmd3HqVM/hqdefault.jpg",
+      "spot": "Philadelphia",
+      "duration": "5:59",
+      "youtubeId": "lyrC5BbHPog",
+      "url": "https://www.youtube.com/watch?v=lyrC5BbHPog",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lyrC5BbHPog/hqdefault.jpg",
       "tags": [
         "2020s",
         "philly",
-        "soty",
-        "technical"
+        "suciu"
       ],
       "isClassic": true,
-      "description": "2021年度最佳滑手Mark Suciu在费城街头奉献的极致技术流长镜头线路。"
+      "description": "Adidas官方回顾Mark Suciu费城个人part的原始素材与拍摄过程，镜头明确落在费城街头。"
     },
     {
       "id": "vid-079",
@@ -2232,8 +2229,8 @@
       "brand": "Primitive / Adidas",
       "year": 2021,
       "type": "part",
-      "cityId": "los-angeles",
-      "spot": "Los Angeles / Sacramento",
+      "cityId": "san-francisco",
+      "spot": "San Francisco",
       "duration": "7:58",
       "youtubeId": "BofbSZKB0OU",
       "url": "https://www.youtube.com/watch?v=BofbSZKB0OU",
@@ -2244,14 +2241,14 @@
         "style"
       ],
       "isClassic": false,
-      "description": "当代最干净利落的风格大师之一，Miles Silvas的Switch Flip与精准杆上动作赏心悦目。"
+      "description": "Miles Silvas的City to City adidas part。Thrasher简介写明旧金山陡坡是此片关键场景，故从洛杉矶改归旧金山。"
     },
     {
       "id": "vid-080",
-      "title": "Evan Smith - Element / Thrasher Part",
+      "title": "Evan Smith - War and Peace Part",
       "skater": "Evan Smith",
-      "brand": "Element / Uma",
-      "year": 2017,
+      "brand": "Element",
+      "year": 2018,
       "type": "part",
       "cityId": "los-angeles",
       "spot": "California",
@@ -2265,14 +2262,14 @@
         "atv"
       ],
       "isClassic": false,
-      "description": "最具摇滚与狂野想象力的全地形滑手Evan Smith，以匪夷所思的地形视角著称。"
+      "description": "Element系列War and Peace中Evan Smith的个人part。"
     },
     {
       "id": "vid-081",
-      "title": "Chris Joslin - Plan B / Etnies Part",
+      "title": "Chris Joslin - G-Ma Part",
       "skater": "Chris Joslin",
-      "brand": "Plan B / Etnies",
-      "year": 2018,
+      "brand": "Plan B",
+      "year": 2025,
       "type": "part",
       "cityId": "los-angeles",
       "spot": "Los Angeles / UC Davis",
@@ -2287,7 +2284,7 @@
         "gaps"
       ],
       "isClassic": true,
-      "description": "大台阶之王Chris Joslin不断挑战人类膝盖极限，各种巨型飞跃令人倒吸凉气。"
+      "description": "Chris Joslin的G-Ma个人part，从Wallenberg一路滑到El Toro。"
     },
     {
       "id": "vid-082",
@@ -2356,10 +2353,10 @@
     },
     {
       "id": "vid-085",
-      "title": "Dennis Busenitz - Real Skateboards SF",
+      "title": "Dennis Busenitz - Live Wire Part",
       "skater": "Dennis Busenitz",
-      "brand": "Real / Adidas",
-      "year": 2017,
+      "brand": "Thrasher",
+      "year": 2016,
       "type": "part",
       "cityId": "san-francisco",
       "spot": "San Francisco",
@@ -2374,7 +2371,7 @@
         "legend"
       ],
       "isClassic": true,
-      "description": "速度机器Dennis Busenitz以惊人推进速度横扫旧金山街头，被公认为滑板界最快的脚。"
+      "description": "Dennis Busenitz的Live Wire part，明确在旧金山街头完成。"
     },
     {
       "id": "vid-086",
@@ -2400,10 +2397,10 @@
     },
     {
       "id": "vid-087",
-      "title": "Thrasher: San Francisco / Bust or Bail",
+      "title": "Atlantic Drift - Episode 6 - San Francisco",
       "skater": "SF Local Crew",
-      "brand": "Thrasher",
-      "year": 2022,
+      "brand": "Thrasher / Atlantic Drift",
+      "year": 2018,
       "type": "scene",
       "cityId": "san-francisco",
       "spot": "San Francisco",
@@ -2417,14 +2414,14 @@
         "street"
       ],
       "isClassic": false,
-      "description": "聚焦旧金山本土街头滑板生态的精彩合集，感受湾区最纯正的坡道与红砖文化。"
+      "description": "Atlantic Drift旧金山一集，从太平洋岸边的山坡俯瞰这座城市。"
     },
     {
       "id": "vid-088",
-      "title": "Quartersnacks: New York Skateboarding",
+      "title": "Transworld: New York City",
       "skater": "NYC Crew",
-      "brand": "Quartersnacks",
-      "year": 2022,
+      "brand": "Quartersnacks / Transworld",
+      "year": 2006,
       "type": "scene",
       "cityId": "new-york",
       "spot": "Tompkins / Manhattan",
@@ -2438,14 +2435,14 @@
         "street"
       ],
       "isClassic": false,
-      "description": "纽约最权威滑板媒体Quartersnacks呈现的东海岸街头实录，捕捉曼哈顿最真实的滑板日常。"
+      "description": "Quartersnacks频道保存的90年代中期Transworld纽约滑板影像。"
     },
     {
       "id": "vid-089",
-      "title": "Alltimers: No Idea",
-      "skater": "Dustin Henry, Etienne Gagne, Zered Bassett, Alexis Sablone",
+      "title": "Alltimers: You Deserve It",
+      "skater": "Elijah Odom, Dustin Henry, Zered Bassett, Alexis Sablone",
       "brand": "Alltimers",
-      "year": 2018,
+      "year": 2022,
       "type": "full-length",
       "cityId": "new-york",
       "spot": "New York City",
@@ -2459,64 +2456,63 @@
         "creative"
       ],
       "isClassic": false,
-      "description": "纽约潮流滑板品牌Alltimers的代表长片，轻松诙谐的剪辑与扎实街头动作相得益彰。"
+      "description": "纽约品牌Alltimers 2022年长片You Deserve It。原链接并非No Idea。"
     },
     {
       "id": "vid-090",
-      "title": "Sabotage 4",
-      "skater": "Mark Suciu, Ishod Wair, Brian Panebianco, John Shanahan",
+      "title": "Ishod Wair - Sabotage 4 Part",
+      "skater": "Ishod Wair",
       "brand": "Sabotage",
       "year": 2015,
-      "type": "full-length",
+      "type": "part",
       "cityId": "philadelphia",
-      "spot": "LOVE Park / Muni / Philadelphia",
-      "duration": "8:28",
-      "youtubeId": "z2epcNfusBs",
-      "url": "https://www.youtube.com/watch?v=z2epcNfusBs",
-      "thumbnailUrl": "https://i.ytimg.com/vi/z2epcNfusBs/hqdefault.jpg",
+      "spot": "LOVE Park / Muni",
+      "duration": "2:01",
+      "youtubeId": "M7JSV3p5Qyk",
+      "url": "https://www.youtube.com/watch?v=M7JSV3p5Qyk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/M7JSV3p5Qyk/hqdefault.jpg",
       "tags": [
-        "classic",
         "2010s",
         "philly",
-        "vx1000"
+        "sabotage"
       ],
       "isClassic": true,
-      "description": "费城最具影响力的本土VX1000经典系列，记录了LOVE Park拆除前最后的辉煌岁月。"
+      "description": "费城Sabotage官方频道发布的Ishod Wair Sabotage 4个人part。完整长片未在YouTube公开，此条为经核实的正片片段。"
     },
     {
       "id": "vid-091",
-      "title": "Sabotage 5",
-      "skater": "John Shanahan, Kevin Bilyeu, Brian Panebianco",
+      "title": "Kevin Liedtke - Sabotage 5 Part",
+      "skater": "Kevin Liedtke",
       "brand": "Sabotage",
-      "year": 2018,
-      "type": "full-length",
+      "year": 2017,
+      "type": "part",
       "cityId": "philadelphia",
-      "spot": "Muni / Philadelphia",
-      "duration": "29:52",
-      "youtubeId": "-ckaW1oaA1w",
-      "url": "https://www.youtube.com/watch?v=-ckaW1oaA1w",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-ckaW1oaA1w/hqdefault.jpg",
+      "spot": "LOVE Park / Muni",
+      "duration": "2:17",
+      "youtubeId": "DTLOisb8I9c",
+      "url": "https://www.youtube.com/watch?v=DTLOisb8I9c",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DTLOisb8I9c/hqdefault.jpg",
       "tags": [
         "2010s",
         "philly",
-        "vx1000"
+        "sabotage"
       ],
       "isClassic": false,
-      "description": "延续费城硬核街头血脉的Sabotage力作，原汁原味的东海岸VX1000镜头语言。"
+      "description": "Thrasher发布的Kevin Liedtke Sabotage 5个人part，记录费城LOVE Park拆除前后的东海岸街头。完整长片未在YouTube公开。"
     },
     {
       "id": "vid-092",
-      "title": "Stevie Williams - LOVE Park Classic",
+      "title": "Stevie Williams - Chocolate Tour",
       "skater": "Stevie Williams",
-      "brand": "DGK / Chocolate",
-      "year": 2002,
+      "brand": "Chocolate",
+      "year": 1999,
       "type": "part",
       "cityId": "philadelphia",
       "spot": "LOVE Park",
-      "duration": "3:10",
-      "youtubeId": "pzEBqqIFlUw",
-      "url": "https://www.youtube.com/watch?v=pzEBqqIFlUw",
-      "thumbnailUrl": "https://i.ytimg.com/vi/pzEBqqIFlUw/hqdefault.jpg",
+      "duration": "2:21",
+      "youtubeId": "tC5AFtRq5qI",
+      "url": "https://www.youtube.com/watch?v=tC5AFtRq5qI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tC5AFtRq5qI/hqdefault.jpg",
       "tags": [
         "classic",
         "2000s",
@@ -2524,14 +2520,14 @@
         "legend"
       ],
       "isClassic": true,
-      "description": "费城街头之王Stevie Williams在LOVE Park留下的不朽传奇，流畅有力的风格影响全球。"
+      "description": "Stevie Williams在Chocolate Tour中的经典part，费城滑手以流畅manual与街头技术走向世界舞台。"
     },
     {
       "id": "vid-093",
-      "title": "MACBA Life: Best of MACBA",
+      "title": "MACBA Life x TWS Chapter 4",
       "skater": "Barcelona / International Crew",
-      "brand": "MACBA Life",
-      "year": 2023,
+      "brand": "MACBA Life / Transworld",
+      "year": 2017,
       "type": "scene",
       "cityId": "barcelona",
       "spot": "MACBA Plaça dels Àngels",
@@ -2546,7 +2542,7 @@
         "plaza"
       ],
       "isClassic": false,
-      "description": "全球滑板圣地巴塞罗那MACBA广场高能集锦，来自世界各地的顶级滑手在此轮番炸场。"
+      "description": "Transworld与MACBA Life的巴塞罗那第四章，记录MACBA广场夏季街头。"
     },
     {
       "id": "vid-094",
@@ -2572,52 +2568,52 @@
     },
     {
       "id": "vid-095",
-      "title": "Nike SB: Barcelona Street Session",
-      "skater": "Nike SB Europe Team",
-      "brand": "Nike SB",
-      "year": 2021,
-      "type": "scene",
-      "cityId": "barcelona",
-      "spot": "MACBA / Parallel / Forum",
-      "duration": "5:32",
-      "youtubeId": "FeoRc4je0yw",
-      "url": "https://www.youtube.com/watch?v=FeoRc4je0yw",
-      "thumbnailUrl": "https://i.ytimg.com/vi/FeoRc4je0yw/hqdefault.jpg",
-      "tags": [
-        "2020s",
-        "barcelona",
-        "nike-sb"
-      ],
-      "isClassic": false,
-      "description": "Nike SB欧洲战队深入巴塞罗那大理石广场与隐秘街角，献上极致丝滑的欧陆滑板之旅。"
-    },
-    {
-      "id": "vid-096",
-      "title": "Thrasher: Barcelona Raw",
-      "skater": "Thrasher Crew",
-      "brand": "Thrasher",
-      "year": 2022,
+      "title": "GX1000: Barcelona",
+      "skater": "GX1000 Crew",
+      "brand": "GX1000",
+      "year": 2014,
       "type": "scene",
       "cityId": "barcelona",
       "spot": "Barcelona",
-      "duration": "23:59",
-      "youtubeId": "UJOMAPpAq4E",
-      "url": "https://www.youtube.com/watch?v=UJOMAPpAq4E",
-      "thumbnailUrl": "https://i.ytimg.com/vi/UJOMAPpAq4E/hqdefault.jpg",
+      "duration": "3:47",
+      "youtubeId": "blPefc-YrC4",
+      "url": "https://www.youtube.com/watch?v=blPefc-YrC4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/blPefc-YrC4/hqdefault.jpg",
+      "tags": [
+        "2010s",
+        "barcelona",
+        "street"
+      ],
+      "isClassic": false,
+      "description": "GX1000在巴塞罗那街头的短片，大理石广场与台阶被重新拍出新鲜感。"
+    },
+    {
+      "id": "vid-096",
+      "title": "Opera in BCN",
+      "skater": "Kieran Woolley, Sora Shirai, Nassim Lacchab",
+      "brand": "Thrasher",
+      "year": 2025,
+      "type": "scene",
+      "cityId": "barcelona",
+      "spot": "Barcelona",
+      "duration": "4:34",
+      "youtubeId": "bGXK66KjQvc",
+      "url": "https://www.youtube.com/watch?v=bGXK66KjQvc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/bGXK66KjQvc/hqdefault.jpg",
       "tags": [
         "2020s",
         "barcelona",
         "street"
       ],
       "isClassic": false,
-      "description": "Thrasher镜头下的巴塞罗那街头狂欢，展现这座世界滑板之都永不停歇的魅力。"
+      "description": "Thrasher短片Opera in BCN，Kieran Woolley、Sora Shirai与Nassim Lacchab连续攻克巴塞罗那街头。"
     },
     {
       "id": "vid-097",
-      "title": "Evisen Video",
+      "title": "Evisen & Pass~Port: HOT~POT",
       "skater": "Shinpei Ueno, Katsumi Minami, Seimi Miyahara, Maru",
-      "brand": "Evisen Skateboards",
-      "year": 2017,
+      "brand": "Evisen / Pass~Port",
+      "year": 2023,
       "type": "full-length",
       "cityId": "tokyo",
       "spot": "Tokyo / Osaka",
@@ -2632,14 +2628,14 @@
         "japan"
       ],
       "isClassic": true,
-      "description": "日本最具国际声望的滑板品牌Evisen同名长片，融合日式美学、爵士配乐与顶级街头技巧。"
+      "description": "Evisen与Pass~Port合作片HOT~POT，先在日本街头再回到澳大利亚。"
     },
     {
       "id": "vid-098",
-      "title": "Nike SB: Tokyo",
+      "title": "Nike SB - Yuto Horigome in Tokyo",
       "skater": "Yuto Horigome, Keyaki Ike, Dashawn Jordan",
       "brand": "Nike SB",
-      "year": 2021,
+      "year": 2023,
       "type": "scene",
       "cityId": "tokyo",
       "spot": "Shibuya / Tokyo",
@@ -2654,14 +2650,14 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "Nike SB集结日本与国际滑手穿梭东京霓虹街头，展现现代亚洲滑板的惊人水准。"
+      "description": "Nike SB官方短片，堀米雄斗在东京街头滑行。"
     },
     {
       "id": "vid-099",
-      "title": "Thrasher: Japan / Tokyo Tour",
+      "title": "GX1000: Japan 2024",
       "skater": "Thrasher Tour Crew",
-      "brand": "Thrasher",
-      "year": 2023,
+      "brand": "GX1000",
+      "year": 2024,
       "type": "scene",
       "cityId": "tokyo",
       "spot": "Shibuya / Shinjuku / Tokyo",
@@ -2676,14 +2672,14 @@
         "tour"
       ],
       "isClassic": false,
-      "description": "Thrasher团队深度探访东京街头地形，体验世界最精致且充满挑战的都市滑板环境。"
+      "description": "GX1000日本行，从东京滑到横须贺的丘陵与砖墙。"
     },
     {
       "id": "vid-100",
-      "title": "Kyonosuke Yamashita - Tokyo Street Part",
+      "title": "Kyonosuke Yamashita - 100 Gums Part",
       "skater": "Kyonosuke Yamashita",
       "brand": "Tightbooth / Independent",
-      "year": 2023,
+      "year": 2025,
       "type": "part",
       "cityId": "tokyo",
       "spot": "Tokyo / Japan",
@@ -2698,7 +2694,7 @@
         "new-gen"
       ],
       "isClassic": false,
-      "description": "日本新生代最具爆发力的街头天才山下京之助，在东京与海外街头疯狂输出高能动作。"
+      "description": "山下京之助的100 Gums part，在东京街头以快速步伐串起线路。"
     },
     {
       "id": "vid-101",
@@ -2724,10 +2720,10 @@
     },
     {
       "id": "vid-102",
-      "title": "Thrasher: Osaka / Kansai Street",
+      "title": "Awaysted: In Kansai",
       "skater": "Osaka Local Crew",
-      "brand": "Thrasher / Tightbooth",
-      "year": 2022,
+      "brand": "Awaysted",
+      "year": 2024,
       "type": "scene",
       "cityId": "osaka",
       "spot": "Triangle Park / Osaka",
@@ -2742,7 +2738,7 @@
         "street"
       ],
       "isClassic": false,
-      "description": "深入关西街头腹地，感受大阪三角公园与深夜霓虹下独树一帜的滑板文化。"
+      "description": "Awaysted与关西本地滑手一起滑过日本关西街头、bank与混凝土碗池。"
     },
     {
       "id": "vid-103",
@@ -2790,11 +2786,11 @@
     },
     {
       "id": "vid-105",
-      "title": "Southbank Undercroft Documentary / Skate",
+      "title": "Southbank Undercroft, London",
       "skater": "London Southbank Locals",
-      "brand": "Long Live Southbank",
-      "year": 2019,
-      "type": "scene",
+      "brand": "Placecloud",
+      "year": 2026,
+      "type": "documentary",
       "cityId": "london",
       "spot": "Southbank Undercroft",
       "duration": "10:25",
@@ -2808,36 +2804,35 @@
         "southbank"
       ],
       "isClassic": true,
-      "description": "致敬伦敦泰晤士河畔拥有半个世纪历史的Southbank桥底滑板圣地。"
+      "description": "伦敦Southbank Undercroft的滑板与涂鸦空间记录，对应Long Live Southbank所守护的场地。"
     },
     {
       "id": "vid-106",
-      "title": "Tom Knox - New Balance Numeric London Part",
+      "title": "Atlantic Drift - Saint Tom Knox",
       "skater": "Tom Knox",
-      "brand": "Isle / New Balance Numeric",
-      "year": 2023,
+      "brand": "Thrasher / Atlantic Drift",
+      "year": 2021,
       "type": "part",
       "cityId": "london",
-      "spot": "London",
-      "duration": "10:30",
-      "youtubeId": "CHs1S5miebI",
-      "url": "https://www.youtube.com/watch?v=CHs1S5miebI",
-      "thumbnailUrl": "https://i.ytimg.com/vi/CHs1S5miebI/hqdefault.jpg",
+      "spot": "Saint Paul's, London",
+      "duration": "4:05",
+      "youtubeId": "9xUp4Y3ZkrQ",
+      "url": "https://www.youtube.com/watch?v=9xUp4Y3ZkrQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9xUp4Y3ZkrQ/hqdefault.jpg",
       "tags": [
         "2020s",
         "london",
-        "uk",
-        "technical"
+        "tom-knox"
       ],
       "isClassic": true,
-      "description": "当代英国最具创造力的街头大师Tom Knox，在伦敦狭窄砖石地形中展现惊人的动作密度。"
+      "description": "Tom Knox在伦敦Saint Paul's台阶上的Atlantic Drift片段，是伦敦街头代表影像，而非Vase幕后剪辑。"
     },
     {
       "id": "vid-107",
-      "title": "Lucas Puig - Paris / Adidas Part",
+      "title": "Lucas Puig - Bon Appetit Part",
       "skater": "Lucas Puig",
-      "brand": "Palace / Adidas",
-      "year": 2020,
+      "brand": "Cliché",
+      "year": 2004,
       "type": "part",
       "cityId": "paris",
       "spot": "Paris / République",
@@ -2852,14 +2847,14 @@
         "style"
       ],
       "isClassic": true,
-      "description": "法国滑板传奇Lucas Puig丝滑如黄油般的控板风格，每一帧都是法式优雅的代名词。"
+      "description": "Lucas Puig在Cliché 2004年影片Bon Appetit中的经典part。"
     },
     {
       "id": "vid-108",
-      "title": "Magenta: Paris Street Session",
+      "title": "Magenta: Toujours Paris",
       "skater": "Soy Panday, Leo Valls, Glen Fox",
       "brand": "Magenta",
-      "year": 2019,
+      "year": 2016,
       "type": "scene",
       "cityId": "paris",
       "spot": "Place de la République / Paris",
@@ -2874,51 +2869,49 @@
         "style"
       ],
       "isClassic": false,
-      "description": "Magenta团队在巴黎共和国广场与塞纳河畔街头的自由穿梭，极具艺术感染力。"
+      "description": "Magenta向巴黎致敬的短片Toujours Paris。"
     },
     {
       "id": "vid-109",
-      "title": "Thrasher: Paris / Place de la République",
-      "skater": "French & International Crew",
-      "brand": "Thrasher",
-      "year": 2023,
-      "type": "scene",
-      "cityId": "paris",
-      "spot": "République / Dôme / Paris",
-      "duration": "3:14",
-      "youtubeId": "n_8EYx3NXa0",
-      "url": "https://www.youtube.com/watch?v=n_8EYx3NXa0",
-      "thumbnailUrl": "https://i.ytimg.com/vi/n_8EYx3NXa0/hqdefault.jpg",
-      "tags": [
-        "2020s",
-        "paris",
-        "france",
-        "street"
-      ],
-      "isClassic": false,
-      "description": "Thrasher镜头直击巴黎街头滑板热潮，东京宫大理石台阶与共和国广场精彩不断。"
-    },
-    {
-      "id": "vid-110",
-      "title": "Vans Europe: Paris",
-      "skater": "Joseph Biais, Helena Long, Valentin Bauer",
-      "brand": "Vans Europe",
-      "year": 2022,
+      "title": "Atlantic Drift - Episode 3 - Paris",
+      "skater": "Tom Knox, Casper Brooker, Atlantic Drift Crew",
+      "brand": "Thrasher / Atlantic Drift",
+      "year": 2017,
       "type": "scene",
       "cityId": "paris",
       "spot": "Paris",
-      "duration": "17:36",
-      "youtubeId": "xs-be91ojYc",
-      "url": "https://www.youtube.com/watch?v=xs-be91ojYc",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xs-be91ojYc/hqdefault.jpg",
+      "duration": "7:08",
+      "youtubeId": "1TDF43oc4GA",
+      "url": "https://www.youtube.com/watch?v=1TDF43oc4GA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1TDF43oc4GA/hqdefault.jpg",
+      "tags": [
+        "2010s",
+        "paris",
+        "atlantic-drift"
+      ],
+      "isClassic": false,
+      "description": "Atlantic Drift巴黎一集，Tom Knox一行在巴黎街头完成电影感十足的滑板影像。"
+    },
+    {
+      "id": "vid-110",
+      "title": "Quentin Boillon - HDV Part",
+      "skater": "Quentin Boillon",
+      "brand": "Thrasher",
+      "year": 2021,
+      "type": "part",
+      "cityId": "paris",
+      "spot": "Hôtel de Ville, Paris",
+      "duration": "3:56",
+      "youtubeId": "So0nHelA6BU",
+      "url": "https://www.youtube.com/watch?v=So0nHelA6BU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/So0nHelA6BU/hqdefault.jpg",
       "tags": [
         "2020s",
         "paris",
-        "europe",
-        "vans"
+        "hdv"
       ],
       "isClassic": false,
-      "description": "Vans欧洲战队在巴黎街头的创意之旅，融合复古胶片氛围与生猛街式实力。"
+      "description": "法国滑手Quentin Boillon在巴黎市政厅广场Hôtel de Ville的个人part。"
     },
     {
       "id": "vid-111",
@@ -2944,10 +2937,10 @@
     },
     {
       "id": "vid-112",
-      "title": "Nike SB: Miami",
+      "title": "Nike SB - Miami Women's Trip",
       "skater": "Nike SB Team",
       "brand": "Nike SB",
-      "year": 2021,
+      "year": 2020,
       "type": "scene",
       "cityId": "miami",
       "spot": "Downtown Miami / Brickell",
@@ -2961,13 +2954,13 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "阳光海岸下的硬核街头进攻，Nike SB滑手横扫迈阿密经典石阶与广场。"
+      "description": "Nike SB女子队员从坦帕到迈阿密的街头行程。"
     },
     {
       "id": "vid-113",
-      "title": "Primitive / Vans: Miami Tour",
+      "title": "Skate Free Miami Open at Lot 11",
       "skater": "Vans Team / Florida Locals",
-      "brand": "Vans",
+      "brand": "Skate Free / TheBoardr",
       "year": 2020,
       "type": "scene",
       "cityId": "miami",
@@ -2982,7 +2975,7 @@
         "tour"
       ],
       "isClassic": false,
-      "description": "棕榈树影与热带建筑间的畅快滑行，展现迈阿密独特的拉丁与美式融合滑板文化。"
+      "description": "迈阿密Lot 11举行的首届Skate Free Miami Open公开赛记录。"
     },
     {
       "id": "vid-114",
@@ -3008,17 +3001,17 @@
     },
     {
       "id": "vid-115",
-      "title": "Jack O'Grady - Thrasher Melbourne Part",
+      "title": "Jack O'Grady - Kitsch Part",
       "skater": "Jack O'Grady",
-      "brand": "Pass~Port / Nike SB",
-      "year": 2022,
+      "brand": "Pass~Port",
+      "year": 2019,
       "type": "part",
       "cityId": "melbourne",
       "spot": "Melbourne / Australia",
-      "duration": "5:28",
-      "youtubeId": "mLOKobipqUo",
-      "url": "https://www.youtube.com/watch?v=mLOKobipqUo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/mLOKobipqUo/hqdefault.jpg",
+      "duration": "4:44",
+      "youtubeId": "L-g0_nrdrpg",
+      "url": "https://www.youtube.com/watch?v=L-g0_nrdrpg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/L-g0_nrdrpg/hqdefault.jpg",
       "tags": [
         "2020s",
         "melbourne",
@@ -3026,36 +3019,35 @@
         "gnarly"
       ],
       "isClassic": false,
-      "description": "澳洲新一代硬核代表Jack O'Grady以不要命的大地形风格震撼国际滑板圈。"
+      "description": "墨尔本滑手Jack O'Grady在Pass~Port影片Kitsch中的个人part，高速冲击力十足。"
     },
     {
       "id": "vid-116",
-      "title": "Chloe Covell - Australia Street & Park",
+      "title": "Chloe Covell - Day One",
       "skater": "Chloe Covell",
-      "brand": "Nike SB / Primitive",
-      "year": 2023,
+      "brand": "Nike SB",
+      "year": 2024,
       "type": "part",
       "cityId": "melbourne",
-      "spot": "Melbourne / Australia",
-      "duration": "6:25",
-      "youtubeId": "WH0g8n1veUM",
-      "url": "https://www.youtube.com/watch?v=WH0g8n1veUM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/WH0g8n1veUM/hqdefault.jpg",
+      "spot": "Australia",
+      "duration": "3:21",
+      "youtubeId": "s9UMkm3htn4",
+      "url": "https://www.youtube.com/watch?v=s9UMkm3htn4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/s9UMkm3htn4/hqdefault.jpg",
       "tags": [
         "2020s",
-        "melbourne",
-        "womens",
-        "australia"
+        "australia",
+        "chloe"
       ],
       "isClassic": false,
-      "description": "澳大利亚天才少女滑手Chloe Covell展现世界顶级街头技巧与无限潜力。"
+      "description": "Nike SB发布的澳洲滑手Chloe Covell首支完整个人part Day One，由墨尔本影像作者Geoff Campbell拍摄剪辑。"
     },
     {
       "id": "vid-117",
-      "title": "Thrasher: Melbourne / Australia Tour",
+      "title": "Bunt Jam Melbourne 2024",
       "skater": "Thrasher Crew",
-      "brand": "Thrasher",
-      "year": 2021,
+      "brand": "Thrasher / Vans",
+      "year": 2024,
       "type": "scene",
       "cityId": "melbourne",
       "spot": "Lincoln Square / Melbourne",
@@ -3070,36 +3062,35 @@
         "tour"
       ],
       "isClassic": false,
-      "description": "打卡墨尔本Lincoln Square与蓝石广场，领略南半球最火热的滑板之都。"
+      "description": "Vans支持的Bunt Jam墨尔本站，Chloe Covell等在主场完成比赛与街头动作。"
     },
     {
       "id": "vid-118",
-      "title": "Civilist Berlin: Skate Video",
-      "skater": "Berlin Local Crew",
-      "brand": "Civilist",
-      "year": 2021,
+      "title": "Vans Mexico Team - Berlin",
+      "skater": "Max, Hugo, Cristian, Toño",
+      "brand": "Vans",
+      "year": 2014,
       "type": "scene",
       "cityId": "berlin",
-      "spot": "Kulturforum / Warschauer / Berlin",
-      "duration": "1:03",
-      "youtubeId": "Zh2UYe6HsGw",
-      "url": "https://www.youtube.com/watch?v=Zh2UYe6HsGw",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Zh2UYe6HsGw/hqdefault.jpg",
+      "spot": "Berlin",
+      "duration": "4:43",
+      "youtubeId": "dgOPdl7f4gM",
+      "url": "https://www.youtube.com/watch?v=dgOPdl7f4gM",
+      "thumbnailUrl": "https://i.ytimg.com/vi/dgOPdl7f4gM/hqdefault.jpg",
       "tags": [
-        "2020s",
+        "2010s",
         "berlin",
-        "germany",
-        "street"
+        "vans"
       ],
       "isClassic": false,
-      "description": "柏林最具影响力的滑板店Civilist出品，冷峻的东德建筑与灵动街头线路碰撞出独特美学。"
+      "description": "Vans墨西哥队在柏林街头的真实滑板影像。原条目误挂在墨西哥城，现按实际拍摄城市归入柏林。"
     },
     {
       "id": "vid-119",
-      "title": "Nike SB: Berlin",
+      "title": "Nike SB Berlin Open 2015",
       "skater": "Nike SB Europe Team",
       "brand": "Nike SB",
-      "year": 2022,
+      "year": 2015,
       "type": "scene",
       "cityId": "berlin",
       "spot": "Berlin",
@@ -3114,33 +3105,32 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "Nike SB欧洲滑手集结柏林，在Kulturforum与地下广场献上高水准欧陆街式大片。"
+      "description": "2015年Nike SB欧洲系列赛柏林公开赛，于Nike SB Shelter举行。"
     },
     {
       "id": "vid-120",
-      "title": "Adidas Skateboarding: Berlin",
-      "skater": "Dennis Busenitz, Gustav Tonnesen, Berlin Crew",
-      "brand": "Adidas Skateboarding",
-      "year": 2019,
+      "title": "Thrash & Burn: Berlin",
+      "skater": "Spitfire Team",
+      "brand": "Thrasher / Spitfire",
+      "year": 2012,
       "type": "scene",
       "cityId": "berlin",
-      "spot": "Alexanderplatz / Berlin",
-      "duration": "6:42",
-      "youtubeId": "-OsPL9ajoqg",
-      "url": "https://www.youtube.com/watch?v=-OsPL9ajoqg",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-OsPL9ajoqg/hqdefault.jpg",
+      "spot": "Berlin",
+      "duration": "4:53",
+      "youtubeId": "CLq_rW5V9LY",
+      "url": "https://www.youtube.com/watch?v=CLq_rW5V9LY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/CLq_rW5V9LY/hqdefault.jpg",
       "tags": [
         "2010s",
         "berlin",
-        "germany",
-        "adidas"
+        "spitfire"
       ],
       "isClassic": false,
-      "description": "Adidas滑板团队深入柏林街头，用极速与创意致敬欧洲最自由的地下文化之都。"
+      "description": "Spitfire团队在柏林街头的Thrash & Burn行程，随后继续前往北欧。"
     },
     {
       "id": "vid-121",
-      "title": "Thrasher: Berlin Street",
+      "title": "Plazacation: Berlin",
       "skater": "Thrasher / European Crew",
       "brand": "Thrasher",
       "year": 2022,
@@ -3158,14 +3148,14 @@
         "street"
       ],
       "isClassic": false,
-      "description": "Thrasher记录柏林街头的狂野与多元，展现德国滑板社群的强劲生命力。"
+      "description": "Thrasher的Plazacation柏林篇，记录这座城市标志性广场的滑板日常。"
     },
     {
       "id": "vid-122",
-      "title": "Luan Oliveira - Brazil / Thrasher Part",
+      "title": "Luan Oliveira - Week Long Cruise Part",
       "skater": "Luan Oliveira",
       "brand": "Flip / Nike SB",
-      "year": 2018,
+      "year": 2017,
       "type": "part",
       "cityId": "sao-paulo",
       "spot": "São Paulo / Porto Alegre",
@@ -3180,14 +3170,14 @@
         "pop"
       ],
       "isClassic": true,
-      "description": "巴西传奇滑手Luan Oliveira的超高弹跳与极具观赏性的动作风格，激励了整整一代南美滑手。"
+      "description": "巴西滑手Luan Oliveira一周内完成的Week Long Cruise part。"
     },
     {
       "id": "vid-123",
-      "title": "Thrasher: São Paulo / Brazil",
+      "title": "SkateVIDA: São Paulo",
       "skater": "Tiago Lemos, Carlos Ribeiro, Brazilian Crew",
-      "brand": "Thrasher",
-      "year": 2022,
+      "brand": "Transworld",
+      "year": 2020,
       "type": "scene",
       "cityId": "sao-paulo",
       "spot": "Praça Roosevelt / Vale do Anhangabaú",
@@ -3202,80 +3192,77 @@
         "street"
       ],
       "isClassic": false,
-      "description": "深入圣保罗疯狂的街头广场，感受南美滑板王国无与伦比的激情与爆发力。"
+      "description": "Transworld SkateVIDA圣保罗篇，Ramos兄弟与Felipe Gustavo等更新当地场景。"
     },
     {
       "id": "vid-124",
-      "title": "Nike SB: Brazil / São Paulo",
-      "skater": "Luan Oliveira, Carlos Ribeiro, Rayssa Leal",
+      "title": "Nike SB - 58 Tour São Paulo",
+      "skater": "Luan Oliveira, Rayssa Leal, Pamela Rosa, SB Brasil",
       "brand": "Nike SB",
-      "year": 2021,
+      "year": 2019,
       "type": "scene",
       "cityId": "sao-paulo",
       "spot": "São Paulo",
-      "duration": "6:26",
-      "youtubeId": "AHG_DGEoaSE",
-      "url": "https://www.youtube.com/watch?v=AHG_DGEoaSE",
-      "thumbnailUrl": "https://i.ytimg.com/vi/AHG_DGEoaSE/hqdefault.jpg",
+      "duration": "4:09",
+      "youtubeId": "SaUwp7yXTWI",
+      "url": "https://www.youtube.com/watch?v=SaUwp7yXTWI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SaUwp7yXTWI/hqdefault.jpg",
       "tags": [
-        "2020s",
-        "brazil",
+        "2010s",
         "sao-paulo",
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "Nike SB巴西战队主场出击，在圣保罗街头展现世界顶级的街式创造力。"
+      "description": "Nike SB巴西队58 Tour圣保罗站，Luan Oliveira、Rayssa Leal等在这座混凝土都市街头滑行。"
     },
     {
       "id": "vid-125",
-      "title": "Avenue & Son: Shanghai Skate Video",
-      "skater": "Hu Tianyou, Stephen Khou, Xie Wen Kai",
-      "brand": "Avenue & Son",
-      "year": 2020,
-      "type": "scene",
+      "title": "Shanghai Blue - Avenue & Son",
+      "skater": "Boss Xie, Jeremy Hu, Stephen Khou, Jun Liu",
+      "brand": "Avenue & Son / NOWNESS",
+      "year": 2021,
+      "type": "documentary",
       "cityId": "shanghai",
-      "spot": "Shanghai / LP / Xintiandi",
-      "duration": "4:02",
-      "youtubeId": "soWJrI5L628",
-      "url": "https://www.youtube.com/watch?v=soWJrI5L628",
-      "thumbnailUrl": "https://i.ytimg.com/vi/soWJrI5L628/hqdefault.jpg",
+      "spot": "Shanghai",
+      "duration": "15:16",
+      "youtubeId": "by4mO1oyIiw",
+      "url": "https://www.youtube.com/watch?v=by4mO1oyIiw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/by4mO1oyIiw/hqdefault.jpg",
       "tags": [
         "2020s",
         "shanghai",
-        "china",
-        "street"
+        "avenue-son"
       ],
       "isClassic": true,
-      "description": "中国最具国际影响力的滑板品牌Avenue & Son打造，向世界展现上海摩登街头的顶尖滑板风貌。"
+      "description": "NOWNESS纪录片Shanghai Blue记录上海原生滑板团体Avenue & Son及其城市滑板文化。"
     },
     {
       "id": "vid-126",
-      "title": "Vans China: Shanghai Skateboarding",
-      "skater": "Vans China Team",
-      "brand": "Vans China",
-      "year": 2021,
+      "title": "Shanghai China Skate Life",
+      "skater": "Luis Mora, Shanghai Crew",
+      "brand": "Independent",
+      "year": 2025,
       "type": "scene",
       "cityId": "shanghai",
-      "spot": "Shanghai / SMP / Binjiang",
-      "duration": "18:35",
-      "youtubeId": "pB8FtF968CY",
-      "url": "https://www.youtube.com/watch?v=pB8FtF968CY",
-      "thumbnailUrl": "https://i.ytimg.com/vi/pB8FtF968CY/hqdefault.jpg",
+      "spot": "Shanghai",
+      "duration": "39:20",
+      "youtubeId": "n4DMFyCRvEk",
+      "url": "https://www.youtube.com/watch?v=n4DMFyCRvEk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/n4DMFyCRvEk/hqdefault.jpg",
       "tags": [
         "2020s",
         "shanghai",
-        "china",
-        "vans"
+        "street"
       ],
       "isClassic": false,
-      "description": "Vans中国滑板队穿梭上海大理石广场与滨江滑板场，记录中国滑板黄金时代的蓬勃活力。"
+      "description": "Luis Mora在上海的街头滑板行程记录，镜头落在上海城市空间而非其他品牌成片。"
     },
     {
       "id": "vid-127",
-      "title": "Nike SB: Shanghai",
+      "title": "Nike SB Hai Def Shanghai Tour - Behind the Scenes",
       "skater": "Nike SB China / Global Team",
       "brand": "Nike SB",
-      "year": 2019,
+      "year": 2025,
       "type": "scene",
       "cityId": "shanghai",
       "spot": "Shanghai",
@@ -3290,14 +3277,14 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "国际巨星与上海本土滑手共同探索申城传奇地形，大理石台阶与天际线交相辉映。"
+      "description": "Thrasher发布的Nike SB Hai Def上海巡游成片，Nyjah、P-Rod、Yuto等在上海街头滑行。标题含Behind the Scenes，但这是该行程的主发布剪辑。"
     },
     {
       "id": "vid-128",
-      "title": "Thrasher: China / Shanghai Tour",
+      "title": "Skate Rock China",
       "skater": "Thrasher Crew",
       "brand": "Thrasher",
-      "year": 2019,
+      "year": 2012,
       "type": "scene",
       "cityId": "shanghai",
       "spot": "Shanghai",
@@ -3312,14 +3299,14 @@
         "tour"
       ],
       "isClassic": false,
-      "description": "Thrasher镜头下的上海街头探险，向全球滑手揭秘中国最顶级的滑板城市。"
+      "description": "Thrasher将Skate Rock China行程剪成的完整影片。"
     },
     {
       "id": "vid-129",
-      "title": "Vans Taiwan / Taipei Skate Video",
+      "title": "Jackpots & Bullet Trains: Taipei and Taichung",
       "skater": "Taiwan Local Crew",
-      "brand": "Vans",
-      "year": 2021,
+      "brand": "Transworld",
+      "year": 2024,
       "type": "scene",
       "cityId": "taipei",
       "spot": "Ximending / Taipei",
@@ -3334,14 +3321,14 @@
         "vans"
       ],
       "isClassic": false,
-      "description": "充满热带街头气息的台北滑板影像，从西门町到新生高架桥下展现本土滑手的纯粹热爱。"
+      "description": "Transworld台湾行第三集，在台北与台中街头滑板。"
     },
     {
       "id": "vid-130",
-      "title": "Thrasher: Taipei / Taiwan Skate",
+      "title": "Element: Keep Discovering Taiwan",
       "skater": "International & Taipei Crew",
-      "brand": "Thrasher",
-      "year": 2020,
+      "brand": "Element",
+      "year": 2014,
       "type": "scene",
       "cityId": "taipei",
       "spot": "Taipei",
@@ -3356,14 +3343,14 @@
         "tour"
       ],
       "isClassic": false,
-      "description": "国际滑板团队深入台北街头，打卡中正纪念堂与隐秘巷弄地形的精彩巡演记录。"
+      "description": "Element台湾行Keep Discovering Taiwan，Nick Garcia等在台湾光滑场地滑行。"
     },
     {
       "id": "vid-131",
-      "title": "Taipei Street Skateboarding",
+      "title": "Pocket: Taipei",
       "skater": "Taipei Skaters",
-      "brand": "Independent / Local",
-      "year": 2022,
+      "brand": "Pocket Skate Mag",
+      "year": 2023,
       "type": "scene",
       "cityId": "taipei",
       "spot": "Ximending / Xinsheng Skatepark",
@@ -3377,35 +3364,35 @@
         "street"
       ],
       "isClassic": false,
-      "description": "记录台北最真实的街头滑板日常，夜色与高架桥下的创意滑行令人印象深刻。"
+      "description": "Pocket杂志台北行，京之助、Eetu等在台湾首都停留两周拍摄。"
     },
     {
       "id": "vid-132",
-      "title": "Nike SB: Taipei",
-      "skater": "Nike SB Asia Team",
-      "brand": "Nike SB",
-      "year": 2019,
+      "title": "Nocturnup: Taipei",
+      "skater": "Daryl Dominguez, Davide Holzknecht, Jordan Sharkey",
+      "brand": "Free Skate Mag",
+      "year": 2022,
       "type": "scene",
       "cityId": "taipei",
       "spot": "Taipei",
-      "duration": "15:24",
-      "youtubeId": "NS6ejKU1yhM",
-      "url": "https://www.youtube.com/watch?v=NS6ejKU1yhM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NS6ejKU1yhM/hqdefault.jpg",
+      "duration": "6:43",
+      "youtubeId": "PFFxs0AvMh0",
+      "url": "https://www.youtube.com/watch?v=PFFxs0AvMh0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/PFFxs0AvMh0/hqdefault.jpg",
       "tags": [
-        "2010s",
+        "2020s",
         "taipei",
-        "nike-sb"
+        "night"
       ],
       "isClassic": false,
-      "description": "Nike SB亚洲战队打卡台北经典石材广场，呈现细腻流畅的东亚街头滑板风格。"
+      "description": "Free Skate Mag夜滑短片Nocturnup: Taipei，全程在台北夜间街头拍摄。"
     },
     {
       "id": "vid-133",
-      "title": "Nike SB: Seoul",
+      "title": "Supreme: Seoul",
       "skater": "Nike SB Korea / Asia Team",
-      "brand": "Nike SB",
-      "year": 2022,
+      "brand": "Supreme",
+      "year": 2026,
       "type": "scene",
       "cityId": "seoul",
       "spot": "DDP / Ttukseom / Seoul",
@@ -3420,14 +3407,14 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "Nike SB镜头下的首尔街头美学，在DDP曲线建筑与汉江滑板场绽放现代东亚滑板能量。"
+      "description": "Supreme在首尔拍摄的短片，Johnny Wilson掌镜，Kader Sylla等出镜。"
     },
     {
       "id": "vid-134",
-      "title": "Vans Korea: Seoul Skateboarding",
+      "title": "Skating Seoul: K-Pop & Kimchi Tour",
       "skater": "Vans Korea Team",
-      "brand": "Vans Korea",
-      "year": 2021,
+      "brand": "Transworld",
+      "year": 2026,
       "type": "scene",
       "cityId": "seoul",
       "spot": "Seoul / Hongdae / Itaewon",
@@ -3442,14 +3429,14 @@
         "vans"
       ],
       "isClassic": false,
-      "description": "Vans韩国滑板队在首尔弘大与梨泰院街头的生猛呈现，兼具潮流感与硬核街式实力。"
+      "description": "Transworld首尔行第一集，AriZona队伍在首尔街头与Itaewon一带滑板。"
     },
     {
       "id": "vid-135",
-      "title": "Thrasher: Seoul / Korea Tour",
+      "title": "South Korea Skate Life",
       "skater": "Thrasher Crew",
-      "brand": "Thrasher",
-      "year": 2022,
+      "brand": "Independent",
+      "year": 2025,
       "type": "scene",
       "cityId": "seoul",
       "spot": "Seoul",
@@ -3464,14 +3451,14 @@
         "tour"
       ],
       "isClassic": false,
-      "description": "Thrasher探索韩国首尔迅速崛起的滑板社群，挖掘令人惊叹的都市建筑地形。"
+      "description": "Luis Mora在首尔与仁川街头的一周滑板记录。"
     },
     {
       "id": "vid-136",
-      "title": "Seoul Street Skate Video",
+      "title": "Labros Seoul: Squeeze Raw Cuts",
       "skater": "Seoul Local Crew",
-      "brand": "Local / Independent",
-      "year": 2023,
+      "brand": "Labros Seoul / Transworld",
+      "year": 2026,
       "type": "scene",
       "cityId": "seoul",
       "spot": "Ttukseom / Seoul",
@@ -3486,14 +3473,14 @@
         "street"
       ],
       "isClassic": false,
-      "description": "首尔本土滑手自制的高能街式长片，展现韩国新一代滑手惊人的成长速度。"
+      "description": "首尔店牌Labros的Squeeze原始剪辑，主场在首尔，并有日本行程。"
     },
     {
       "id": "vid-137",
-      "title": "Andy Anderson - Vancouver / Powell-Peralta",
+      "title": "Andy Anderson - Powell-Peralta Part",
       "skater": "Andy Anderson",
       "brand": "Powell-Peralta",
-      "year": 2022,
+      "year": 2020,
       "type": "part",
       "cityId": "vancouver",
       "spot": "Vancouver / Canada",
@@ -3508,14 +3495,14 @@
         "creative"
       ],
       "isClassic": true,
-      "description": "加拿大奇才Andy Anderson打破街式、碗池与平花界限，以独一无二的创意风格风靡全球。"
+      "description": "Powell-Peralta发布的温哥华滑手Andy Anderson个人影像。"
     },
     {
       "id": "vid-138",
-      "title": "Rick McCrank - Vancouver / Girl Classic",
+      "title": "Slice of Life: Rick McCrank",
       "skater": "Rick McCrank",
       "brand": "Girl Skateboards / Antisocial",
-      "year": 2015,
+      "year": 2013,
       "type": "part",
       "cityId": "vancouver",
       "spot": "Vancouver / Downtown Plaza",
@@ -3530,14 +3517,14 @@
         "canada"
       ],
       "isClassic": true,
-      "description": "温哥华滑板传奇Rick McCrank展现纯正加西街头风格与超强全地形掌控力。"
+      "description": "Crailtap在温哥华跟随本地滑手Rick McCrank的几天记录。"
     },
     {
       "id": "vid-139",
-      "title": "Breana Geering - Vancouver / Girl Part",
+      "title": "Breana Geering - Wisteria Part",
       "skater": "Breana Geering",
       "brand": "Girl Skateboards / Vans",
-      "year": 2022,
+      "year": 2018,
       "type": "part",
       "cityId": "vancouver",
       "spot": "Vancouver / California",
@@ -3552,29 +3539,28 @@
         "canada"
       ],
       "isClassic": false,
-      "description": "来自温哥华的实力派女滑手Breana Geering，用利落的大地形与精准技术惊艳滑板圈。"
+      "description": "Breana Geering的Wisteria个人part。"
     },
     {
       "id": "vid-140",
-      "title": "Thrasher: Vancouver / Canada",
-      "skater": "Vancouver Crew",
-      "brand": "Thrasher",
-      "year": 2021,
+      "title": "Independent - VANCOUVER",
+      "skater": "Jhanka, Greyson Fletcher, Ryan Decenzo, Vancouver Crew",
+      "brand": "Independent Trucks",
+      "year": 2026,
       "type": "scene",
       "cityId": "vancouver",
-      "spot": "Leeside / Downtown Plaza",
-      "duration": "6:32",
-      "youtubeId": "7LKk8Bs_32A",
-      "url": "https://www.youtube.com/watch?v=7LKk8Bs_32A",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7LKk8Bs_32A/hqdefault.jpg",
+      "spot": "Vancouver",
+      "duration": "21:53",
+      "youtubeId": "stbJ3r94hpc",
+      "url": "https://www.youtube.com/watch?v=stbJ3r94hpc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/stbJ3r94hpc/hqdefault.jpg",
       "tags": [
         "2020s",
         "vancouver",
-        "canada",
-        "diy"
+        "independent"
       ],
       "isClassic": false,
-      "description": "打卡温哥华Leeside地下DIY地形与市中心滑板广场，感受太平洋西北岸的硬核氛围。"
+      "description": "Independent Trucks官方温哥华成片，Jhanka等人在温哥华街头完成整支影片，而非单条动作的幕后解说。"
     },
     {
       "id": "vid-141",
@@ -3600,10 +3586,10 @@
     },
     {
       "id": "vid-142",
-      "title": "Nike SB: Copenhagen",
+      "title": "Nike SB - Copenhagen Open 2026",
       "skater": "Nike SB Team",
       "brand": "Nike SB",
-      "year": 2022,
+      "year": 2026,
       "type": "scene",
       "cityId": "copenhagen",
       "spot": "Copenhagen",
@@ -3618,36 +3604,35 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "Nike SB战队在哥本哈根骑着单车穿梭街头，用最松弛的方式献上世界最高难度动作。"
+      "description": "Nike SB官方哥本哈根公开赛2026影片，由Pocket Skate Mag拍摄。"
     },
     {
       "id": "vid-143",
-      "title": "Vans: Copenhagen Open / Europe",
-      "skater": "Vans Europe Team",
-      "brand": "Vans",
-      "year": 2021,
+      "title": "Thrash and Burn: Copenhagen",
+      "skater": "Spitfire Team",
+      "brand": "Thrasher / Spitfire",
+      "year": 2012,
       "type": "scene",
       "cityId": "copenhagen",
-      "spot": "Christiania / Copenhagen",
-      "duration": "13:58",
-      "youtubeId": "A-xxdtZcXeE",
-      "url": "https://www.youtube.com/watch?v=A-xxdtZcXeE",
-      "thumbnailUrl": "https://i.ytimg.com/vi/A-xxdtZcXeE/hqdefault.jpg",
+      "spot": "Copenhagen",
+      "duration": "3:51",
+      "youtubeId": "RF3OeprZk3E",
+      "url": "https://www.youtube.com/watch?v=RF3OeprZk3E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/RF3OeprZk3E/hqdefault.jpg",
       "tags": [
-        "2020s",
+        "2010s",
         "copenhagen",
-        "denmark",
-        "vans"
+        "spitfire"
       ],
       "isClassic": false,
-      "description": "Vans欧洲团队深入哥本哈根Wonderland室内碗池与街头地形，展现北欧滑板天堂的魅力。"
+      "description": "Spitfire团队在哥本哈根街头的Thrash and Burn行程。"
     },
     {
       "id": "vid-144",
-      "title": "Dancer / Hjalte Halberg - Copenhagen",
+      "title": "Hjalte Halberg Video Part",
       "skater": "Hjalte Halberg",
       "brand": "Dancer / Polar",
-      "year": 2020,
+      "year": 2015,
       "type": "part",
       "cityId": "copenhagen",
       "spot": "Copenhagen",
@@ -3662,14 +3647,14 @@
         "style"
       ],
       "isClassic": true,
-      "description": "丹麦街头风格大师Hjalte Halberg在故乡哥本哈根的流畅演绎，堪称北欧滑板美学典范。"
+      "description": "哥本哈根滑手Hjalte Halberg为Transworld拍摄的个人part。"
     },
     {
       "id": "vid-145",
-      "title": "Oskar Rozenberg (Oski) - Nike SB / Polar",
+      "title": "Oskar Rozenberg - Lil Guben Part",
       "skater": "Oskar Rozenberg (Oski)",
       "brand": "Polar Skate Co. / Nike SB",
-      "year": 2022,
+      "year": 2016,
       "type": "part",
       "cityId": "malmo",
       "spot": "Stapelbäddsparken / Malmö",
@@ -3684,14 +3669,14 @@
         "transition"
       ],
       "isClassic": true,
-      "description": "瑞典天才滑手Oski将马尔默DIY碗池与街头地形玩出不可思议的速度与想象力。"
+      "description": "马尔默滑手Oskar Rozenberg的Lil Guben个人part。"
     },
     {
       "id": "vid-146",
-      "title": "Thrasher: Malmö / Sweden",
+      "title": "LOVE in Malmö",
       "skater": "Polar / Swedish Crew",
       "brand": "Thrasher",
-      "year": 2021,
+      "year": 2024,
       "type": "scene",
       "cityId": "malmo",
       "spot": "Bryggeriet / Malmö",
@@ -3706,14 +3691,14 @@
         "diy"
       ],
       "isClassic": false,
-      "description": "探访世界最著名的滑板友好城市马尔默，见证Bryggeriet滑板学校与顶级混凝土碗池。"
+      "description": "费城LOVE Park部分台沿在马尔默重建后，Panebianco等费城滑手到场试滑。"
     },
     {
       "id": "vid-147",
-      "title": "Thrasher: Mexico City",
+      "title": "Miles Silvas SOTY Trip - Mexico City",
       "skater": "Thrasher / Mexican Crew",
       "brand": "Thrasher",
-      "year": 2023,
+      "year": 2024,
       "type": "scene",
       "cityId": "mexico-city",
       "spot": "Parque Lira / Alameda / CDMX",
@@ -3728,36 +3713,35 @@
         "street"
       ],
       "isClassic": false,
-      "description": "Thrasher镜头直击墨西哥城高原街头，狂野建筑石阶与热情洋溢的本土滑板文化令人震撼。"
+      "description": "Miles Silvas年度滑手庆功行抵达墨西哥城，Ishod、Tiago、P-Rod等同行。"
     },
     {
       "id": "vid-148",
-      "title": "Vans: Mexico City / CDMX",
-      "skater": "Vans Mexico / Global Team",
-      "brand": "Vans",
-      "year": 2022,
+      "title": "GX1000: Viva México",
+      "skater": "Jeff Carlyle, Mason Silva, Sean Greene, GX1000",
+      "brand": "GX1000",
+      "year": 2023,
       "type": "scene",
       "cityId": "mexico-city",
-      "spot": "Mexico City",
-      "duration": "4:43",
-      "youtubeId": "dgOPdl7f4gM",
-      "url": "https://www.youtube.com/watch?v=dgOPdl7f4gM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/dgOPdl7f4gM/hqdefault.jpg",
+      "spot": "Mexico City / CDMX",
+      "duration": "11:18",
+      "youtubeId": "EuU41ugcNXk",
+      "url": "https://www.youtube.com/watch?v=EuU41ugcNXk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EuU41ugcNXk/hqdefault.jpg",
       "tags": [
         "2020s",
         "mexico-city",
-        "mexico",
-        "vans"
+        "gx1000"
       ],
       "isClassic": false,
-      "description": "Vans滑手穿越墨西哥城历史街区与DIY地形，呈现充满拉美生命力的街头大片。"
+      "description": "GX1000在墨西哥城CDMX丘陵与街头的成片，Sean Greene等在首都街头留下重磅动作。"
     },
     {
       "id": "vid-149",
-      "title": "Nike SB: Mexico City",
+      "title": "Mexico City Skate Trip",
       "skater": "Nike SB Team",
-      "brand": "Nike SB",
-      "year": 2021,
+      "brand": "Transworld",
+      "year": 2025,
       "type": "scene",
       "cityId": "mexico-city",
       "spot": "Bellas Artes / Mexico City",
@@ -3772,29 +3756,28 @@
         "nike-sb"
       ],
       "isClassic": false,
-      "description": "Nike SB团队造访墨西哥城，在两千多米海拔的超大都市街头肆意挥洒创造力。"
+      "description": "Transworld墨西哥城滑板行程，队伍在Bellas Artes、Polanco等地滑行并参加Go Skate Day。"
     },
     {
       "id": "vid-150",
-      "title": "Independent / Primitive: Mexico City",
-      "skater": "Primitive / Local Crew",
-      "brand": "Primitive",
-      "year": 2022,
+      "title": "Krooked - En Ciudad de México",
+      "skater": "Bobby Worrest, Ronnie Sandoval, Manderson",
+      "brand": "Krooked",
+      "year": 2021,
       "type": "scene",
       "cityId": "mexico-city",
-      "spot": "Mexico City",
-      "duration": "2:56",
-      "youtubeId": "37I4_Bo-WH8",
-      "url": "https://www.youtube.com/watch?v=37I4_Bo-WH8",
-      "thumbnailUrl": "https://i.ytimg.com/vi/37I4_Bo-WH8/hqdefault.jpg",
+      "spot": "Mexico City / CDMX",
+      "duration": "6:13",
+      "youtubeId": "zUUPMpWLuvY",
+      "url": "https://www.youtube.com/watch?v=zUUPMpWLuvY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zUUPMpWLuvY/hqdefault.jpg",
       "tags": [
         "2020s",
         "mexico-city",
-        "mexico",
-        "tour"
+        "krooked"
       ],
       "isClassic": false,
-      "description": "世界顶级技术流战队深入墨西哥城巡演，高海拔街头连招精彩纷呈。"
+      "description": "Krooked在墨西哥城的成片，银行广场、泄洪道与泳池构成CDMX街头图景。"
     },
     {
       "id": "vid-151",
@@ -3911,11 +3894,11 @@
       "trickEn": "Stopping & Foot Braking",
       "category": "basics",
       "difficulty": "beginner",
-      "instructor": "DB Longboards",
-      "youtubeId": "l3EyJPm2E6s",
-      "url": "https://www.youtube.com/watch?v=l3EyJPm2E6s",
-      "thumbnailUrl": "https://i.ytimg.com/vi/l3EyJPm2E6s/hqdefault.jpg",
-      "duration": "4:29",
+      "instructor": "whythetrick",
+      "youtubeId": "ZVsvxWs2K9w",
+      "url": "https://www.youtube.com/watch?v=ZVsvxWs2K9w",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZVsvxWs2K9w/hqdefault.jpg",
+      "duration": "11:59",
       "steps": [
         "滑行中降低重心，将绝大部分体重转移到前腿上并保持膝盖微曲。",
         "抬起后脚慢慢悬空靠近地面，用鞋底平缓轻蹭地面增加摩擦。",
@@ -4604,11 +4587,11 @@
       "trickEn": "Bluntslide",
       "category": "grinds-slides",
       "difficulty": "advanced",
-      "instructor": "RIDE Channel",
-      "youtubeId": "yx8zsGTMHg8",
-      "url": "https://www.youtube.com/watch?v=yx8zsGTMHg8",
-      "thumbnailUrl": "https://i.ytimg.com/vi/yx8zsGTMHg8/hqdefault.jpg",
-      "duration": "2:48",
+      "instructor": "RIDE Channel / Justin Schulte",
+      "youtubeId": "Uq938867BKQ",
+      "url": "https://www.youtube.com/watch?v=Uq938867BKQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Uq938867BKQ/hqdefault.jpg",
+      "duration": "2:16",
       "steps": [
         "需要充足速度与极佳的爆发力，小角度接近高度适中的光滑台子或平杆。",
         "高高Ollie并越过台边，将后轮置于台面上方、板尾顶住台边边缘形成大角度斜立滑行。",
@@ -4793,11 +4776,11 @@
       "trickEn": "Ollie on Bank & Quarterpipe",
       "category": "transition",
       "difficulty": "intermediate",
-      "instructor": "Braille Skateboarding",
-      "youtubeId": "TkakOYSGHds",
-      "url": "https://www.youtube.com/watch?v=TkakOYSGHds",
-      "thumbnailUrl": "https://i.ytimg.com/vi/TkakOYSGHds/hqdefault.jpg",
-      "duration": "3:30",
+      "instructor": "Skatepark Lessons",
+      "youtubeId": "XdTJRvO3g6U",
+      "url": "https://www.youtube.com/watch?v=XdTJRvO3g6U",
+      "thumbnailUrl": "https://i.ytimg.com/vi/XdTJRvO3g6U/hqdefault.jpg",
+      "duration": "14:15",
       "steps": [
         "在斜坡(Bank)上练习时，起跳方向要垂直于坡面而非垂直于水平地面。",
         "随着坡度调整肩膀倾斜角度，始终保持双肩与坡面平行。",
@@ -4814,11 +4797,11 @@
       "trickEn": "Manual & Nose Manual",
       "category": "switch-nollie",
       "difficulty": "beginner",
-      "instructor": "Spencer Nuzzi",
-      "youtubeId": "7dhngCkdal0",
-      "url": "https://www.youtube.com/watch?v=7dhngCkdal0",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7dhngCkdal0/hqdefault.jpg",
-      "duration": "12:13",
+      "instructor": "Never Stop Improving",
+      "youtubeId": "SWDZ7qlINC0",
+      "url": "https://www.youtube.com/watch?v=SWDZ7qlINC0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/SWDZ7qlINC0/hqdefault.jpg",
+      "duration": "3:41",
       "steps": [
         "Manual时后脚踩在板尾凹槽(Pocket)而非最末端，前脚放前桥螺丝处，双臂展开辅助平衡。",
         "轻抬前轮离地约5-10厘米，用脚踝与臀部微调重心而非大幅晃动上身。",
@@ -4835,11 +4818,11 @@
       "trickEn": "Switch 180",
       "category": "switch-nollie",
       "difficulty": "intermediate",
-      "instructor": "Skate IQ",
-      "youtubeId": "FaoSG1P-AOA",
-      "url": "https://www.youtube.com/watch?v=FaoSG1P-AOA",
-      "thumbnailUrl": "https://i.ytimg.com/vi/FaoSG1P-AOA/hqdefault.jpg",
-      "duration": "7:05",
+      "instructor": "HowComo Action Sports",
+      "youtubeId": "aGJsbRSGrUo",
+      "url": "https://www.youtube.com/watch?v=aGJsbRSGrUo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aGJsbRSGrUo/hqdefault.jpg",
+      "duration": "1:23",
       "steps": [
         "先熟练Switch Ollie与基础反脚滑行，起跳前将肩膀充分预摆。",
         "点板的同时果断转肩180°，由于落地回到正向站姿，心理和身体往往更容易接住！",
@@ -4877,11 +4860,11 @@
       "trickEn": "Nollie Shuvit",
       "category": "switch-nollie",
       "difficulty": "intermediate",
-      "instructor": "Skate IQ",
-      "youtubeId": "vy9sTgjhel4",
-      "url": "https://www.youtube.com/watch?v=vy9sTgjhel4",
-      "thumbnailUrl": "https://i.ytimg.com/vi/vy9sTgjhel4/hqdefault.jpg",
-      "duration": "6:55",
+      "instructor": "whythetrick",
+      "youtubeId": "ZfWZxuj_AI0",
+      "url": "https://www.youtube.com/watch?v=ZfWZxuj_AI0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZfWZxuj_AI0/hqdefault.jpg",
+      "duration": "7:53",
       "steps": [
         "滑行中前脚放在板头边缘准备向后拨扫，后脚轻放在板面中后部保持稳定。",
         "利用前进惯性，前脚向下轻点并顺势向后方一拨，让滑板在脚下快速旋转180°。",
