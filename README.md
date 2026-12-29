@@ -13,6 +13,12 @@
 
 城市、影片与课程都在 `src/data/skate_catalog.json`。影片通过公开 YouTube 链接播放，不在本站托管视频文件。
 
+核对目录中的 YouTube 链接是否仍可播放、标题是否对得上：
+
+```bash
+python3 scripts/verify_catalog.py
+```
+
 ## 本地运行
 
 ```bash
